@@ -1,0 +1,11 @@
+target
+dist
+.backup
+native
+design
+docs
+installer
+database/backups
+*.zip
+db.properties
+.git

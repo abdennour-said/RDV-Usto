@@ -1,0 +1,18 @@
+# never on GitHub: the database password
+db.properties
+# built files
+target/
+dist/
+# copies and archives
+.backup/
+database/backups/
+*.zip
+.DS_Store
+nbactions.xml
+nb-configuration.xml
+# demo passwords: never online
+database/DEMO_ACCOUNTS.md
+native/mac/bin/
+database/demo_departments.sql
+*.p12
+*.key

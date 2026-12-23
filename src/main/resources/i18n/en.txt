@@ -1,0 +1,2385 @@
+# English translations of the interface. One line per text: the French text (as written in the code), a TAB, the translation.
+# \n means a line break. A text missing here stays in French. Generated 2026-11-30; edit freely.
+% de capacité disponible	% of capacity available
+% de capacité réservée.	% of capacity booked.
+%02d %s	%02d %s
+(ancien service :	(previous service:
+(déjà traitée).	(already processed).
+(ici :	(here:
+(inactif)	(inactive)
+(passé, terminé ou déjà annulé).	(past, completed or already cancelled).
+(statut incompatible).	(incompatible status).
++  Nouvelle demande	+  New request
++ Affecter un responsable	+ Assign a manager
++ Ajouter	+ Add
++ Ajouter un créneau	+ Add a slot
++ Ajouter une question	+ Add a question
++ Nouveau service	+ New service
++ Nouvelle annonce	+ New announcement
+, afficher la réponse	, show the answer
+, ouvrir	, open
+, page actuelle	, current page
+, réponse affichée	, answer shown
+.<br>Cette réponse sera envoyée à chaque étudiant :</html>	.<br>This reply will be sent to each student:</html>
+/ Annonces	/ Announcements
+/ Assistant	/ Assistant
+/ Notifications	/ Notifications
+8 caractères minimum	At least 8 characters
+8 caractères minimum, avec au moins une lettre et un chiffre.	At least 8 characters, with at least one letter and one digit.
+8 caractères minimum, avec une lettre et un chiffre.	At least 8 characters, with a letter and a digit.
+: forte demande	: high demand
+: sans responsable	: no manager
+<html>8 caractères minimum, avec au moins<br>une lettre et un chiffre.</html>	<html>At least 8 characters, with at least<br>one letter and one digit.</html>
+<html><center>Votre demande a bien été envoyée au service.<br>	<html><center>Your request has been sent to the service.<br>
+<html><center>Votre rendez-vous est confirmé.<br>Retrouvez-le dans « Mes rendez-vous ».</center></html>	<html><center>Your appointment is confirmed.<br>Find it in “My appointments”.</center></html>
+<html>Accédez à votre portail de rendez-vous<br>	<html>Access your appointment portal<br>
+<html>Ces informations sont gérées depuis<br>l'écran Utilisateurs.</html>	<html>This information is managed from<br>the Users screen.</html>
+<html>La carte que les étudiants verront à l'étape<br>« Choisir un service ».</html>	<html>The card students will see at the step<br>“Choose a service”.</html>
+<html>Le changement s'applique tout de suite et sera<br>retrouvé à votre prochaine connexion.</html>	<html>The change applies right away and will be<br>kept for your next sign-in.</html>
+<html>Visible dans la barre du haut et par les services<br>avec qui vous avez rendez-vous.</html>	<html>Visible in the top bar and to the services<br>you have appointments with.</html>
+<html>Votre nom, votre e-mail et votre service sont gérés<br>	<html>Your name, email and service are managed<br>
+<html>Votre nom, votre matricule et vos informations<br>	<html>Your name, student number and details<br>
+<html>Votre université,<br>votre espace.</html>	<html>Your university,<br>your space.</html>
+?\nL'annonce ne pourra plus être modifiée, seulement retirée.	?\nThe announcement can no longer be edited, only withdrawn.
+ACCÈS À VOTRE ESPACE	ACCESS YOUR SPACE
+ACTION	ACTION
+Absent	Absent
+Absents	Absent
+Accepter	Accept
+Accepter (	Accept (
+Acceptée	Accepted
+Acceptées	Accepted
+Accessibilité	Accessibility
+Accès sécurisé pour les utilisateurs autorisés	Secure access for authorized users
+Actif	Active
+Actifs	Active
+Action	Action
+Action annulée.	Action cancelled.
+Activité des rendez-vous	Appointment activity
+Activité hebdomadaire	Weekly activity
+Actualisé à	Updated at
+Actuellement :	Currently:
+Administrateur	Administrator
+Administrateurs	Administrators
+Administration	Administration
+Administration /	Administration /
+Administration / Journal d'audit	Administration / Audit log
+Administration / Paramètres	Administration / Settings
+Administration / Rapports	Administration / Reports
+Administration / Rendez-vous	Administration / Appointments
+Administration / Responsables	Administration / Managers
+Administration / Services	Administration / Services
+Administration / Services /	Administration / Services /
+Administration / Utilisateurs	Administration / Users
+Administration / Vue d'ensemble	Administration / Overview
+Administration des services universitaires.	Administration of university services.
+Adresse e-mail invalide.	Invalid email address.
+Adresse e-mail personnelle invalide.	Invalid personal email address.
+Adresse e-mail universitaire	University email address
+Adresse e-mail universitaire *	University email address *
+Affectation des responsables	Manager assignments
+Affecter	Assign
+Affecter un responsable →	Assign a manager →
+Agenda et disponibilités	Schedule and availability
+Agrandir	Expand
+Aide	Help
+Aide et demandes	Help and requests
+Aide sociale	Social assistance
+Ajouter la fermeture	Add the closure
+Ajouter le jour férié	Add the holiday
+Ajouter les fêtes nationales	Add the national holidays
+Ajouter un créneau	Add a slot
+Ajouter un créneau le	Add a slot on
+Ajouter un jour férié	Add a public holiday
+Ajouter un utilisateur	Add a user
+Ajouter une fermeture	Add a closure
+Ajouter une observation…	Add a note…
+Ajoutez une clé {0} dans « Modèle IA ».	Add a {0} key under “AI model”.
+Ajuster la capacité →	Adjust capacity →
+Anniversaire du déclenchement de la Révolution	Revolution Day
+Annonce envoyée à	Announcement sent to
+Annonce retirée.	Announcement withdrawn.
+Annonce une fermeture du guichet jeudi	Announce the office is closed on Thursday
+Annonce ·	Announcement ·
+Annonce · Administration : {0}	Announcement · Administration: {0}
+Annonce · {0} : {1}	Announcement · {0}: {1}
+Annonces	Announcements
+Annulation par l'étudiant	Cancellation by the student
+Annuler	Cancel
+Annuler (	Cancel (
+Annuler ce rendez-vous ?	Cancel this appointment?
+Annuler ces	Cancel these
+Annuler le rendez-vous	Cancel the appointment
+Annulé	Cancelled
+Annulés	Cancelled
+Annulés;	Cancelled;
+Aoû	Aug
+Aperçu :	Preview:
+Aperçu chez l'étudiant	Preview for the student
+Aperçu côté étudiant	Student-side preview
+Apparence	Appearance
+Apparence enregistrée :	Appearance saved:
+Appliquée, mais pas enregistrée (base de données indisponible).	Applied, but not saved (database unavailable).
+Après ce nombre d'erreurs à la suite, le compte est bloqué (0 = jamais).	After this many errors in a row, the account is locked (0 = never).
+Maw3idi	Maw3idi
+Assistant :	Assistant:
+Maw3idi	Maw3idi
+Maw3idi réfléchit	Maw3idi is thinking
+Associations	Associations
+Associations étudiantes	Student associations
+Astuce : cliquez sur une heure libre pour y créer un créneau.	Tip: click a free hour to create a slot there.
+Attestation de scolarité	Certificate of enrollment
+Attribuez un responsable à chaque service universitaire.	Assign a manager to each university service.
+Au (inclus)	To (included)
+Aucun autre responsable actif : créez d'abord un compte responsable.	No other active manager: create a manager account first.
+Aucun autre responsable actif. Créez un compte responsable pour l'affecter.	No other active manager. Create a manager account to assign it.
+Aucun compte pour le moment.	No accounts yet.
+Aucun créneau	No slots
+Aucun créneau libre ce jour-là. Choisissez une autre date.	No free slot that day. Choose another date.
+Aucun créneau ouvert	No open slots
+Aucun créneau ouvert aujourd'hui	No open slots today
+Aucun créneau ouvert cette semaine	No open slots this week
+Aucun horaire libre ce jour-là : choisissez une autre date.	No free time that day: choose another date.
+Aucun jour férié prévu.	No public holiday planned.
+Aucun rendez-vous	No appointments
+Aucun rendez-vous cette semaine	No appointments this week
+Aucun rendez-vous n'a pu être annulé.	No appointment could be cancelled.
+Aucun rendez-vous sur la période	No appointments in this period
+Aucun rendez-vous sélectionné	No appointment selected
+Aucun rendez-vous à afficher dans cette catégorie. Utilisez « Prendre rendez-vous » dans le menu.	No appointments to show in this category. Use “Book an appointment” in the menu.
+Aucun rendez-vous à exporter aujourd'hui.	No appointments to export today.
+Aucun responsable	No manager
+Aucun responsable (service inactif).	No manager (inactive service).
+Aucun responsable : les rendez-vous et les demandes de ce service ne sont pas traités.	No manager: this service's appointments and requests are not handled.
+Aucun responsable actif n'est affecté à ce service.	No active manager is assigned to this service.
+Aucun responsable affecté	No manager assigned
+Aucun service n'est associé à ce compte.	No service is linked to this account.
+Aucun étudiant ne correspond à ce choix pour le moment.	No student matches this choice for now.
+Aucun étudiant ne recevrait cette annonce : choisissez d'autres destinataires.	No student would receive this announcement: choose other recipients.
+Aucune action possible	No action available
+Aucune alerte pour le moment.	No alerts for now.
+Aucune annonce envoyée pour le moment.	No announcements sent yet.
+Aucune demande pour le moment.	No requests yet.
+Aucune disponibilité n'est ouverte pour ce service pour le moment.	No availability is open for this service yet.
+Aucune fermeture prévue.	No closure planned.
+Aucune notification non lue.	No unread notifications.
+Aucune notification pour le moment.	No notifications yet.
+Aucune opération enregistrée pour le moment.	No operations recorded yet.
+Aucune question ne correspond à «	No question matches “
+Aucune question pour le moment.	No questions yet.
+Aujourd'hui	Today
+Aujourd'hui :	Today:
+Auto	Auto
+Automatique	Automatic
+Automatique : choisie d'après le nom	Automatic: chosen from the name
+Autre demande	Other request
+Autre durée :	Other duration:
+Avr	Apr
+Bibliothèque	Library
+Bienvenue !	Welcome!
+Bienvenue,	Welcome,
+Bleu	Blue
+Bloquer ce créneau	Block this slot
+Bloquer une plage	Block a time range
+Bloqué	Blocked
+Bonjour {0} ! Je suis Maw3idi, l'assistant de RDV USTO. Que puis-je faire pour vous ?	Hello {0}! I'm Maw3idi, the RDV USTO assistant. What can I do for you?
+Bonjour {0}, votre mot de passe a été réinitialisé par l'administration. Choisissez-en un nouveau que vous seul connaîtrez.	Hello {0}, your password was reset by the administration. Choose a new one that only you will know.
+Bonjour,	Hello,
+Bordeaux	Burgundy
+Bourse	Scholarship
+Brouillon	Draft
+Brun	Brown
+Bâtiment	Building
+C'est déjà la date et l'heure actuelles du rendez-vous.	This is already the appointment's current date and time.
+C'est fait.	Done.
+C'est votre compte : son rôle et son statut ne peuvent pas être modifiés ici.	This is your account: its role and status cannot be changed here.
+CONTACT ÉTUDIANT	STUDENT CONTACT
+Calcul des destinataires…	Counting recipients…
+Capacité (rendez-vous)	Capacity (appointments)
+Capacité du jour	Today's capacity
+Capacité du jour et responsables principaux	Today's capacity and lead managers
+Carrière	Career
+Ce choix ne concerne que vous : les autres responsables du service gardent leurs propres réglages. Les annonces de l'administration arrivent toujours.	This choice only concerns you: the service's other managers keep their own settings. Announcements from the administration always arrive.
+Ce compte Anthropic n'a pas accès au modèle de Maw3idi.	This Anthropic account has no access to Maw3idi's model.
+Ce compte n'est plus un responsable actif.	This account is no longer an active manager.
+Ce créneau contient	This slot contains
+Ce créneau vient d'être réservé par un autre étudiant.	This slot was just booked by another student.
+Ce fichier n'est pas une image lisible (PNG, JPEG, GIF ou BMP).	This file is not a readable image (PNG, JPEG, GIF or BMP).
+Ce jour est déjà dans la liste.	This day is already in the list.
+Ce matricule est déjà enregistré.	This student number is already registered.
+Ce que l'étudiant doit apporter ou savoir avant de venir.	What the student must bring or know before coming.
+Ce rendez-vous ne peut plus être reporté.	This appointment can no longer be rescheduled.
+Ce service confirme les rendez-vous automatiquement : il sera confirmé dès que vous cliquez.	This service confirms appointments automatically: it is confirmed as soon as you click.
+Ce service demande de réserver au moins {0} h à l'avance.	This service requires booking at least {0} h ahead.
+Ce service ouvre les réservations au plus {0} jours à l'avance.	This service opens bookings at most {0} days ahead.
+Ces informations viennent de votre compte.	This information comes from your account.
+Ces jours-là, tous les services sont fermés et personne ne peut réserver.	On those days every service is closed and nobody can book.
+Ces réponses peuvent vous aider avant d'envoyer :	These answers may help you before sending:
+Cet horaire vient d'être pris. Choisissez-en un autre.	This time was just taken. Choose another one.
+Cet écran sera construit prochainement.	This screen will be built soon.
+Cet écran sera construit à l'étape suivante.	This screen will be built in the next step.
+Cette adresse e-mail est déjà utilisée.	This email address is already in use.
+Cette clé ne ressemble pas à une clé Claude (elle commence par « sk-ant- »).	This doesn't look like a Claude key (it starts with “sk-ant-”).
+Cette clé ne semble pas complète. Copiez-la à nouveau.	This key does not look complete. Copy it again.
+Cette demande est déjà traitée.	This request has already been processed.
+Cette demande est déjà «	This request is already “
+Changement de filière	Change of program
+Changer la photo	Change photo
+Changez votre mot de passe.	Change your password.
+Chargement…	Loading…
+Chiffré · illisible, même pour l'administration	Encrypted · unreadable, even for the administration
+Choisir un responsable	Choose a manager
+Choisir un service	Choose a service
+Choisir une date	Choose a date
+Choisir une photo de profil	Choose a profile photo
+Choisir…	Choose…
+Choisissez d'abord un service pour voir des suggestions.	First choose a service to see suggestions.
+Choisissez d'abord une date.	First choose a date.
+Choisissez la date et indiquez le nom du jour férié.	Choose the date and give the holiday's name.
+Choisissez le responsable à affecter au service « {0} ».	Choose the manager to assign to the service “{0}”.
+Choisissez le service : ses étudiants sont ceux qui y ont eu un rendez-vous ou une demande.	Choose the service: its students are those who had an appointment or a request there.
+Choisissez le service dont les étudiants recevront l'annonce.	Choose the service whose students will receive the announcement.
+Choisissez le service du responsable.	Choose the manager's service.
+Choisissez le service à qui écrire.	Choose the service to write to.
+Choisissez les deux dates.	Choose both dates.
+Choisissez n'importe quel jour, week-end compris. Les étudiants pourront réserver dans cette plage.	Choose any day, weekends included. Students will be able to book within this range.
+Choisissez un service pour voir le nombre de destinataires.	Choose a service to see the number of recipients.
+Choisissez une date dans le calendrier.	Choose a date in the calendar.
+Choisissez une date et un horaire libres.	Choose a free date and time.
+Choisissez une date.	Choose a date.
+Choisissez votre faculté.	Choose your faculty.
+Choisissez votre mot de passe	Choose your password
+Choisissez votre niveau.	Choose your level.
+Choisissez votre nouveau mot de passe pour accéder à votre espace.	Choose your new password to access your space.
+Choix de master	Master's choice
+Clair	Light
+Claude, d'Anthropic (payant)	Claude, by Anthropic (paid)
+Cliquez ou appuyez sur Échap pour passer	Click or press Esc to skip
+Cliquez pour bloquer, rouvrir ou supprimer ce créneau	Click to block, reopen or delete this slot
+Clé API	API key
+Clé API Claude	Claude API key
+Clé {0}	{0} key
+Cochez des demandes pour les traiter en une fois.	Tick requests to process them all at once.
+Cochez des rendez-vous pour les confirmer ou les annuler en une fois.	Tick appointments to confirm or cancel them all at once.
+Cochez un ou plusieurs rendez-vous pour les annuler en une fois.	Tick one or more appointments to cancel them all at once.
+Collez d'abord la clé.	Paste the key first.
+Collez la clé ici	Paste the key here
+Commencez par la question qu'on vous pose le plus souvent.	Start with the question you are asked most often.
+Comment obtenir une attestation de scolarité ?	How do I get a certificate of enrollment?
+Communiquez ce mot de passe temporaire à {0}. Il ne sera plus affiché : à sa prochaine connexion, la personne devra choisir le sien.	Give this temporary password to {0}. It will not be shown again: at their next sign-in, the person must choose their own.
+Complet	Full
+Compte bloqué après des mots de passe erronés, jusqu'à {0}.	Account locked after wrong passwords, until {0}.
+Compte créé	Account created
+Compte créé :	Account created:
+Compte débloqué :	Account unlocked:
+Compte désactivé :	Account deactivated:
+Compte enregistré :	Account saved:
+Compte modifié :	Account updated:
+Compte réactivé :	Account reactivated:
+Comptes et habilitations	Accounts and permissions
+Comptes responsables actifs qui n'ont pas encore de service : affectez-les depuis la carte d'un service.	Active manager accounts that have no service yet: assign them from a service's card.
+Comptes sans accès au portail	Accounts without portal access
+Confidentialité	Privacy
+Confirmation	Confirmation
+Confirmer	Confirm
+Confirmer (	Confirm (
+Confirmer automatiquement les nouveaux rendez-vous	Confirm new appointments automatically
+Confirmer ce rendez-vous ?	Confirm this appointment?
+Confirmer le mot de passe *	Confirm password *
+Confirmer le nouveau mot de passe	Confirm the new password
+Confirmer le rendez-vous	Confirm the appointment
+Confirmer le report	Confirm the new time
+Confirmé	Confirmed
+Confirmés	Confirmed
+Confirmés;	Confirmed;
+Connecter l'assistant	Connect the assistant
+Connectez-vous avec vos identifiants pour continuer.	Sign in with your credentials to continue.
+Connexion à la base de données impossible.	Cannot connect to the database.
+Connexion…	Signing in…
+Consulter →	View →
+Consultez et traitez les rendez-vous du service.	View and handle the service's appointments.
+Consultez la demande et prenez une décision.	Review the request and make a decision.
+Consultez les informations et traitez la demande.	Review the information and handle the request.
+Consultez vos informations et gérez votre mot de passe.	View your details and manage your password.
+Consultez vos rendez-vous et annulez ceux qui ne sont plus nécessaires.	View your appointments and cancel those you no longer need.
+Contactez l'administration de l'USTO-MB pour réinitialiser votre mot de passe.	Contact the USTO-MB administration to reset your password.
+Continuer	Continue
+Continuité de service · aujourd'hui	Service continuity · today
+Coordonnées	Contact details
+Coordonnées modifiables	Editable contact details
+Copier	Copy
+Copié	Copied
+Couleur	Colour
+Couleur d'accent	Accent colour
+Création du compte…	Creating account…
+Création impossible pour le moment. Réessayez.	Cannot create it right now. Try again.
+Créer le service	Create the service
+Créer mon compte	Create my account
+Créer un compte responsable	Create a manager account
+Créer un créneau	Create a slot
+Créer un créneau ce jour-là	Create a slot on that day
+Créer un créneau ici	Create a slot here
+Créer un service	Create a service
+Créer votre compte	Create your account
+Créez une clé gratuite sur <b>{0}</b> (connexion avec un compte, sans carte bancaire), puis collez-la ici. La version gratuite a une limite de messages par minute et par jour.	Create a free key at <b>{0}</b> (sign in with an account, no bank card), then paste it here. The free version has a limit of messages per minute and per day.
+Créneau	Slot
+Créneau ajouté :	Slot added:
+Créneau bloqué.	Slot blocked.
+Créneau indisponible	Slot unavailable
+Créneau rouvert.	Slot reopened.
+Créneau supprimé.	Slot deleted.
+Créneaux cette semaine	Slots this week
+Créneaux de	Slots of
+Date	Date
+Date de réception	Date received
+Date et heure	Date and time
+Date et horaire	Date and time
+De :	From:
+Demande #DEM-%03d	Request #DEM-%03d
+Demande :	Request:
+Demande de bourse	Scholarship application
+Demande «	Request “
+Demandes des étudiants	Student requests
+Demandes étudiants	Student requests
+Demandez en quelques mots : il cherche pour vous et vous demande toujours de confirmer avant de modifier quoi que ce soit.	Ask in a few words: it looks things up for you and always asks you to confirm before changing anything.
+Demandez en quelques mots ; avant tout changement, il vous demande de confirmer.	Ask in a few words; before any change, it asks you to confirm.
+Dernières opérations	Latest operations
+Descendre «	Move down “
+Description	Description
+Description du service	Service description
+Destinataires	Recipients
+Destinataires *	Recipients *
+Di	Su
+Dim	Sun
+Diplôme	Diploma
+Disponibilités	Availability
+Disponible	Available
+Documents de départ	Departure documents
+Domaines d'e-mail acceptés	Accepted e-mail domains
+Donner un nouveau mot de passe temporaire à {0} ?\nSon mot de passe actuel ne fonctionnera plus.	Give {0} a new temporary password?\nTheir current password will stop working.
+Dont	Of which
+Dossier parent	Parent folder
+Dossier personnel	Home folder
+Droits	Rights
+Du	From
+Du {0} au {1}	From {0} to {1}
+Durée	Duration
+Durée d'un rendez-vous	Appointment length
+Durée d'un rendez-vous *	Appointment length *
+Durée du blocage	Lock duration
+Durée en minutes	Duration in minutes
+Débloquer le compte	Unlock the account
+Début	Start
+Déc	Dec
+Décision	Decision
+Déconnecte après ce nombre de minutes sans activité (0 = jamais). Utile sur les ordinateurs partagés.	Signs out after this many minutes without activity (0 = never). Useful on shared computers.
+Déconnexion automatique	Automatic sign-out
+Décrivez le service tel que les étudiants le verront, puis créez-le.	Describe the service as students will see it, then create it.
+Délai minimum	Minimum notice
+Désactivé	Deactivated
+Désélectionner	Deselect
+Détail du rendez-vous	Appointment details
+Détails	Details
+Détails de la demande	Request details
+Détails de votre demande	Your request details
+Détails du rendez-vous	Appointment details
+E-mail	Email
+E-mail *	Email *
+E-mail ou matricule	E-mail or student number
+E-mail ou mot de passe incorrect.	Incorrect email or password.
+E-mail personnel	Personal email
+E-mail professionnel	Work email
+E-mail universitaire	University email
+EEE d	EEE d
+EEEE	EEEE
+EEEE d MMMM	EEEE, MMMM d
+EEEE d MMMM yyyy	EEEE, MMMM d, yyyy
+EEEE dd/MM/yyyy	EEEE dd/MM/yyyy
+Elle est en attente de confirmation par le responsable.</center></html>	It is awaiting confirmation by the manager.</center></html>
+En attente	Pending
+En attente de validation	Awaiting approval
+En attente;	Pending;
+En cours	In progress
+En cours d'examen	Under review
+En examen	Under review
+En service	In use
+Enregistrement…	Saving…
+Enregistrer	Save
+Enregistrer dans :	Save in:
+Enregistrer et continuer	Save and continue
+Enregistrer et utiliser	Save and use
+Enregistrer l'affectation	Save the assignment
+Enregistrer la clé	Save the key
+Enregistrer le créneau	Save the slot
+Enregistrer les instructions	Save the instructions
+Enregistrer les modifications	Save changes
+Enregistrer les règles	Save the rules
+Envoie une annonce à tous les étudiants	Send an announcement to all students
+Envoyer	Send
+Envoyer cette annonce ?	Send this announcement?
+Envoyer cette demande ?	Send this request?
+Envoyer cette réponse ?	Send this reply?
+Envoyer l'annonce	Send the announcement
+Envoyer la demande	Send the request
+Envoyer «	Send “
+Envoyée	Sent
+Envoyée au nom de l'administration.	Sent on behalf of the administration.
+Envoyée au nom de votre service.	Sent on behalf of your service.
+Envoyée le	Sent on
+Erreur	Error
+Espace étudiant	Student space
+Espace étudiant /	Student space /
+Espace étudiant / Aide	Student space / Help
+Espace étudiant / Mes rendez-vous	Student space / My appointments
+Espace étudiant / Mon compte	Student space / My account
+Espace étudiant / Prendre rendez-vous	Student space / Book an appointment
+Ex. 0550 00 00 00	E.g. 0550 00 00 00
+Ex. 20264518	E.g. 20264518
+Ex. Apportez votre carte d'étudiant et une copie de votre pièce d'identité. Arrivez 5 minutes en avance.	E.g. Bring your student card and a copy of your ID. Arrive 5 minutes early.
+Ex. Attestation de scolarité	E.g. Certificate of enrollment
+Ex. Aïd el-Fitr	E.g. Eid al-Fitr
+Ex. Bibliothèque universitaire	E.g. University library
+Ex. Comment obtenir une attestation de scolarité ?	E.g. How do I get a certificate of enrollment?
+Ex. Congé annuel, formation du personnel	E.g. Annual leave, staff training
+Ex. Fermeture exceptionnelle du guichet jeudi	E.g. Office exceptionally closed on Thursday
+Ex. nom@exemple.com	E.g. name@example.com
+Examiner	Review
+Expliquez votre situation : le service vous répondra ici.	Explain your situation: the service will reply here.
+Exporter (CSV)	Export (CSV)
+Exporter la liste	Export the list
+Exporter le rapport	Export the report
+Faculté	Faculty
+Faculté *	Faculty *
+Fermer	Close
+Fermer sans choisir	Close without choosing
+Fermeture ajoutée.	Closure added.
+Fermeture ajoutée. Attention : {0} rendez-vous déjà pris pendant cette période.	Closure added. Note: {0} appointments are already booked in this period.
+Fermeture supprimée.	Closure removed.
+Fermetures	Closures
+Fermetures à venir	Upcoming closures
+Fermez temporairement la plateforme pendant une intervention.	Close the platform temporarily during maintenance work.
+Fermé	Closed
+Fermées, le lien « Créer un compte » de l'écran de connexion affiche que les inscriptions sont fermées. Vous pouvez toujours créer des comptes dans Utilisateurs.	When closed, the “Create an account” link on the sign-in screen says registrations are closed. You can still create accounts in Users.
+Filtrer	Filter
+Fin	End
+Finances	Finance
+Français · العربية	Français · English · العربية
+Fév	Feb
+Fête de l'indépendance	Independence Day
+Fête du travail	Labour Day
+Gestion complète	Full management
+Gestion des disponibilités	Availability management
+Gestion des rendez-vous	Appointment management
+Gestion des services	Service management
+Gestion des utilisateurs	User management
+Gratuit et puissant. Les messages passent par les serveurs de Google, qui peut les utiliser pour améliorer ses modèles.	Free and powerful. Messages go through Google's servers, which may use them to improve its models.
+Gratuit et sans Internet : le modèle tourne sur cet ordinateur avec Ollama. Il est plus lent et fait plus d'erreurs que Claude.	Free and offline: the model runs on this computer with Ollama. It is slower and makes more mistakes than Claude.
+Gratuit, très rapide et puissant. Les messages passent par les serveurs de Groq.	Free, very fast and powerful. Messages go through Groq's servers.
+Gérer	Manage
+Gérer les disponibilités	Manage availability
+Gérer les services →	Manage services →
+Gérer →	Manage →
+Gérez les comptes et leurs autorisations.	Manage accounts and their permissions.
+Gérez les informations de votre compte et votre mot de passe.	Manage your account details and password.
+HEURE	TIME
+Heure	Time
+Heure;Étudiant;Matricule;Motif;Statut;Référence	Time;Student;Student number;Reason;Status;Reference
+Historique des opérations effectuées dans l'espace d'administration.	History of operations performed in the administration space.
+Honorés	Attended
+Horaire	Time
+Hébergement	Housing
+Icône	Icon
+Identifiant ou mot de passe incorrect.	Wrong identifier or password.
+Identifiants de connexion	Sign-in details
+Identité	Identity
+Ils la reçoivent tout de suite dans leurs notifications (la cloche en haut de l'écran).	They receive it right away in their notifications (the bell at the top of the screen).
+Ils ne seront pas annulés, mais plus aucun étudiant ne pourra réserver ici.\nContinuer ?	They will not be cancelled, but no student will be able to book here anymore.\nContinue?
+Images (JPG, PNG, GIF, BMP)	Images (JPG, PNG, GIF, BMP)
+Importante	Important
+Importante : mise en évidence en rouge chez les étudiants	Important: highlighted in red for students
+Importante ·	Important ·
+Impossible de charger la vue d'ensemble.	Cannot load the overview.
+Impossible de charger le journal d'audit.	Cannot load the audit log.
+Impossible de charger le tableau de bord.	Cannot load the dashboard.
+Impossible de charger les annonces.	Cannot load the announcements.
+Impossible de charger les créneaux.	Cannot load the slots.
+Impossible de charger les demandes.	Cannot load the requests.
+Impossible de charger les disponibilités.	Cannot load the availability.
+Impossible de charger les horaires.	Cannot load the times.
+Impossible de charger les horaires. Vérifiez la connexion à la base de données.	Cannot load the times. Check the database connection.
+Impossible de charger les notifications.	Cannot load notifications.
+Impossible de charger les notifications. Vérifiez la connexion à la base de données.	Cannot load notifications. Check the database connection.
+Impossible de charger les questions.	Cannot load the questions.
+Impossible de charger les rendez-vous.	Cannot load the appointments.
+Impossible de charger les responsables.	Cannot load the managers.
+Impossible de charger les réglages de la plateforme.	Could not load the platform settings.
+Impossible de charger les réglages du service.	Could not load the service's settings.
+Impossible de charger les services.	Cannot load the services.
+Impossible de charger les statistiques.	Cannot load the statistics.
+Impossible de charger les utilisateurs.	Cannot load the users.
+Impossible de charger vos demandes.	Cannot load your requests.
+Impossible de charger vos informations.	Cannot load your details.
+Impossible de charger vos rendez-vous.	Cannot load your appointments.
+Impossible de lire cette image.	Cannot read this image.
+Inactif	Inactive
+Inactifs	Inactive
+Indicateur;Valeur;Part	Indicator;Value;Share
+Indicateurs	Indicators
+Indiquez au moins un domaine (ex. univ-usto.dz).	Give at least one domain (e.g. univ-usto.dz).
+Indiquez l'objet de votre rendez-vous.	State the purpose of your appointment.
+Indiquez le motif : les étudiants le verront.	Give the reason: students will see it.
+Informations de votre compte et sécurité.	Your account details and security.
+Informations du compte	Account details
+Informations modifiables	Editable details
+Informations personnelles	Personal details
+Informez les étudiants : chaque annonce arrive dans leurs notifications.	Inform students: each announcement arrives in their notifications.
+Inscription	Registration
+Inscriptions	Registrations
+Instructions	Instructions
+Instructions enregistrées.	Instructions saved.
+Instructions supprimées.	Instructions removed.
+International	International
+J'ai fait beaucoup d'étapes sans terminer : reformulez votre demande, s'il vous plaît.	I took many steps without finishing: please rephrase your request.
+JPG, PNG ou GIF, 10 Mo maximum.	JPG, PNG or GIF, 10 MB maximum.
+Jan	Jan
+Je	Th
+Je ne peux pas aider pour cette demande.	I can't help with this request.
+Je veux un rendez-vous à la Scolarité	I'd like an appointment at the Scolarité
+Jeu	Thu
+Jour férié ajouté.	Holiday added.
+Jour férié supprimé.	Holiday removed.
+Journal d'audit	Audit log
+Journal d'audit · tous les services	Audit log · all services
+Jours fériés	Public holidays
+Jours fériés à venir	Upcoming public holidays
+Jours ouverts	Open days
+Jul	Jul
+Jun	Jun
+L'action n'a pas pu être faite.	The action could not be done.
+L'ajout a échoué. Vérifiez la connexion à la base de données.	Adding failed. Check the database connection.
+L'annulation a échoué.	Cancellation failed.
+Maw3idi n'a pas pu répondre.	Maw3idi could not answer.
+Maw3idi utilise Claude, d'Anthropic. Il lui faut une clé API : créez-la sur console.anthropic.com (rubrique « API Keys »), puis collez-la ici. Chaque message utilise un peu de crédit sur ce compte.	Maw3idi uses Claude, by Anthropic. It needs an API key: create one at console.anthropic.com (“API Keys”), then paste it here. Each message uses a little credit on that account.
+L'enregistrement a échoué.	Saving failed.
+L'enregistrement a échoué. Veuillez réessayer.	Saving failed. Please try again.
+L'enregistrement a échoué. Vérifiez la connexion à la base de données.	Saving failed. Check the database connection.
+L'envoi a échoué. Vérifiez la connexion et réessayez.	Sending failed. Check the connection and try again.
+L'envoi a échoué. Vérifiez la connexion à la base de données.	Sending failed. Check the database connection.
+L'export a échoué.	Export failed.
+L'heure de fin doit être après l'heure de début.	The end time must be after the start time.
+L'image dépasse 10 Mo. Choisissez une image plus légère.	The image is over 10 MB. Choose a lighter image.
+L'image est recadrée en carré.	The image is cropped to a square.
+L'objet est trop long (	The subject is too long (
+L'étudiant voit ce texte avant de confirmer sa réservation, dans la notification de confirmation, et dans les réponses de Maw3idi. Laissez vide pour ne rien afficher.	The student sees this text before confirming their booking, in the confirmation notification, and in Maw3idi's answers. Leave empty to show nothing.
+La clé API est refusée. Vérifiez-la dans « Clé API » en haut de Maw3idi.	The API key was refused. Check it under “API key” at the top of Maw3idi.
+La clé reste sur cet ordinateur : elle n'est enregistrée ni dans le code ni dans la base de données.	The key stays on this computer: it is saved neither in the code nor in the database.
+La clé {0} est refusée. Vérifiez-la dans « Modèle IA ».	The {0} key was refused. Check it under “AI model”.
+La date de fin doit être après la date de début.	The end date must be after the start date.
+La date ne peut pas être dans le passé.	The date cannot be in the past.
+La description apparaîtra ici.	The description will appear here.
+La description est trop longue (	The description is too long (
+La fermeture ne peut pas commencer dans le passé.	The closure cannot start in the past.
+La file d'aujourd'hui	Today's queue
+La mise à jour a échoué.	The update failed.
+La modification a échoué.	The change failed.
+La plateforme est en maintenance : seuls les administrateurs peuvent se connecter pour le moment.	The platform is under maintenance: only administrators can sign in for now.
+La plateforme est en maintenance. Merci de revenir un peu plus tard.	The platform is under maintenance. Please come back a little later.
+La question est trop longue (	The question is too long (
+La réinitialisation a échoué.	The reset failed.
+La réponse est trop longue (	The answer is too long (
+La réponse est trop longue (2000 caractères maximum).	The reply is too long (2000 characters maximum).
+La réponse était trop longue et a été coupée.	The answer was too long and was cut off.
+La suppression a échoué.	Deletion failed.
+Langue	Language
+Le changement s'applique tout de suite et sera retrouvé à votre prochaine connexion.	The change applies right away and is kept for your next sign-in.
+Le compte Anthropic de cette clé n'a plus de crédit. Ajoutez du crédit sur console.anthropic.com (Plans & Billing), puis réessayez.	The Anthropic account of this key has no credit left. Add credit on console.anthropic.com (Plans & Billing), then try again.
+Le compte de {0} est débloqué.	{0}'s account is unlocked.
+Le compte se débloque tout seul après cette durée.	The account unlocks by itself after this time.
+Le délai minimum doit être plus court que la période de réservation.	The minimum notice must be shorter than the booking period.
+Le déplacement a échoué.	Moving failed.
+Le lieu est trop long (120 caractères maximum).	The location is too long (120 characters maximum).
+Le matricule doit contenir 8 à 12 chiffres.	The student number must have 8 to 12 digits.
+Le message de	The message from
+Le message est trop long (	The message is too long (
+Le modèle local a renvoyé une erreur.	The local model returned an error.
+Le modèle local met trop de temps à répondre. Réessayez avec une demande plus courte.	The local model is taking too long to answer. Try again with a shorter request.
+Le modèle local ne répond pas. Ouvrez l'application Ollama, puis réessayez.	The local model is not answering. Open the Ollama app, then try again.
+Le modèle {0} n'est pas installé. Dans le Terminal, tapez : ollama pull {0}	The model {0} is not installed. In the Terminal, type: ollama pull {0}
+Le modèle {0} n'existe pas chez {1}. Changez son nom dans « Modèle IA ».	The model {0} does not exist at {1}. Change its name under “AI model”.
+Le mot de passe actuel est incorrect.	The current password is incorrect.
+Le mot de passe doit contenir au moins 8 caractères, avec une lettre et un chiffre.	The password must have at least 8 characters, with a letter and a digit.
+Le nom est trop long (80 caractères maximum).	The name is too long (80 characters maximum).
+Le nouveau mot de passe doit être différent de l'ancien.	The new password must be different from the old one.
+Le report a échoué. Vérifiez la connexion à la base de données.	Rescheduling failed. Check the database connection.
+Le retrait a échoué.	Withdrawal failed.
+Le service de Maw3idi a renvoyé une erreur. Réessayez plus tard.	the Maw3idi service returned an error. Try again later.
+Le service est fermé ce jour-là :	The service is closed that day:
+Le service examine votre demande. Vous recevrez une notification dès sa réponse.	The service is reviewing your request. You will be notified as soon as it replies.
+Le service n'a pas encore répondu. Vous recevrez une notification dès sa réponse.	The service has not replied yet. You will be notified as soon as it replies.
+Le service {0} a renvoyé une erreur. Réessayez plus tard.	The {0} service returned an error. Try again later.
+Le service «	The service “
+Le titre est trop long (	The title is too long (
+Le {0}	On {0}
+Les changements sont visibles par les étudiants dès l'enregistrement.	Changes are visible to students as soon as they are saved.
+Les deux mots de passe ne correspondent pas.	The two passwords do not match.
+Les deux nouveaux mots de passe ne correspondent pas.	The two new passwords do not match.
+Les fêtes nationales sont déjà dans la liste.	The national holidays are already in the list.
+Les inscriptions sont fermées pour le moment. Contactez l'administration.	Registrations are closed for now. Contact the administration.
+Les jours où le service est exceptionnellement fermé : personne ne peut réserver.	Days when the service is exceptionally closed: nobody can book.
+Les rendez-vous déjà pris pendant cette période ne sont pas annulés : pensez à les reporter ou à prévenir les étudiants. Les jours fériés fixés par l'administration ferment aussi le service.	Appointments already booked in this period are not cancelled: remember to reschedule them or warn the students. Public holidays set by the administration also close the service.
+Les réglages ne sont pas encore chargés.	The settings are not loaded yet.
+Les services de l'université	The university's services
+Les services n'ont pas encore publié de questions fréquentes.	The services have not published any FAQs yet.
+Les étudiants la verront dans « Aide », et aussi pendant qu'ils écrivent une demande sur le même sujet.	Students will see it in “Help”, and also while writing a request on the same topic.
+Les étudiants peuvent créer leur compte eux-mêmes	Students can create their account themselves
+Les étudiants qui ont eu un rendez-vous ou une demande avec votre service.	Students who had an appointment or a request with your service.
+Les étudiants qui ont eu un rendez-vous ou une demande avec «	Students who had an appointment or a request with “
+Les étudiants voient et réservent les créneaux jusqu'à ce nombre de jours.	Students see and book slots up to this many days ahead.
+Les événements qui vous concernent, du plus récent au plus ancien.	Events that concern you, newest first.
+Les événements qui vous envoient une notification.	The events that send you a notification.
+Lieu	Location
+Lieu du service	Service location
+Limite gratuite de {0} atteinte pour le moment. Attendez une minute, ou choisissez un autre modèle dans « Modèle IA ».	{0}'s free limit has been reached for now. Wait a minute, or choose another model under “AI model”.
+Lisez les demandes reçues et donnez-y suite.	Read the requests received and follow them up.
+Liste	List
+Liste exportée :	List exported:
+Logement	Housing
+Lu	Mo
+Lue par	Read by
+Lun	Mon
+MOTIF	REASON
+Ma	Tu
+Mai	May
+Maintenance	Maintenance
+Maintenance activée : seuls les administrateurs peuvent se connecter.	Maintenance on: only administrators can sign in.
+Maintenance désactivée : tout le monde peut se connecter.	Maintenance off: everyone can sign in.
+Mar	Mar
+Marquer absent	Mark absent
+Marquer ce rendez-vous comme terminé ?	Mark this appointment as completed?
+Marquer cette demande comme traitée (acceptée)	Mark this request as processed (accepted)
+Marquer comme présent	Mark as present
+Marquer comme traitée	Mark as processed
+Marquer l'étudiant absent ?	Mark the student absent?
+Marquer terminé	Mark completed
+Matricule	Student number
+Matricule *	Student number *
+Me	We
+Mer	Wed
+Mes demandes	My requests
+Mes rendez-vous	My appointments
+Mes rendez-vous. Espace pour cocher une ligne, Ctrl+A pour tout cocher.	My appointments. Space to tick a row, Ctrl+A to tick all.
+Message	Message
+Message *	Message *
+Message affiché sur l'écran de connexion	Message shown on the sign-in screen
+Message de l'annonce	Announcement message
+Message pour Maw3idi	Message for Maw3idi
+Message pour le service (facultatif)	Message for the service (optional)
+Mettre en examen	Put under review
+Mettre en examen (	Put under review (
+Mettre la plateforme en maintenance	Put the platform in maintenance
+Mobilité Erasmus+	Erasmus+ mobility
+Mobilité internationale	International mobility
+Mode	Mode
+Modifier	Edit
+Modifier l'utilisateur	Edit user
+Modifier la question	Edit question
+Modifier le mot de passe	Change password
+Modifier le service	Edit service
+Modèle IA	AI model
+Modèle local gratuit (Ollama)	Free local model (Ollama)
+Mois;Rendez-vous	Month;Appointments
+Mon compte	My account
+Mon service	My service
+Mon service /	My service /
+Mon service / Demandes étudiants	My service / Student requests
+Mon service / Demandes étudiants / Traitement	My service / Student requests / Processing
+Mon service / Disponibilités	My service / Availability
+Mon service / Paramètres	My service / Settings
+Mon service / Questions fréquentes	My service / FAQ
+Mon service / Rendez-vous	My service / Appointments
+Mon service / Rendez-vous / Détail	My service / Appointments / Details
+Mon service / Statistiques	My service / Statistics
+Mon service / Tableau de bord	My service / Dashboard
+Monter «	Move up “
+Montre-moi les nouvelles demandes	Show me the new requests
+Mot de passe	Password
+Mot de passe *	Password *
+Mot de passe : 8 caractères minimum, avec une lettre et un chiffre.	Password: at least 8 characters, with a letter and a digit.
+Mot de passe actuel	Current password
+Mot de passe de l'administrateur modifié :	Administrator password changed:
+Mot de passe de {0} réinitialisé.	{0}'s password was reset.
+Mot de passe oublié ?	Forgot password?
+Mot de passe réinitialisé :	Password reset:
+Mot de passe temporaire	Temporary password
+Mot de passe temporaire : la personne devra en choisir un nouveau à sa prochaine connexion.	Temporary password: the person will have to choose a new one at their next sign-in.
+Motif	Reason
+Motif (visible par les étudiants)	Reason (visible to students)
+Motif du rendez-vous *	Reason for the appointment *
+Motif trop long (120 caractères au maximum).	Reason too long (120 characters at most).
+Mots de passe erronés	Wrong passwords
+Niveau	Level
+Niveau *	Level *
+Nom	Name
+Nom complet	Full name
+Nom complet *	Full name *
+Nom du fichier :	File name:
+Nom du modèle	Model name
+Nom du service	Service name
+Nom du service *	Service name *
+Nom trop long (80 caractères au maximum).	Name too long (80 characters at most).
+Nombre de destinataires indisponible.	Number of recipients unavailable.
+Nombre maximum de rendez-vous à venir qu'un étudiant peut avoir dans votre service (0 = sans limite).	Maximum number of upcoming appointments a student can have at your service (0 = no limit).
+Non	No
+Non affecté	Unassigned
+Non lue :	Unread:
+Non lues	Unread
+Non lues ·	Unread ·
+Notifications	Notifications
+Notifications,	Notifications,
+Notifications, aucune non lue	Notifications, none unread
+Nouveau compte étudiant : {0} ({1}).	New student account: {0} ({1}).
+Nouveau dossier	New folder
+Nouveau mot de passe	New password
+Nouveau mot de passe (optionnel)	New password (optional)
+Nouveau rendez-vous : {0}, le {1} à {2} ({3}).	New appointment: {0}, on {1} at {2} ({3}).
+Nouveau responsable	New manager
+Nouveau service	New service
+Nouveau statut	New status
+Nouvel an	New Year's Day
+Nouvel horaire	New time
+Nouvelle	New
+Nouvelle affectation	New assignment
+Nouvelle annonce	New announcement
+Nouvelle conversation	New conversation
+Nouvelle date	New date
+Nouvelle demande	New request
+Nouvelle demande de {0} : « {1} ».	New request from {0}: “{1}”.
+Nouvelle question	New question
+Nouvelles	New
+Nov	Nov
+Numérique	Digital
+Numéro de téléphone invalide (ex. 0550 00 00 00).	Invalid phone number (e.g. 0550 00 00 00).
+N°	No.
+OCCUPATION	OCCUPANCY
+OK	OK
+Objet	Subject
+Objet *	Subject *
+Oct	Oct
+Organisez les créneaux et la capacité du service.	Organize the service's slots and capacity.
+Orientation	Guidance
+Oui	Yes
+Ouvrir	Open
+Ouvrir Maw3idi	Open Maw3idi
+Ouvrir la demande	Open the request
+Ouvrir le fichier choisi	Open the chosen file
+PORTAIL DE RENDEZ-VOUS • USTO-MB	APPOINTMENT PORTAL • USTO-MB
+Page	Page
+Paramètres	Settings
+Pas de connexion Internet : Maw3idi a besoin d'Internet pour répondre.	No Internet connection: Maw3idi needs the Internet to answer.
+Pas encore de compte ? Créer un compte	No account yet? Create an account
+Passés	Past
+Pendant la maintenance, seuls les administrateurs peuvent se connecter. Les personnes déjà connectées ne sont pas déconnectées.	During maintenance only administrators can sign in. People already signed in are not signed out.
+Photo de	Photo of
+Photo de profil	Profile photo
+Photo enregistrée.	Photo saved.
+Photo supprimée : vos initiales sont affichées.	Photo removed: your initials are shown.
+Places encore libres	Places still free
+Places libres	Places free
+Places offertes	Places offered
+Places réservées	Places booked
+Plateforme en maintenance	Platform under maintenance
+Prendre ce rendez-vous ?	Book this appointment?
+Prendre rendez-vous	Book an appointment
+Prendre un autre rendez-vous	Book another appointment
+Profil	Profile
+Programme Erasmus+	Erasmus+ programme
+Projet professionnel	Career plan
+Protégez les comptes laissés ouverts et les mots de passe devinés.	Protect accounts left open and guessed passwords.
+Précédent	Previous
+Préférences enregistrées.	Preferences saved.
+Prénom et nom	First and last name
+Préparation de la photo…	Preparing the photo…
+Prévenez les étudiants d'un changement, d'une fermeture ou d'une date limite.	Tell students about a change, a closure or a deadline.
+Publiée	Published
+Publiée : visible par les étudiants dans « Aide »	Published: visible to students in “Help”
+PÉRIMÈTRE : SERVICE	SCOPE: SERVICE
+Périmètre	Scope
+Quand et comment les étudiants peuvent réserver dans votre service.	When and how students can book at your service.
+Quand souhaitez-vous venir ?	When would you like to come?
+Quel service souhaitez-vous rencontrer ?	Which service would you like to meet?
+Quels rendez-vous sont en attente ?	Which appointments are pending?
+Quels services n'ont pas de responsable ?	Which services have no manager?
+Quels sont mes rendez-vous ?	What are my appointments?
+Question	Question
+Question *	Question *
+Question ajoutée	Question added
+Question enregistrée.	Question saved.
+Question supprimée.	Question deleted.
+Questions fréquentes	FAQ
+Qui peut créer un compte étudiant.	Who can create a student account.
+RDV DU JOUR	TODAY'S APPOINTMENTS
+RENDEZ-VOUS SÉLECTIONNÉ	SELECTED APPOINTMENT
+RESPONSABLE	MANAGER
+Rapport exporté :	Report exported:
+Rapports	Reports
+Recherche de stage	Internship search
+Recherche des horaires libres…	Looking for free times…
+Recherche par utilisateur ou par action	Search by user or action
+Recherche par étudiant, service ou date	Search by student, service or date
+Rechercher dans :	Look in:
+Rechercher dans les questions fréquentes	Search the FAQ
+Rechercher un utilisateur…	Search for a user…
+Rechercher un étudiant ou un objet…	Search for a student or subject…
+Rechercher un étudiant ou une date…	Search for a student or a date…
+Rechercher un étudiant, un numéro ou un motif	Search for a student, a number or a reason
+Rechercher une question… (ex. attestation, bourse, stage)	Search for a question… (e.g. certificate, scholarship, internship)
+Refuser	Decline
+Refuser (	Decline (
+Refuser ce rendez-vous ? L'étudiant verra qu'il est annulé.	Decline this appointment? The student will see it is cancelled.
+Refuser cette demande	Decline this request
+Refusée	Declined
+Refusées	Declined
+Relevé de notes	Transcript
+Rendez-vous	Appointments
+Rendez-vous #	Appointment #
+Rendez-vous annulé.	Appointment cancelled.
+Rendez-vous annulés.	Appointments cancelled.
+Rendez-vous aujourd'hui	Appointments today
+Rendez-vous confirmé.	Appointment confirmed.
+Rendez-vous du jour	Today's appointments
+Rendez-vous en attente, confirmés ou en cours.	Pending, confirmed or in-progress appointments.
+Rendez-vous enregistré	Appointment booked
+Rendez-vous marqué comme terminé.	Appointment marked as completed.
+Rendez-vous par étudiant	Appointments per student
+Rendez-vous refusé.	Appointment declined.
+Rendez-vous reporté au	Appointment moved to
+Rendez-vous terminés ou marqués absents.	Completed or no-show appointments.
+Rendez-vous traités	Appointments handled
+Rendez-vous;	Appointments;
+Renseignement	Information
+Reporter	Reschedule
+Reporter le rendez-vous	Reschedule the appointment
+Responsable	Manager
+Responsable :	Manager:
+Responsable actuel	Current manager
+Responsable affecté :	Manager assigned:
+Responsable de service	Service manager
+Responsable à affecter au service {0}	Manager to assign to the service {0}
+Responsables	Managers
+Responsables actifs	Active managers
+Responsables de service	Service managers
+Responsables et affectations	Managers and assignments
+Responsables sans service	Managers without a service
+Retapez le mot de passe	Retype the password
+Retirer	Withdraw
+Retirer l'annonce «	Withdraw the announcement “
+Retour	Back
+Retour aux demandes	Back to requests
+Retour aux rendez-vous	Back to appointments
+Retour à la conversation	Back to the conversation
+Retrait de diplôme	Diploma collection
+Reçue le	Received on
+Rien à exporter pour le moment.	Nothing to export for now.
+Rouvrir ce créneau	Reopen this slot
+Règles de réservation	Booking rules
+Règles enregistrées. Elles s'appliquent aux prochaines réservations.	Rules saved. They apply to the next bookings.
+Réclamation	Complaint
+Réf.	Ref.
+Référence	Reference
+Référence :	Reference:
+Réglages des inscriptions enregistrés.	Registration settings saved.
+Réglages des sessions enregistrés. Ils s'appliquent aux prochaines connexions.	Session settings saved. They apply to the next sign-ins.
+Réinitialiser	Reset
+Réinitialiser le mot de passe	Reset the password
+Réinscription	Re-enrollment
+Réorientation	Change of direction
+Répartition	Breakdown
+Répondez une seule fois aux questions qui reviennent : les étudiants les lisent dans « Aide ».	Answer recurring questions once: students read them in “Help”.
+Réponse	Answer
+Réponse *	Answer *
+Réponse / observations	Reply / notes
+Réponse : {0}	Reply: {0}
+Réponse du service :	Service's reply:
+Réponse envoyée à l'étudiant	Reply sent to the student
+Réservation impossible	Booking not possible
+Réservation à l'avance	Booking ahead
+Réservez un rendez-vous avec le service de votre choix en 4 étapes.	Book an appointment with the service of your choice in 4 steps.
+Réservés	Booked
+Résume l'activité d'aujourd'hui	Summarize today's activity
+Rôle	Role
+Rôle *	Role *
+SERVICE	SERVICE
+STATUT	STATUS
+Sa	Sa
+Saisissez l'objet de votre demande.	Enter the subject of your request.
+Saisissez le nom complet.	Enter the full name.
+Saisissez le nom du service (2 caractères minimum).	Enter the service name (at least 2 characters).
+Saisissez vos informations une seule fois : elles seront réutilisées pour tous vos rendez-vous.	Enter your details once: they will be reused for all your appointments.
+Saisissez votre mot de passe actuel.	Enter your current password.
+Saisissez votre prénom et votre nom.	Enter your first and last name.
+Sam	Sat
+Sans service	Without a service
+Santé	Health
+Se connecte avec son e-mail ou son matricule.	Signs in with their e-mail or student number.
+Se connecte avec son e-mail.	Signs in with their e-mail.
+Se connecter	Sign in
+Se déconnecter	Sign out
+Se remplit	Filling up
+Se remplit (la moitié ou plus)	Filling up (half or more)
+Semaine du	Week of
+Semaine précédente	Previous week
+Semaine suivante	Next week
+Sep	Sep
+Sera envoyée à	Will be sent to
+Service	Service
+Service (responsables)	Service (managers)
+Service actif : proposé aux étudiants.	Active service: offered to students.
+Service créé :	Service created:
+Service désactivé :	Service deactivated:
+Service fermé	Service closed
+Service fermé {0} : {1}	Service closed {0}: {1}
+Service inactif : les étudiants ne voient pas cette carte.	Inactive service: students do not see this card.
+Service modifié :	Service updated:
+Service ouvert	Service open
+Service réactivé :	Service reactivated:
+Service universitaire	University service
+Service «	Service “
+Service;Responsable;RDV du jour;Capacité du jour;Occupation;État	Service;Manager;Today's appointments;Today's capacity;Occupancy;Status
+Services	Services
+Services actifs	Active services
+Services couverts	Services covered
+Session expirée	Session expired
+Sessions	Sessions
+Si tout est correct, cliquez sur « Confirmer le rendez-vous ».	If everything is correct, click “Confirm the appointment”.
+Sinon, chaque nouveau rendez-vous reste « En attente » jusqu'à ce que vous le confirmiez.	Otherwise, each new appointment stays “Pending” until you confirm it.
+Sombre	Dark
+Sport	Sport
+Statistiques	Statistics
+Statistiques du service	Service statistics
+Statistiques et rapports	Statistics and reports
+Statut	Status
+Suivant	Next
+Suivez l'activité et les indicateurs du service.	Follow the service's activity and indicators.
+Suivez la file du jour et préparez chaque rendez-vous.	Follow today's queue and prepare each appointment.
+Suivi de dossier	File follow-up
+Suivi des demandes de rendez-vous de tous les services.	Follow-up of appointment requests for all services.
+Super administrateur	Super administrator
+Supervisez les services, les équipes et l'activité du portail.	Oversee the services, the teams and the portal's activity.
+Supprimer	Delete
+Supprimer ce créneau	Delete this slot
+Supprimer ce créneau ?	Delete this slot?
+Supprimer ce jour férié ?	Remove this holiday?
+Supprimer cette fermeture ?	Remove this closure?
+Supprimer cette question ?\n«	Delete this question?\n“
+Supprimer la clé	Remove the key
+Supprimer la fermeture	Remove the closure
+Supprimer la photo	Remove photo
+Supprimer le jour férié	Remove the holiday
+Sur le campus ·	On campus ·
+Sur les 7 derniers jours	Over the last 7 days
+Sur une capacité de	Out of a capacity of
+Sécurité	Security
+Sélectionner un utilisateur	Select a user
+Sélectionnez d'abord un rendez-vous dans la liste.	First select an appointment in the list.
+Sélectionnez d'abord une demande dans la liste.	First select a request in the list.
+Sélectionnez le responsable à affecter.	Select the manager to assign.
+Sélectionnez le service puis le responsable à affecter.	Select the service, then the manager to assign.
+Sélectionnez un service pour continuer.	Select a service to continue.
+Sélectionnez un service.	Select a service.
+Sélectionnez une demande	Select a request
+Séparez plusieurs domaines par une virgule. Ex. univ-usto.dz, etu.univ-usto.dz	Separate several domains with a comma. E.g. univ-usto.dz, etu.univ-usto.dz
+Tableau de bord	Dashboard
+Taux de présence	Attendance rate
+Terminer le rendez-vous	End the appointment
+Terminé	Completed
+Terminés	Completed
+Titre	Title
+Titre *	Title *
+Titre de l'annonce	Announcement title
+Total rendez-vous	Total appointments
+Tous	All
+Tous les comptes étudiants actifs de l'université.	All active student accounts of the university.
+Tous les comptes étudiants actifs.	All active student accounts.
+Tous les fichiers	All files
+Tous les rendez-vous du service, annulés compris.	All of the service's appointments, cancelled ones included.
+Tous les responsables actifs ont un service.	Every active manager has a service.
+Tous les rôles	All roles
+Tous les services	All services
+Tous les services sont ouverts	All services are open
+Tous les services · du	All services · from
+Tous les statuts	All statuses
+Tous les utilisateurs →	All users →
+Tous les étudiants	All students
+Tout marquer comme lu	Mark all as read
+Tout voir →	See all →
+Toutes	All
+Toutes les notifications sont marquées comme lues.	All notifications are marked as read.
+Traitement d'une demande	Processing a request
+Traités	Processed
+Trop de demandes pour le moment. Réessayez dans un instant.	Too many requests right now. Try again in a moment.
+Trop de mots de passe erronés : ce compte est bloqué pendant encore {0} min.	Too many wrong passwords: this account is locked for {0} more min.
+Trop de mots de passe erronés : ce compte est bloqué pendant {0} min.	Too many wrong passwords: this account is locked for {0} min.
+Trop tard pour annuler {0} : ce service accepte les annulations jusqu'à {1} h avant.	Too late to cancel {0}: this service accepts cancellations up to {1} h before.
+Trouvez une réponse tout de suite, ou écrivez au service concerné.	Find an answer right away, or write to the service concerned.
+Type de demande	Request type
+Type de fichier :	File type:
+Téléphone	Phone
+U	U
+UNIQUEMENT	ONLY
+UNIVERSITÉ DES SCIENCES ET DE LA TECHNOLOGIE	UNIVERSITY OF SCIENCE AND TECHNOLOGY
+USTO-MB · PILOTAGE UNIVERSITAIRE	USTO-MB · UNIVERSITY STEERING
+USTO-MB · Université des Sciences et de la Technologie d'Oran	USTO-MB · University of Science and Technology of Oran
+USTO-MB —	USTO-MB —
+USTO-MB — Connexion	USTO-MB — Sign in
+USTO-MB — Créer un compte	USTO-MB — Create an account
+Un créneau existe déjà sur cette plage horaire.	A slot already exists in this time range.
+Un créneau ne peut plus être réservé moins de ce nombre d'heures avant (0 = jusqu'au dernier moment).	A time can no longer be booked less than this many hours before (0 = until the last minute).
+Un service porte déjà ce nom.	A service already has this name.
+Un étudiant annule son rendez-vous	A student cancels their appointment
+Un étudiant envoie une demande	A student sends a request
+Un étudiant peut annuler au plus tard ce nombre d'heures avant son rendez-vous (0 = à tout moment).	A student can cancel at the latest this many hours before their appointment (0 = any time).
+Un étudiant prend un rendez-vous	A student books an appointment
+Une clé est déjà fournie par la variable d'environnement ANTHROPIC_API_KEY.	A key is already provided by the ANTHROPIC_API_KEY environment variable.
+Une clé est enregistrée	A key is saved
+Une journée bien organisée.	A well-organized day.
+Une phrase qui dit à l'étudiant quand venir à ce service.	A sentence that tells the student when to come to this service.
+Une seule fois : installez Ollama (ollama.com), puis dans le Terminal tapez : <b>ollama pull {0}</b>	Once only: install Ollama (ollama.com), then type in the Terminal: <b>ollama pull {0}</b>
+Une université, une vue d'ensemble.	One university, one overview.
+Utilisateur	User
+Utilisateurs	Users
+Utiliser Claude	Use Claude
+Utiliser le modèle local	Use the local model
+Utilisez votre adresse universitaire ({0}).	Use your university address ({0}).
+Utilisez votre adresse universitaire (…@univ-usto.dz).	Use your university address (…@univ-usto.dz).
+Ve	Fr
+Ven	Fri
+Vert	Green
+Veuillez choisir un autre horaire.	Please choose another time.
+Veuillez remplir tous les champs.	Please fill in all fields.
+Vie étudiante	Student life
+Visa étudiant	Student visa
+Visibilité	Visibility
+Visible dans la barre du haut et par les services avec qui vous avez rendez-vous.	Shown in the top bar and to the services you have appointments with.
+Voir détails	See details
+Voir le rapport →	See the report →
+Voir toutes les notifications	See all notifications
+Vos coordonnées ont été enregistrées.	Your contact details have been saved.
+Vos informations ont été enregistrées.	Your details have been saved.
+Vos informations viennent de votre compte : inutile de les saisir à nouveau.	Your details come from your account: no need to enter them again.
+Votre compte a été créé. Vous pouvez maintenant vous connecter.	Your account has been created. You can now sign in.
+Votre demande sera envoyée au service. Elle restera « En attente »	Your request will be sent to the service. It will stay “Pending”
+Votre demande « {0} » a été acceptée.	Your request “{0}” was accepted.
+Votre demande « {0} » a été refusée.	Your request “{0}” was declined.
+Votre demande « {0} » est en cours d'examen.	Your request “{0}” is under review.
+Votre message :	Your message:
+Votre mot de passe	Your password
+Votre mot de passe a été modifié.	Your password has been changed.
+Votre nom et votre e-mail sont gérés depuis l'écran Utilisateurs.	Your name and e-mail are managed from the Users screen.
+Votre nom, votre e-mail et votre service sont gérés par l'administration.	Your name, e-mail and service are managed by the administration.
+Votre nom, votre matricule et vos informations académiques sont gérés par l'administration.	Your name, student number and academic details are managed by the administration.
+Votre photo de profil.	Your profile photo.
+Votre photo et vos coordonnées.	Your photo and contact details.
+Votre profil, l'apparence de l'application et votre mot de passe.	Your profile, the app's appearance and your password.
+Votre profil, les règles de votre service, l'apparence et votre mot de passe.	Your profile, your service's rules, the appearance and your password.
+Votre profil, les réglages de la plateforme, l'apparence et votre mot de passe.	Your profile, the platform settings, the appearance and your password.
+Votre rendez-vous {0} ({1}) est reporté au {2} à {3}.	Your appointment {0} ({1}) is moved to {2} at {3}.
+Votre rendez-vous {0} ({1}, {2} à {3}) : vous avez été noté absent.	Your appointment {0} ({1}, {2} at {3}): you were marked absent.
+Votre rendez-vous {0} ({1}, {2} à {3}) a été annulé par le service.	Your appointment {0} ({1}, {2} at {3}) was cancelled by the service.
+Votre rendez-vous {0} ({1}, {2} à {3}) est confirmé.	Your appointment {0} ({1}, {2} at {3}) is confirmed.
+Votre rendez-vous {0} ({1}, {2} à {3}) est terminé. Merci de votre visite.	Your appointment {0} ({1}, {2} at {3}) is completed. Thank you for your visit.
+Votre réponse à l'étudiant	Your reply to the student
+Vous  ·	You  ·
+Vous :	You:
+Vous avez déjà un compte ? Se connecter	Already have an account? Sign in
+Vous avez déjà {0} rendez-vous à venir dans ce service : c'est le maximum autorisé.	You already have {0} upcoming appointments at this service: that is the maximum allowed.
+Vous avez été déconnecté après {0} minutes sans activité.	You were signed out after {0} minutes without activity.
+Vous ne trouvez pas votre réponse ?	Can't find your answer?
+Vue d'ensemble	Overview
+Vue globale de l'activité universitaire.	Global view of university activity.
+Vérifiez votre rendez-vous	Check your appointment
+Yennayer (Nouvel an amazigh)	Yennayer (Amazigh New Year)
+absent	absent
+absents	absent
+académiques sont gérés par l'administration.</html>	academic details are managed by the administration.</html>
+annonce envoyée	announcement sent
+annonces envoyées	announcements sent
+au	to
+aucun bloqué	none blocked
+aucun créneau	no slots
+autre(s)	other(s)
+caractères maximum).	characters maximum).
+cette demande ?	this request?
+chaque service a un responsable	every service has a manager
+compte désactivé	account deactivated
+comptes désactivés	accounts deactivated
+comptes qui peuvent gérer un service	accounts that can run a service
+comptes étudiants	student accounts
+d MMM	MMM d
+d MMM yyyy	MMM d, yyyy
+d MMMM yyyy	MMMM d, yyyy
+d MMMM yyyy 'à' HH:mm	MMMM d, yyyy 'at' HH:mm
+dd/MM 'à' HH:mm	dd/MM 'at' HH:mm
+dd/MM/yyyy 'à' HH:mm	dd/MM/yyyy 'at' HH:mm
+demande	request
+demande sélectionnée	request selected
+demandes	requests
+demandes sélectionnées	requests selected
+dont {0} bloqué(s)	{0} blocked
+du {0} au {1}	from {0} to {1}
+en attente d'une affectation	waiting for an assignment
+en brouillon.	as a draft.
+en cours ·	in progress ·
+en toute simplicité.</html>	with ease.</html>
+entrée	entry
+entrées	entries
+est maintenant responsable du service «	is now the manager of the service “
+et publiée.	and published.
+gratuit	free
+gratuit, recommandé	free, recommended
+h	h
+heures	hours
+hier à	yesterday at
+hier à {0}	yesterday at {0}
+horaire(s) libre(s) ce jour-là.	free time(s) that day.
+hors créneaux bloqués	excluding blocked slots
+ignoré	skipped
+ignorée	skipped
+il y a {0} h	{0} h ago
+il y a {0} min	{0} min ago
+jours	days
+jusqu'à sa confirmation par le responsable.	until the manager confirms it.
+l'administration	the administration
+la sélection	the selection
+le {0}	on {0}
+les étudiants choisis	the chosen students
+masqué aux étudiants	hidden from students
+min	min
+min (de 5 à 240)	min (5 to 240)
+min par rendez-vous ·	min per appointment ·
+min). Choisissez un jour et un horaire encore libres.	min). Choose a day and time that are still free.
+minutes	minutes
+non lue	unread
+non lues	unread
+ou …@	or …@
+par	by
+par l'administration.</html>	by the administration.</html>
+par rapport à hier	compared with yesterday
+place libre	free place
+place restante.	place left.
+places	places
+places libres	free places
+places restantes.	places left.
+places réservées	places booked
+plage ouverte	open range
+plages ouvertes	open ranges
+prenom.nom@univ-usto.dz ou matricule (étudiants)	firstname.lastname@univ-usto.dz or student number (students)
+publiée	published
+publiées	published
+question	question
+questions	questions
+rendez-vous	appointments
+rendez-vous (ils ne seront pas annulés).\nSupprimer quand même ce créneau ?	appointments (they will not be cancelled).\nDelete this slot anyway?
+rendez-vous ?	appointments?
+rendez-vous annulé	appointment cancelled
+rendez-vous ne peuvent plus être annulés (passés, terminés ou déjà annulés).	appointments can no longer be cancelled (past, completed or already cancelled).
+rendez-vous sélectionné	appointment selected
+rendez-vous sélectionnés	appointments selected
+rendez-vous.	appointments.
+responsable	manager
+responsable par service	manager per service
+responsables	managers
+responsables par service	managers per service
+réservé	booked
+réservés	booked
+s'affichera ici.	will appear here.
+service en ligne	service online
+service(s) désactivé(s)	service(s) deactivated
+services en ligne	services online
+sur	out of
+tous sont affectés	all are assigned
+toute la semaine	the whole week
+uniquement	only
+universitaires et gérez vos démarches<br>	and manage your procedures<br>
+utilisateur	user
+utilisateurs	users
+visible par les étudiants	visible to students
+votre service	your service
+{0} % de remplissage	{0}% filled
+{0} a annulé son rendez-vous du {1} à {2} ({3}).	{0} cancelled their appointment on {1} at {2} ({3}).
+{0} caractères au maximum.	{0} characters at most.
+{0} est le seul responsable du service « {1} ».\nCe service n'aura plus de responsable. Continuer ?	{0} is the only manager of the service “{1}”.\nThat service will have no manager. Continue?
+{0} fête(s) nationale(s) ajoutée(s).	{0} national holiday(s) added.
+{0} jour(s) sans créneau	{0} day(s) without slots
+{0} met trop de temps à répondre. Réessayez dans un instant.	{0} is taking too long to answer. Try again in a moment.
+{0} sans responsable	{0} without a manager
+{0} sur {1} réservés	{0} of {1} booked
+{0} étudiant	{0} student
+{0} étudiants	{0} students
+« Ajouter les fêtes nationales » ajoute les fêtes à date fixe des douze prochains mois. Les fêtes religieuses changent chaque année : ajoutez-les une par une.	“Add the national holidays” adds the fixed-date holidays of the next twelve months. Religious holidays change every year: add them one by one.
+·  envoyée le	·  sent on
+· ESPACE RESPONSABLE	· MANAGER SPACE
+· Heure d'Oran	· Oran time
+· Tableau de bord	· Dashboard
+· créneaux de	· slots of
+· rendez-vous de	· appointments of
+· sans service	· no service
+· statut :	· status:
+» ?\nElle disparaîtra des notifications des étudiants.	”?\nIt will disappear from the students' notifications.
+» créé. Affectez-lui un responsable et ouvrez des disponibilités.	” created. Assign it a manager and open availability.
+» enregistré.	” saved.
+» n'a plus de responsable.	” no longer has a manager.
+» à	” at
+À confirmer	To confirm
+À prévoir pour ce rendez-vous	To prepare for this appointment
+À quel service écrivez-vous ? *	Which service are you writing to? *
+À surveiller	To watch
+À venir	Upcoming
+ÉTAT	STATUS
+ÉTUDIANT	STUDENT
+Écrire au service	Write to the service
+Écrivez au service : il vous répondra dans « Mes demandes ».	Write to the service: it will reply in “My requests”.
+Écrivez d'abord une réponse pour les étudiants.	First write a reply for the students.
+Écrivez d'abord une réponse à l'étudiant.	First write a reply to the student.
+Écrivez la question (5 caractères minimum).	Write the question (at least 5 characters).
+Écrivez la réponse.	Write the answer.
+Écrivez le message.	Write the message.
+Écrivez le titre (3 caractères minimum).	Write the title (at least 3 characters).
+Écrivez votre message.	Write your message.
+Écrivez votre message…	Write your message…
+Équivalence de diplôme	Diploma equivalence
+Étudiant	Student
+Étudiants	Students
+Étudiants d'un service	Students of a service
+Étudiants de mon service	Students of my service
+Étudiants ·	Students ·
+Évolution des rendez-vous	Appointment trend
+à	at
+à confirmer	to confirm
+à l'instant	just now
+étudiant	student
+étudiant.	student.
+étudiants	students
+étudiants.	students.
+— Choisir un motif —	— Choose a reason —
+•  Portail et base de données opérationnels	•  Portal and database operational
+• … et	• … and
+‹  Retour aux services	‹  Back to services
+Cliquez pour trier par date	Click to sort by date
+Du plus ancien au plus récent (cliquez pour inverser)	Oldest to newest (click to reverse)
+Du plus récent au plus ancien (cliquez pour inverser)	Newest to oldest (click to reverse)
+Rendez-vous {0}	Appointment {0}
+Référence {0}	Reference {0}
+Annuler ce rendez-vous	Cancel this appointment
+Glissez pour élargir ou réduire le menu (double-clic : replier)	Drag to widen or narrow the menu (double-click: fold)
+Déplier le menu	Unfold the menu
+Replier le menu	Fold the menu
+Précisez votre motif *	Specify your reason *
+Précisez votre motif	Specify your reason
+Ex. Correction de mon nom sur l'attestation	E.g. Correcting my name on the certificate
+Motif :	Reason:
+Choisissez ce qui correspond le mieux à votre demande.	Choose what best matches your request.
+— Choisir votre département —	— Choose your department —
+Département *	Department *
+Choisissez votre département.	Choose your department.
+Départements	Departments
+Département actif	Active department
+Administration / Départements	Administration / Departments
+Les départements académiques, leurs services et leurs étudiants.	The academic departments, their services and their students.
++ Nouveau département	+ New department
+Un service sans département est commun à toute l'université : tous les étudiants peuvent l'utiliser. Le département des étudiants et des responsables de département se règle dans « Utilisateurs ».	A service without a department is shared by the whole university: every student can use it. The department of students and department managers is set in “Users”.
+Aucun département pour le moment. Créez le premier avec « + Nouveau département ».	No department yet. Create the first one with “+ New department”.
+Aucun service : ajoutez-en avec « Modifier ».	No service: add some with “Edit”.
+Aucun responsable de département	No department manager
+Responsable : {0}	Manager: {0}
+Modifier le département {0}	Edit the department {0}
+Nom *	Name *
+Ex. Département d'informatique	E.g. Computer science department
+Ex. Faculté des mathématiques et de l'informatique	E.g. Faculty of mathematics and computer science
+Services du département	Services of the department
+Cochez les services qui appartiennent à ce département. Un service déjà dans un autre département y est déplacé.	Tick the services that belong to this department. A service already in another department is moved here.
+Nouveau département	New department
+Modifier « {0} »	Edit “{0}”
+Le nom doit contenir entre 3 et 100 caractères.	The name must be 3 to 100 characters long.
+Description trop longue (255 caractères au maximum).	Description too long (255 characters at most).
+Un département porte déjà ce nom.	A department already has this name.
+Département « {0} » créé.	Department “{0}” created.
+Département enregistré.	Department saved.
+Impossible de charger les départements.	Could not load the departments.
+Responsable de département	Department manager
+Responsables de département	Department managers
+Département	Department
+— Aucun —	— None —
+Choisissez le département du responsable.	Choose the manager's department.
+Mon département / Services	My department / Services
+Les services de votre département, leurs responsables et leur affectation.	Your department's services, their managers and their assignment.
+Aucun service dans votre département pour le moment : l'administrateur doit y ajouter des services.	No service in your department yet: the administrator must add services to it.
+Ouvrir ce service →	Open this service →
+Impossible de charger votre département.	Could not load your department.
+Mon département	My department
+Aucun département n'est associé à ce compte. Contactez l'administration.	No department is linked to this account. Contact the administration.
+Service :	Service:
+Service sur lequel vous travaillez	Service you are working on
+{0} · {1} service(s)	{0} · {1} service(s)
+Étudiants des services du département	Students of the department's services
+Tous les étudiants du département	All the department's students
+Les étudiants qui ont eu un rendez-vous ou une demande avec un service du département.	Students who had an appointment or a request with one of the department's services.
+Tous les étudiants inscrits dans le département.	Every student enrolled in the department.
+Ce service est réservé aux étudiants de son département.	This service is only for the students of its department.
+Étudiants du département	Students of the department
+Scolarité	Registrar's office
+Orientation & insertion	Guidance & careers
+Relations internationales	International relations
+Stages et PFE – Informatique	Internships & final projects – Computer science
+Laboratoires informatiques	Computer labs
+Scolarité – Génie civil	Registrar's office – Civil engineering
+Stages et PFE – Génie civil	Internships & final projects – Civil engineering
+Bureau des examens – Génie civil	Exams office – Civil engineering
+Scolarité – Électronique	Registrar's office – Electronics
+Stages et PFE – Électronique	Internships & final projects – Electronics
+Bureau des examens – Électronique	Exams office – Electronics
+Inscriptions, attestations et suivi de votre dossier étudiant.	Registration, certificates and follow-up of your student file.
+Parcours d'études, réorientation et projet professionnel.	Study paths, changing programme and career plans.
+Bourses, logement, associations et aides du quotidien.	Grants, housing, clubs and everyday help.
+Mobilité, échanges Erasmus+ et accompagnement au départ.	Mobility, Erasmus+ exchanges and help before you leave.
+Conventions de stage, encadrement et soutenances de projets de fin d'études.	Internship agreements, supervision and final project defences.
+Accès aux salles machines, comptes et logiciels des travaux pratiques.	Access to computer rooms, accounts and lab software.
+Inscriptions, attestations et relevés de notes du département.	Registration, certificates and transcripts of the department.
+Stages en entreprise et projets de fin d'études du département.	Company internships and final projects of the department.
+Calendrier des examens, consultation des copies et recours.	Exam timetable, viewing your papers and appeals.
+USTO-MB · Bir El Djir, Oran	USTO-MB · Bir El Djir, Oran
+Faculté des mathématiques et de l'informatique · Bloc A, USTO-MB	Faculty of mathematics and computer science · Block A, USTO-MB
+Faculté d'architecture et de génie civil · Bloc C, USTO-MB	Faculty of architecture and civil engineering · Block C, USTO-MB
+Faculté de génie électrique · Bloc E, USTO-MB	Faculty of electrical engineering · Block E, USTO-MB
+Département d'informatique	Computer science department
+Département de génie civil	Civil engineering department
+Département d'électronique	Electronics department
+Faculté des mathématiques et de l'informatique	Faculty of mathematics and computer science
+Faculté d'architecture et de génie civil	Faculty of architecture and civil engineering
+Faculté de génie électrique	Faculty of electrical engineering
+Informatique	Computer science
+Mathématiques	Mathematics
+Physique	Physics
+Chimie	Chemistry
+Biologie	Biology
+Génie civil	Civil engineering
+Génie mécanique	Mechanical engineering
+Électronique	Electronics
+Électrotechnique	Electrical engineering
+Architecture	Architecture
+Licence 1	Bachelor year 1
+Licence 2	Bachelor year 2
+Licence 3	Bachelor year 3
+Master 1	Master year 1
+Master 2	Master year 2
+Doctorat	Doctorate
+Traductions (facultatif)	Translations (optional)
+<html>Ce que voient les étudiants qui utilisent l'application en arabe ou en anglais. Un champ vide : le texte français est affiché.</html>	<html>What students using the app in Arabic or English see. An empty field: the French text is shown.</html>
+Nom en arabe	Name in Arabic
+Nom en anglais	Name in English
+Description en arabe	Description in Arabic
+Description en anglais	Description in English
+Lieu en arabe	Place in Arabic
+Lieu en anglais	Place in English
+Un nom traduit est trop long (100 caractères maximum).	A translated name is too long (100 characters maximum).
+Une description traduite est trop longue (255 caractères maximum).	A translated description is too long (255 characters maximum).
+Un lieu traduit est trop long (150 caractères maximum).	A translated place is too long (150 characters maximum).
+Le mode vocal utilise Whisper sur Groq : ajoutez une clé Groq gratuite dans « Assistant › Modèle IA ».	Voice mode uses Whisper on Groq: add a free Groq key in “Assistant › AI model”.
+Pas de connexion internet : la reconnaissance vocale n'a pas pu être faite.	No internet connection: speech recognition could not be done.
+La clé Groq est refusée : vérifiez-la dans « Assistant › Modèle IA ».	The Groq key was refused: check it in “Assistant › AI model”.
+Trop de demandes vocales pour le moment : réessayez dans une minute.	Too many voice requests right now: try again in a minute.
+La reconnaissance vocale a échoué (code 	Speech recognition failed (code 
+et	and
+Arrêter l'écoute	Stop listening
+Parler à Maw3idi ({0})	Talk to Maw3idi ({0})
+Je vous écoute… parlez, puis faites une pause.	Listening… speak, then pause.
+Transcription…	Transcribing…
+Le micro n'est pas disponible. Vérifiez qu'il est branché et que l'application a le droit de l'utiliser (Mac : Réglages Système › Confidentialité › Micro).	The microphone is not available. Check that it is plugged in and that the app may use it (Mac: System Settings › Privacy › Microphone).
+La reconnaissance vocale a échoué.	Speech recognition failed.
+Je n'ai rien entendu. Appuyez sur {0} pour parler.	I didn't hear anything. Press {0} to speak.
+Dites oui pour confirmer, ou non pour annuler.	Say yes to confirm, or no to cancel.
+Je n'ai pas compris. Dites oui ou non.	I didn't understand. Say yes or no.
+Utilisez le bouton Confirmer ou Annuler, ou appuyez sur Échap.	Use the Confirm or Cancel button, or press Escape.
+Contrôle, Majuscule, V	Control, Shift, V
+Raccourci pour parler à Maw3idi : {0}	Shortcut to talk to Maw3idi: {0}
+Entrée pour ouvrir la ligne	Enter to open the row
+Espace pour la cocher	Space to tick it
+Liste des rendez-vous	List of appointments
+Filtrer par service	Filter by service
+Filtrer par statut	Filter by status
+Liste des utilisateurs	List of users
+Filtrer par rôle	Filter by role
+Statut du compte	Account status
+Liste des demandes	List of requests
+La file d'aujourd'hui. Les flèches choisissent un rendez-vous, affiché à côté	Today's queue. The arrows choose an appointment, shown alongside
+Journal d'audit : date, utilisateur et action	Audit log: date, user and action
+choisi	chosen
+disponible	available
+pas de créneau	no slot
+Calendrier des jours disponibles	Calendar of available days
+Flèches pour changer de jour, Page précédente et Page suivante pour changer de mois, Entrée pour choisir.	Arrows to change day, Page Up and Page Down to change month, Enter to choose.
+Flèches pour changer la date, Espace pour ouvrir le calendrier.	Arrows to change the date, Space to open the calendar.
+lien	link
+Précisions pour le service (facultatif)	Details for the service (optional)
+Bienvenue dans RDV USTO	Welcome to RDV USTO
+Ce guide vous montre chaque partie de l'application, ce que font ses boutons et leurs règles. Utilisez <b>→</b> et <b>←</b> ou les boutons ; <b>Échap</b> pour quitter.	This guide shows you each part of the app, what its buttons do and their rules. Use <b>→</b> and <b>←</b> or the buttons; <b>Escape</b> to quit.
+C'est parti !	You're all set!
+Maw3idi	Maw3idi
+Posez vos questions ou demandez-lui d'agir pour vous (réserver, annuler, répondre…) : il demande toujours votre confirmation avant de changer quoi que ce soit. Le micro, ou <b>Ctrl+Maj+V</b>, permet de lui parler ; il répond à voix haute.	Ask your questions or ask it to act for you (book, cancel, answer…): it always asks for your confirmation before changing anything. The microphone, or <b>Ctrl+Shift+V</b>, lets you talk to it; it answers out loud.
+Votre profil et vos notifications	Your profile and notifications
+Votre nom et votre photo, en bas du menu : un clic ouvre votre compte. La cloche, en haut de la page, affiche le nombre de notifications non lues.	Your name and photo, at the bottom of the menu: a click opens your account. The bell, at the top of the page, shows the number of unread notifications.
+La langue	Language
+Français, English ou العربية : l'application change de langue tout de suite (l'arabe s'affiche de droite à gauche). Votre choix est retenu pour vos prochaines connexions.	Français, English or العربية: the app switches language at once (Arabic reads right to left). Your choice is kept for your next sign-ins.
+Réservez en 4 étapes : le service, la date et l'heure, le motif, puis la confirmation. Vous voyez les services de votre département et ceux de toute l'université.	Book in 4 steps: the service, the date and time, the reason, then the confirmation. You see your department's services and the university-wide ones.
+Cliquez sur une carte (ou <b>Tab</b> puis <b>Espace</b>), puis sur <b>Suivant</b>. La durée d'un rendez-vous est écrite sur la carte.	Click a card (or <b>Tab</b> then <b>Space</b>), then <b>Next</b>. The length of an appointment is written on the card.
+Les règles de réservation	Booking rules
+Chaque service fixe ses règles : jusqu'à combien de jours à l'avance on réserve, le délai minimum avant le rendez-vous et le nombre de rendez-vous à venir permis. Seuls les jours en couleur ont des places ; jours fériés et fermetures sont exclus.	Each service sets its rules: how many days ahead you can book, the minimum notice before the appointment and how many upcoming appointments you may hold. Only coloured days have free places; holidays and closures are excluded.
+Tous vos rendez-vous et leur statut : <b>En attente</b> (le service doit confirmer), <b>Confirmé</b>, <b>Terminé</b>, <b>Absent</b> ou <b>Annulé</b>. Les filtres trient la liste ; un clic sur <b>Date</b> change l'ordre.	All your appointments and their status: <b>Pending</b> (the service must confirm), <b>Confirmed</b>, <b>Done</b>, <b>Absent</b> or <b>Cancelled</b>. The filters sort the list; a click on <b>Date</b> changes the order.
+Détails et annulation	Details and cancelling
+Cliquez sur une ligne pour voir les détails. Cochez des lignes pour les annuler. Règle : seul un rendez-vous à venir s'annule, et avant le délai fixé par le service (par exemple 24 h avant).	Click a row to see its details. Tick rows to cancel them. Rule: only an upcoming appointment can be cancelled, and before the deadline set by the service (for example 24 h before).
+Confirmations, reports, annulations et annonces des services arrivent ici. <b>Tout marquer comme lu</b> les vide d'un coup.	Confirmations, rescheduling, cancellations and services' announcements arrive here. <b>Mark all as read</b> clears them at once.
+Votre photo et vos informations, l'<b>apparence</b> (clair ou sombre, couleur) et la <b>sécurité</b> pour changer votre mot de passe. Vous pouvez vous connecter avec votre e-mail ou votre matricule.	Your photo and details, the <b>appearance</b> (light or dark, colour) and <b>security</b> to change your password. You can sign in with your e-mail or your student number.
+Les questions fréquentes de chaque service. Si la réponse n'y est pas, <b>Écrire au service</b> envoie une demande ; la réponse arrive dans <b>Mes demandes</b> et dans vos notifications.	Each service's frequently asked questions. If the answer isn't there, <b>Write to the service</b> sends a request; the answer arrives in <b>My requests</b> and in your notifications.
+La file du jour du service : chaque rendez-vous avec son heure et son statut. Choisissez une ligne : l'étudiant et son motif s'affichent à côté.	The service's queue for today: each appointment with its time and status. Choose a row: the student and their reason appear alongside.
+Raccourcis	Shortcuts
+<b>Exporter la liste</b> enregistre la file du jour dans un fichier ; <b>Gérer les disponibilités</b> ouvre votre planning.	<b>Export the list</b> saves today's queue to a file; <b>Manage availability</b> opens your schedule.
+Tous les rendez-vous du service. Ouvrez une ligne pour agir : <b>Confirmer</b> une demande en attente, <b>Refuser</b> ou <b>Annuler</b>, <b>Reporter</b> à une heure libre, <b>Marquer terminé</b> après la visite. L'étudiant est prévenu à chaque changement.	All the service's appointments. Open a row to act: <b>Confirm</b> a pending one, <b>Decline</b> or <b>Cancel</b>, <b>Reschedule</b> to a free time, <b>Mark done</b> after the visit. The student is told of every change.
+Votre semaine en un coup d'œil : chaque bloc est un créneau avec ses places réservées. Les flèches changent de semaine.	Your week at a glance: each block is a time slot with its booked places. The arrows change the week.
+Choisissez le jour, l'heure de début et de fin et la capacité. Règle : un créneau dure au moins un rendez-vous ; un créneau <b>bloqué</b> n'est plus proposé aux étudiants.	Choose the day, the start and end time and the capacity. Rule: a slot lasts at least one appointment; a <b>blocked</b> slot is no longer offered to students.
+Les messages écrits depuis « Aide ». <b>Ouvrir la demande</b> pour la lire et répondre ; <b>Mettre en examen</b> montre que vous la traitez ; <b>Accepter</b> ou <b>Refuser</b> la clôt. L'étudiant voit votre réponse.	Messages written from “Help”. <b>Open the request</b> to read and answer it; <b>Put under review</b> shows you are handling it; <b>Accept</b> or <b>Decline</b> closes it. The student sees your answer.
+<b>+ Ajouter une question</b> : écrivez une fois la réponse aux questions qui reviennent ; les étudiants la lisent dans « Aide » avant d'écrire.	<b>+ Add a question</b>: write once the answer to questions that come back; students read it in “Help” before writing.
+<b>+ Nouvelle annonce</b> prévient les étudiants concernés dans leurs notifications : fermeture, changement d'horaire, date limite.	<b>+ New announcement</b> tells the students concerned in their notifications: closure, change of hours, deadline.
+L'activité du service semaine par semaine : rendez-vous traités, en attente et annulés.	The service's activity week by week: handled, pending and cancelled appointments.
+Votre profil et les <b>règles de réservation</b> : jours à l'avance, délai minimum, rendez-vous maximum par étudiant, délai d'annulation, confirmation automatique. Aussi les <b>fermetures</b> exceptionnelles et les <b>instructions</b> « À prévoir » montrées aux étudiants.	Your profile and the <b>booking rules</b>: days ahead, minimum notice, maximum appointments per student, cancellation deadline, automatic confirmation. Also exceptional <b>closures</b> and the “What to bring” <b>instructions</b> shown to students.
+Tous les services de votre département et leur responsable. <b>Ouvrir ce service</b> affiche son tableau de bord ; <b>+ Affecter un responsable</b> choisit qui le gère.	All your department's services and their manager. <b>Open this service</b> shows its dashboard; <b>+ Assign a manager</b> chooses who runs it.
+Choisir le service	Choose the service
+Vous gérez tous les services du département : choisissez ici celui que vous voulez voir. Les pages Rendez-vous, Disponibilités, Demandes, Paramètres… suivent ce choix.	You run every service of the department: choose here the one you want to see. The Appointments, Availability, Requests, Settings… pages follow this choice.
+L'activité de toute l'université : rendez-vous du jour, services ouverts, responsables, taux de présence et points à surveiller.	Activity across the university: today's appointments, open services, managers, attendance rate and points to watch.
+<b>+ Nouveau département</b> en crée un ; <b>Modifier</b> change son nom, ses traductions et ses services. Les étudiants choisissent leur département à l'inscription.	<b>+ New department</b> creates one; <b>Edit</b> changes its name, translations and services. Students choose their department when they sign up.
+<b>+ Nouveau service</b> crée un service (nom, icône, durée, lieu, description, traductions) ; <b>Gérer</b> le modifie. Un service <b>inactif</b> n'est plus proposé aux étudiants.	<b>+ New service</b> creates a service (name, icon, length, place, description, translations); <b>Manage</b> edits it. An <b>inactive</b> service is no longer offered to students.
+Chaque service doit avoir un responsable. <b>+ Affecter un responsable</b> choisit qui le gère ; <b>Créer un compte responsable</b> en ajoute un.	Every service needs a manager. <b>+ Assign a manager</b> chooses who runs it; <b>Create a manager account</b> adds one.
+Tous les comptes. <b>+ Ajouter</b> en crée un ; <b>Modifier</b> change le rôle, le service ou le département, désactive le compte ou <b>réinitialise le mot de passe</b> (un mot de passe temporaire, à changer à la connexion). Un compte bloqué après trop d'erreurs se <b>débloque</b> ici.	All accounts. <b>+ Add</b> creates one; <b>Edit</b> changes the role, service or department, deactivates the account or <b>resets the password</b> (a temporary one, to change at sign-in). An account locked after too many errors is <b>unlocked</b> here.
+Tous les rendez-vous de tous les services, avec des filtres par service et par statut. <b>Détails</b> ouvre un rendez-vous.	All appointments of all services, with filters by service and status. <b>Details</b> opens an appointment.
+Les chiffres mois par mois et leur répartition. <b>Exporter (CSV)</b> les enregistre pour Excel.	Month-by-month figures and their breakdown. <b>Export (CSV)</b> saves them for Excel.
+Une annonce à toute l'université, à un département ou à un service ; elle arrive dans les notifications des personnes concernées.	An announcement to the whole university, a department or a service; it arrives in the notifications of the people concerned.
+Paramètres de la plateforme	Platform settings
+<b>Maintenance</b> ferme l'application aux étudiants pendant une intervention ; <b>Jours fériés</b> bloque ces jours partout ; <b>Inscriptions</b> ouvre ou ferme la création de comptes ; <b>Sessions</b> règle la déconnexion automatique et le blocage après des erreurs de mot de passe.	<b>Maintenance</b> closes the app to students during work; <b>Holidays</b> blocks those days everywhere; <b>Registrations</b> opens or closes account creation; <b>Sessions</b> sets automatic sign-out and locking after password errors.
+Chaque opération de l'administration est enregistrée ici : qui, quand et quoi. Il ne peut pas être modifié.	Every administration operation is recorded here: who, when and what. It cannot be changed.
+Passer le guide	Skip the guide
+Terminer	Finish
+ÉTAPE {0} SUR {1}	STEP {0} OF {1}
+Guide de l'application	App guide
+Guide	Guide
+Revoir le guide de l'application (F1)	Replay the app guide (F1)
+Vous pouvez revoir ce guide à tout moment avec le bouton <b>?</b> en haut, à côté de la cloche, ou la touche <b>F1</b>.	You can replay this guide at any time with the <b>?</b> button at the top, next to the bell, or the <b>F1</b> key.
+Maw3idi n'est pas encore disponible	Maw3idi is not available yet
+Le modèle d'intelligence artificielle n'a pas encore été choisi. Seul l'administrateur peut le faire : contactez l'administration, puis réessayez.	The artificial intelligence model has not been chosen yet. Only the administrator can do it: contact the administration, then try again.
+Réessayer	Try again
+Le mode vocal a besoin d'une clé Groq gratuite : l'administrateur l'ajoute dans « Assistant › Modèle IA ».	Voice mode needs a free Groq key: the administrator adds it in “Assistant › AI model”.
+La clé Groq est refusée : l'administrateur doit la vérifier dans « Maw3idi › Modèle IA ».	The Groq key was refused: the administrator must check it in “Maw3idi › AI model”.
+Ce créneau est trop court : un rendez-vous de ce service dure {0} min.	This slot is too short: an appointment at this service lasts {0} min.
+Capacité impossible : ce créneau peut recevoir au plus {0} rendez-vous de {1} min.	Impossible capacity: this slot can hold at most {0} appointments of {1} min.
+Cet horaire n'est pas ouvert à la réservation. Choisissez une heure proposée.	This time is not open for booking. Choose one of the times offered.
+Cet horaire vient d'être réservé par quelqu'un d'autre. Choisissez une autre heure.	This time has just been booked by someone else. Choose another time.
+Ce créneau est complet. Choisissez une autre heure ou un autre jour.	This slot is full. Choose another time or another day.
+Le nom et le logo de l'université, sur tous les écrans.	The university's name and logo, on every screen.
+Retirer le fond automatiquement (conseillé)	Remove the background automatically (recommended)
+Choisir un logo…	Choose a logo…
+Logo d'origine	Original logo
+Enregistrer l'identité	Save the identity
+Le logo d'origine sera rétabli à l'enregistrement.	The original logo will be restored when you save.
+Logo	Logo
+Thème clair	Light theme
+Thème sombre	Dark theme
+PNG, JPG ou GIF, 4 Mo maximum. Un logo sur fond blanc (ou d'une seule couleur) perd ce fond : il ne fait plus de carré blanc en thème sombre. Un PNG déjà transparent est gardé tel quel.	PNG, JPG or GIF, 4 MB maximum. A logo on a white (or single-colour) background loses it: no more white square in dark theme. A PNG that is already transparent is kept as it is.
+Sigle *	Short name *
+Nom complet (français) *	Full name (French) *
+Ex. Université des Sciences et de la Technologie d'Oran	e.g. Université des Sciences et de la Technologie d'Oran
+Le sigle s'affiche dans la barre du haut et le titre des fenêtres ; le nom complet sous le sigle, en bas de l'écran et sur l'écran de connexion. Sans traduction, le nom français est affiché.	The short name shows in the top bar and window titles; the full name under it, at the bottom of the screen and on the sign-in screen. Without a translation, the French name is shown.
+Choisir le logo de l'université	Choose the university's logo
+Images (PNG, JPG, GIF)	Images (PNG, JPG, GIF)
+Ce fichier dépasse 4 Mo : choisissez une image plus légère.	This file is over 4 MB: choose a lighter image.
+Ce fichier n'est pas une image lisible.	This file is not a readable image.
+Aperçu prêt : cliquez sur « Enregistrer l'identité » pour l'appliquer.	Preview ready: click “Save the identity” to apply it.
+Le sigle doit contenir entre 2 et 40 caractères.	The short name must have 2 to 40 characters.
+Le nom complet doit contenir entre 3 et 150 caractères.	The full name must have 3 to 150 characters.
+Identité enregistrée : elle s'affiche sur tous les écrans.	Identity saved: it shows on every screen.
+L'enregistrement a échoué. Vérifiez que database/branding.sql a été exécuté.	Saving failed. Check that database/branding.sql was run.
+Aperçu du logo en thème sombre	Logo preview in dark theme
+Aperçu du logo en thème clair	Logo preview in light theme
+Connexion	Sign in
+Créer un compte	Create an account
+PORTAIL DE RENDEZ-VOUS	APPOINTMENT PORTAL
+PILOTAGE UNIVERSITAIRE	UNIVERSITY STEERING
+Contactez l'administration de l'université pour réinitialiser votre mot de passe.	Contact the university's administration to reset your password.
+Rappel : votre rendez-vous {0} ({1}) est demain, le {2} à {3}.	Reminder: your appointment {0} ({1}) is tomorrow, {2} at {3}.
+Rappel : votre rendez-vous {0} ({1}) est aujourd'hui à {2}.	Reminder: your appointment {0} ({1}) is today at {2}.
+Lieu : {0}	Place: {0}
+Réglages de la base introuvables : copiez db.properties dans le dossier .rdv-usto de votre dossier personnel.	Database settings not found: copy db.properties into the .rdv-usto folder of your home folder.
+Réduire les animations	Reduce motion
+Les éléments ne glissent plus et ne rebondissent plus : ils apparaissent simplement. Par défaut, suit le réglage « Réduire les animations » de l'ordinateur.	Things no longer slide or bounce: they simply appear. By default, follows the computer's “Reduce motion” setting.
+JUSTIFICATIF DE RENDEZ-VOUS	APPOINTMENT RECEIPT
+Présentez ce justificatif, imprimé ou sur votre téléphone, au guichet du service, cinq minutes avant l'heure. Pour annuler, utilisez « Mes rendez-vous » dans l'application.	Show this receipt, printed or on your phone, at the service's desk five minutes before the time. To cancel, use “My appointments” in the app.
+Émis le {0} à {1}	Issued on {0} at {1}
+Portail de rendez-vous	Appointment portal
+Justificatif {0}	Receipt {0}
+Justificatif enregistré : {0}	Receipt saved: {0}
+Ce rendez-vous n'existe plus.	This appointment no longer exists.
+Le justificatif n'a pas pu être créé. Vérifiez la connexion à la base de données.	The receipt could not be created. Check the database connection.
+Justificatif	Receipt
+Votre rendez-vous {0} ({1}, {2} à {3}) est enregistré : votre justificatif PDF est prêt.	Your appointment {0} ({1}, {2} at {3}) is booked: your PDF receipt is ready.
+Cliquez ici pour ouvrir le justificatif (PDF).	Click here to open the receipt (PDF).
+Justificatif PDF	PDF receipt
+Télécharger le justificatif (PDF)	Download the receipt (PDF)
+Signature électronique	Electronic signature
+Ce justificatif est produit et scellé par le portail de rendez-vous. Le service et l'administration peuvent le vérifier avec ce code :	This receipt is produced and sealed by the appointment portal. The service and the administration can check it with this code:
+Vérifier un justificatif	Check a receipt
+Saisissez le code imprimé sous la signature électronique du justificatif présenté par l'étudiant.	Type the code printed under the electronic signature of the receipt the student shows.
+Code de vérification	Verification code
+Vérifier	Check
+La vérification a échoué. Vérifiez la connexion à la base de données.	The check failed. Check the database connection.
+Justificatif authentique	Genuine receipt
+Statut actuel	Current status
+Un code a 12 caractères (ex. K7QF-9MZD-2XAB).	A code has 12 characters (e.g. K7QF-9MZD-2XAB).
+Aucun rendez-vous ne correspond à ce code	No appointment matches this code
+Vérifiez la saisie. Sinon, le justificatif est faux, a été modifié, ou concerne un autre service.	Check what you typed. Otherwise the receipt is false, was altered, or belongs to another service.
+
+# Support (help desk) and help requests
+(Voir la conversation avec Maw3idi.)	(See the conversation with Maw3idi.)
++ Nouvelle demande	+ New request
+Actions rapides	Quick actions
+Actualiser	Refresh
+Ajoutez un détail si vous voulez (facultatif)…	Add a detail if you like (optional)…
+Aucun rendez-vous.	No appointments.
+Aucun étudiant trouvé.	No student found.
+Aucune demande d'aide.	No help requests.
+Aucune demande ici.	No requests here.
+Aucune demande pour le moment. Vous pouvez aussi écrire à l'assistant : s'il ne trouve pas, il transmet au support avec « Parler au support ».	No requests yet. You can also write to the assistant: if it can't help, it passes your problem to support with "Talk to support".
+Aucune notification.	No notifications.
+Autre	Other
+Catégorie	Category
+Ce que l'étudiant a vu dans l'application.	What the student saw in the app.
+Cet étudiant n'existe plus.	This student no longer exists.
+Cette demande vient de Maw3idi : l'étudiant n'a pas à tout réexpliquer.	This request comes from Maw3idi: the student doesn't have to explain everything again.
+Chaque action est inscrite au journal d'audit.	Every action is written to the audit log.
+Chaque nouvelle demande et chaque réponse d'un étudiant arrive ici ; un clic ouvre les demandes d'aide.	Every new request and every student reply arrives here; a click opens the help requests.
+Cherchez un étudiant par nom, e-mail, matricule ou référence de rendez-vous. Son dossier montre son compte, ses rendez-vous et ses dernières notifications, en <b>lecture seule</b>.	Find a student by name, e-mail, student number or appointment reference. Their file shows their account, appointments and latest notifications, <b>read only</b>.
+Choisissez d'abord un rendez-vous.	Choose an appointment first.
+Comment un étudiant change-t-il son mot de passe ?	How does a student change their password?
+Compte et connexion	Account and sign-in
+Contacter le support	Contact support
+Conversation {0}	Conversation {0}
+Créée le	Created on
+Dans un dossier : <b>Donner un mot de passe temporaire</b>, <b>Débloquer le compte</b>, <b>Vérifier un justificatif</b>, et <b>Renvoyer le justificatif</b> d'un rendez-vous. Règle : ces actions ne concernent que les comptes étudiants et sont inscrites au journal d'audit.	In a file: <b>Give a temporary password</b>, <b>Unlock the account</b>, <b>Verify a receipt</b>, and <b>Send the receipt again</b> for an appointment. Rule: these actions only apply to student accounts and are written to the audit log.
+Demande rouverte.	Request reopened.
+Demande résolue : l'étudiant est prévenu.	Request solved: the student has been told.
+Demande {0} envoyée au support. La réponse arrivera dans « Support » et dans vos notifications.	Request {0} sent to support. The answer will arrive in "Support" and in your notifications.
+Demandes d'aide	Help requests
+Dernière activité	Last activity
+Dernières notifications reçues	Latest notifications received
+Donner un mot de passe temporaire	Give a temporary password
+Donner un mot de passe temporaire à {0} ? Son mot de passe actuel ne marchera plus.	Give {0} a temporary password? Their current password will stop working.
+Dossier de l'étudiant	Student's file
+Dossiers étudiants	Student files
+En attente de l'étudiant	Waiting for the student
+Envoi…	Sending…
+Envoyer au support	Send to support
+Espace étudiant / Support	Student area / Support
+Ex. Je n'arrive pas à me connecter	E.g. I can't sign in
+Expliquez votre problème en quelques mots.	Explain your problem in a few words.
+Expliquez votre problème…	Explain your problem…
+Impossible de charger le dossier. Vérifiez la connexion à la base de données.	Could not load the file. Check the database connection.
+Impossible de charger les demandes. Vérifiez la connexion à la base de données.	Could not load the requests. Check the database connection.
+Impossible de charger les messages.	Could not load the messages.
+Impossible de charger vos demandes. Vérifiez la connexion à la base de données.	Could not load your requests. Check the database connection.
+Justificatif {0} renvoyé : l'étudiant le retrouve dans ses notifications.	Receipt {0} sent again: the student will find it in their notifications.
+L'action n'a pas pu être enregistrée.	The action could not be saved.
+La demande n'a pas pu être envoyée. Vérifiez la connexion à la base de données.	The request could not be sent. Check the database connection.
+La recherche a échoué. Vérifiez la connexion à la base de données.	The search failed. Check the database connection.
+Le compte n'est pas bloqué.	The account is not locked.
+Le message n'a pas pu être envoyé.	The message could not be sent.
+Le support a répondu à votre demande d'aide {0} « {1} ».	Support answered your help request {0} "{1}".
+Lecture seule : un rendez-vous se modifie dans le service concerné.	Read only: an appointment is changed by its service.
+Les demandes des étudiants arrivent ici, y compris celles que Maw3idi vous transmet avec toute la conversation. Le chiffre sur le menu compte celles qui attendent le support.	Students' requests arrive here, including those Maw3idi passes on with the whole conversation. The number on the menu counts those waiting for support.
+Les demandes des étudiants, y compris celles transmises par Maw3idi.	Students' requests, including those passed on by Maw3idi.
+Liste des demandes d'aide	List of help requests
+Marquer comme résolue	Mark as solved
+Masquer la conversation avec Maw3idi	Hide the conversation with Maw3idi
+Message envoyé au support.	Message sent to support.
+Messages	Messages
+Nom, e-mail, matricule ou référence (RDV-0013)…	Name, e-mail, student number or reference (RDV-0013)…
+Nouvelle demande d'aide {0} de {1} : « {2} ».	New help request {0} from {1}: "{2}".
+Ouvrez une ligne : <b>Prendre en charge</b>, répondez, puis <b>Marquer comme résolue</b>. Après votre réponse, la demande passe <b>En attente de l'étudiant</b> ; s'il répond, elle revient vers vous. ⚠ signale une demande sans réponse depuis 24 h.	Open a row: <b>Take it</b>, answer, then <b>Mark as solved</b>. After your answer the request becomes <b>Waiting for the student</b>; if they reply, it comes back to you. ⚠ marks a request unanswered for 24 h.
+Ouvrir le justificatif (PDF)	Open the receipt (PDF)
+Parler au support	Talk to support
+Personne pour l'instant	Nobody yet
+Pièce jointe	Attachment
+Prendre en charge	Take it
+Pris en charge par	Handled by
+Que signifie un rendez-vous « En attente » ?	What does a "Pending" appointment mean?
+Quels services existent ?	Which services exist?
+Rechercher un étudiant	Search for a student
+Rechercher un étudiant, un sujet ou #0012…	Search a student, a subject or #0012…
+Rechercher une demande	Search a request
+Recherche…	Searching…
+Rendez-vous de l'étudiant	Student's appointments
+Renvoyer le justificatif à l'étudiant	Send the receipt to the student again
+Reprendre la demande	Take over the request
+Retrouvez un étudiant pour comprendre son problème : compte, rendez-vous, notifications.	Find a student to understand their problem: account, appointments, notifications.
+Rouvrir	Reopen
+Répondre	Reply
+Réponse envoyée : l'étudiant est prévenu.	Answer sent: the student has been told.
+Réservation	Booking
+Résolue	Solved
+Résolues	Solved
+Sujet	Subject
+Support	Support
+Support / Demandes d'aide	Support / Help requests
+Support / Dossiers étudiants	Support / Student files
+Support / Paramètres	Support / Settings
+Tapez au moins 2 caractères.	Type at least 2 characters.
+Traiter une demande	Handling a request
+Transmettre au support ?	Pass it to support?
+Transmise par Maw3idi	Passed on by Maw3idi
+Un problème de compte, de réservation ou de justificatif ? <b>+ Nouvelle demande</b> écrit à l'équipe support ; sa réponse arrive ici et dans vos notifications. Depuis Maw3idi, <b>Parler au support</b> transmet aussi votre conversation.	A problem with your account, a booking or a receipt? <b>+ New request</b> writes to the support team; their answer arrives here and in your notifications. From Maw3idi, <b>Talk to support</b> also passes on your conversation.
+Un problème de compte, de réservation ou de justificatif ? L'équipe support vous répond ici.	A problem with your account, a booking or a receipt? The support team answers you here.
+Une personne de l'équipe support reprend votre demande, avec cette conversation.	A person from the support team takes over your request, with this conversation.
+Une personne de l'équipe support vous répond ici et dans vos notifications, en général dans la journée.	A person from the support team answers you here and in your notifications, usually within the day.
+Voir la conversation avec Maw3idi	See the conversation with Maw3idi
+Votre conversation avec Maw3idi	Your conversation with Maw3idi
+Votre conversation avec Maw3idi sera jointe : vous n'avez pas à tout réexpliquer.	Your conversation with Maw3idi will be attached: you don't have to explain everything again.
+Votre demande d'aide {0} « {1} » est résolue.	Your help request {0} "{1}" is solved.
+Votre message	Your message
+Votre message au support…	Your message to support…
+Votre nom et votre e-mail sont gérés par l'administration.	Your name and e-mail are managed by the administration.
+Votre profil, l'apparence et votre mot de passe.	Your profile, appearance and password.
+Votre réponse à l'étudiant…	Your answer to the student…
+Vous	You
+Vous traitez cette demande.	You are handling this request.
+jusqu'à {0}	until {0}
+via Maw3idi	via Maw3idi
+{0} a répondu à la demande d'aide {1}.	{0} replied to help request {1}.
+{0} · Support	{0} · Support
+{0} étudiant(s) trouvé(s). Cliquez pour ouvrir le dossier.	{0} student(s) found. Click to open the file.
+À traiter	To handle
+Écrivez un sujet.	Write a subject.
+État du compte	Account status
+Étudiants trouvés	Students found
+# support, part 2: consent and read-only view, activity, internal notes, transfer
+L'étudiant n'a pas autorisé la consultation de son compte. Demandez-lui de cocher « J'autorise le support à consulter mon compte » sur sa demande d'aide.	The student has not allowed you to view their account. Ask them to tick “I allow support to view my account” on their help request.
+Voir comme l'étudiant	View as the student
+Compte de {0} (lecture seule)	{0}'s account (read only)
+Mode consultation : lecture seule — compte de {0}	Viewing mode: read only — {0}'s account
+Autorisé par l'étudiant sur la demande {0}. Rien ne peut être modifié ; l'étudiant est prévenu de cette consultation.	Allowed by the student on request {0}. Nothing can be changed; the student is told about this visit.
+Pages de l'étudiant	Student's pages
+Activité du compte	Account activity
+Connexions, mots de passe erronés, rendez-vous, notifications reçues et demandes : la cause d'un problème se voit souvent ici.	Sign-ins, wrong passwords, appointments, notifications received and requests: the cause of a problem often shows here.
+Autorisé par l'étudiant sur la demande {0}.	Allowed by the student on request {0}.
+L'étudiant ne l'a pas autorisé sur une demande ouverte.	The student has not allowed it on an open request.
+Consultation du compte autorisée par l'étudiant (demande {0}) : lecture seule, l'étudiant est prévenu.	Account viewing allowed by the student (request {0}): read only, the student is told.
+Consultation du compte : l'étudiant doit d'abord l'autoriser sur une demande d'aide ouverte.	Account viewing: the student must first allow it on an open help request.
+7 derniers jours : {0} mot(s) de passe erroné(s), {1} blocage(s) du compte.	Last 7 days: {0} wrong password(s), {1} account lock(s).
+{0} rendez-vous annulé(s) ou manqué(s).	{0} cancelled or missed appointment(s).
+Tout	All
+Compte	Account
+Demandes	Requests
+Rien pour le moment.	Nothing yet.
+Notification	Notification
+Demande	Request
+par {0}	by {0}
+Transférée au service {0}	Transferred to {0}
+Accès au compte	Account access
+Autorisé par l'étudiant	Allowed by the student
+Non autorisé	Not allowed
+Transférée à	Transferred to
+Aucun service	No service
+Transférer au service	Transfer to a service
+Le problème relève d'un service (document, note, décision) : la demande lui est envoyée au nom de l'étudiant.	The problem belongs to a service (document, grade, decision): the request is sent to it in the student's name.
+Ouvre le compte de l'étudiant en lecture seule ; l'étudiant est prévenu.	Opens the student's account in read-only mode; the student is told.
+L'étudiant ne l'a pas autorisé sur cette demande.	The student has not allowed it on this request.
+Une demande au nom de {0} est envoyée au service choisi. Ses responsables la traitent dans « Demandes », l'étudiant suit la réponse dans Aide › Mes demandes, et cette demande d'aide est close.	A request in {0}'s name is sent to the chosen service. Its managers handle it in “Requests”, the student follows the answer in Help › My requests, and this help request is closed.
+Message pour le service	Message for the service
+Demande transmise au service {0} : l'étudiant est prévenu.	Request passed on to {0}: the student is told.
+Réponse à l'étudiant	Reply to the student
+Note interne	Internal note
+Une note pour l'équipe support : l'étudiant ne la verra pas…	A note for the support team: the student will not see it…
+Invisible pour l'étudiant.	Hidden from the student.
+L'étudiant est prévenu.	The student is told.
+Ajouter la note	Add the note
+invisible pour l'étudiant	hidden from the student
+Note interne ajoutée (l'étudiant ne la voit pas).	Internal note added (the student cannot see it).
+J'autorise le support à consulter mon compte (lecture seule) pour cette demande	I allow support to view my account (read only) for this request
+Le support voit alors vos rendez-vous et notifications sans rien pouvoir modifier. Chaque consultation vous est signalée.	Support then sees your appointments and notifications without being able to change anything. You are told each time.
+Connexion réussie	Signed in
+Mot de passe erroné	Wrong password
+Compte bloqué après trop de mots de passe erronés	Account locked after too many wrong passwords
+Tentative de connexion pendant le blocage	Sign-in attempt while locked
+Mot de passe changé par l'étudiant	Password changed by the student
+Mot de passe temporaire donné	Temporary password given
+Compte débloqué	Account unlocked
+Compte consulté par le support (demande {0})	Account viewed by support (request {0})
+Rendez-vous {0} pris : {1}, le {2} à {3} ({4})	Appointment {0} booked: {1}, on {2} at {3} ({4})
+Demande d'aide {0} envoyée : « {1} »	Help request {0} sent: “{1}”
+Demande écrite au service {0} : « {1} »	Request written to {0}: “{1}”
+Votre demande d'aide {0} a été transmise au service {1}.	Your help request {0} was passed on to {1}.
+{0} (support) a consulté votre compte pour votre demande d'aide {1}.	{0} (support) viewed your account for your help request {1}.
+# support AI reply draft, QR code on the receipt
+Ajoutez une clé Claude dans « Modèle IA ».	Add a Claude key in “AI model”.
+Proposer une réponse (IA)	Suggest a reply (AI)
+L'IA lit la demande, la conversation et l'activité du compte, puis écrit un brouillon. Rien n'est envoyé sans vous.	The AI reads the request, the conversation and the account activity, then writes a draft. Nothing is sent without you.
+Remplacer le texte déjà écrit par le brouillon de l'IA ?	Replace the text already written with the AI draft?
+L'IA rédige un brouillon…	The AI is writing a draft…
+Brouillon proposé par l'IA : relisez-le et corrigez-le avant d'envoyer.	Draft suggested by the AI: read and correct it before sending.
+Scannez le QR code du justificatif présenté par l'étudiant, ou saisissez le code imprimé sous la signature électronique.	Scan the QR code of the receipt shown by the student, or type the code printed under the electronic signature.
+Marquer l'arrivée (En cours)	Mark as arrived (In progress)
+L'arrivée de l'étudiant est déjà enregistrée.	The student's arrival is already recorded.
+Ce rendez-vous n'attend plus l'étudiant.	This appointment is no longer waiting for the student.
+Ce rendez-vous n'est pas aujourd'hui : l'arrivée ne peut pas être enregistrée.	This appointment is not today: the arrival cannot be recorded.
+À scanner au guichet	Scan at the desk
+
+# --- Calendar file, rating, waiting list, support booking (December 2026) ---
+Ajouter à mon calendrier	Add to my calendar
+Annuler le rendez-vous {0} ({1}, {2} à {3}) à la demande de l'étudiant ?\nL'étudiant et le service sont prévenus.	Cancel appointment {0} ({1}, {2} at {3}) at the student's request?\nThe student and the service will be notified.
+Aucun avis.	No reviews.
+Aucune note pour le moment.	No ratings yet.
+Ce jour est complet.	This day is full.
+Ce jour est déjà passé.	This day has already passed.
+Ce rendez-vous est terminé : donnez votre avis en un clic.	This appointment is over: give your opinion in one click.
+Ce rendez-vous ne peut plus être annulé.	This appointment can no longer be cancelled.
+Ce rendez-vous ne peut plus être déplacé.	This appointment can no longer be moved.
+Choisissez de 1 à 5 étoiles.	Choose 1 to 5 stars.
+Cliquez ici pour réserver.	Click here to book.
+Comment s'est passé votre rendez-vous ?	How did your appointment go?
+Correct	Fine
+Dans une heure : rendez-vous {0}	In one hour: {0} appointment
+Demain : rendez-vous {0}	Tomorrow: {0} appointment
+Derniers avis	Latest reviews
+Donner mon avis	Give my opinion
+Donnez votre avis : cliquez ici pour noter ce rendez-vous (1 à 5 étoiles).	Give your opinion: click here to rate this appointment (1 to 5 stars).
+Déplacer	Move
+Déplacer le rendez-vous {0}	Move appointment {0}
+Envoyer mon avis	Send my opinion
+Fichier enregistré : {0}	File saved: {0}
+Il reste des places ce jour-là : réservez directement.	There are still places that day: book directly.
+Insatisfait	Dissatisfied
+Inscrivez-vous sur la liste d'attente : si une place se libère ce jour-là, vous êtes prévenu dans vos notifications.	Join the waiting list: if a place frees up that day, you will be told in your notifications.
+L'avis n'a pas pu être enregistré. Réessayez.	Your opinion could not be saved. Try again.
+L'étudiant est prévenu du nouvel horaire. L'ancien horaire est libéré.	The student is told the new time. The old time is freed.
+La liste d'attente n'a pas pu être mise à jour.	The waiting list could not be updated.
+Le compte est désactivé.	The account is disabled.
+Le fichier du calendrier n'a pas pu être créé.	The calendar file could not be created.
+Liste d'attente : une place s'est libérée le {0} ({1}). Réservez-la vite.	Waiting list: a place freed up on {0} ({1}). Book it quickly.
+Liste d'attente : {0}, {1}. Vous êtes en position {2}.	Waiting list: {0}, {1}. You are number {2} in line.
+M'inscrire sur la liste d'attente	Join the waiting list
+Merci ! Votre avis a été transmis au service.	Thank you! Your opinion was sent to the service.
+Note de 1 à 5 étoiles	Rating from 1 to 5 stars
+Notes données par les étudiants après un rendez-vous terminé.	Ratings given by students after a finished appointment.
+Personne en liste d'attente.	Nobody on the waiting list.
+Plus tard	Later
+Position {0}. Vous serez prévenu si une place se libère ce jour-là.	Number {0} in line. You will be told if a place frees up that day.
+Pour un étudiant qui appelle ou vient au guichet : prendre, déplacer ou annuler un rendez-vous à sa demande. L'étudiant est prévenu.	For a student who calls or comes to the desk: book, move or cancel an appointment at their request. The student is notified.
+Pour un étudiant qui appelle ou vient au guichet. Les règles du service s'appliquent ; l'étudiant reçoit son justificatif.	For a student who calls or comes to the desk. The service's rules apply; the student receives the receipt.
+Prendre le rendez-vous	Book the appointment
+Prendre un rendez-vous pour l'étudiant	Book an appointment for the student
+Prendre un rendez-vous pour {0}	Book an appointment for {0}
+Présentez votre justificatif au guichet, cinq minutes avant l'heure.	Show your receipt at the desk, five minutes before the time.
+Quitter la liste	Leave the list
+Rendez-vous {0} annulé : l'étudiant et le service sont prévenus.	Appointment {0} cancelled: the student and the service are notified.
+Rendez-vous {0} déplacé ({1}) : l'étudiant est prévenu.	Appointment {0} moved ({1}): the student is notified.
+Rendez-vous {0} pris pour l'étudiant ({1}) : il reçoit son justificatif.	Appointment {0} booked for the student ({1}): they receive the receipt.
+Rendez-vous {0} – {1}	Appointment {0} – {1}
+Satisfaction des étudiants	Student satisfaction
+Satisfait	Satisfied
+Seul un rendez-vous terminé peut être noté.	Only a finished appointment can be rated.
+Seul un rendez-vous à venir (en attente ou confirmé) peut être modifié.	Only an upcoming appointment (pending or confirmed) can be changed.
+Très insatisfait	Very dissatisfied
+Très satisfait	Very satisfied
+Un commentaire ? (facultatif)	A comment? (optional)
+Un fichier .ics pour le calendrier de votre ordinateur ou de votre téléphone, avec un rappel la veille et une heure avant.	An .ics file for your computer's or phone's calendar, with a reminder the day before and one hour before.
+Un rendez-vous terminé attend votre avis.	A finished appointment is waiting for your opinion.
+Une place s'est libérée : choisissez une autre date puis revenez sur ce jour pour voir l'horaire libre.	A place freed up: choose another date, then come back to this day to see the free time.
+Une place s'est libérée le {0} au service {1}. Réservez-la vite dans « Prendre rendez-vous » : elle n'est pas gardée.	A place freed up on {0} at the {1} service. Book it quickly in “Book an appointment”: it is not held for you.
+Votre avis	Your opinion
+Votre avis est transmis au service avec votre nom. Il aide à améliorer l'accueil.	Your opinion is sent to the service with your name. It helps improve the service.
+Vous avez déjà donné votre avis sur ce rendez-vous : {0}/5.	You have already rated this appointment: {0}/5.
+Vous avez déjà donné votre avis sur ce rendez-vous.	You have already rated this appointment.
+Vous avez déjà un rendez-vous dans ce service ce jour-là.	You already have an appointment with this service that day.
+Vous avez quitté la liste d'attente.	You left the waiting list.
+Vous êtes sur la liste d'attente.	You are on the waiting list.
+{0} (support) a annulé votre rendez-vous {1} ({2}, {3} à {4}) à votre demande.	{0} (support) cancelled your appointment {1} ({2}, {3} at {4}) at your request.
+{0} (support) a pris pour vous le rendez-vous {1} ({2}, {3} à {4}).	{0} (support) booked appointment {1} for you ({2}, {3} at {4}).
+{0} avis	{0} reviews
+{0} rendez-vous terminés attendent votre avis.	{0} finished appointments are waiting for your opinion.
+{0} étudiant(s) en liste d'attente sur les jours à venir.	{0} student(s) on the waiting list for the coming days.
+{0} étoile(s)	{0} star(s)
+Portail de rendez-vous	Appointment portal
+sélectionné	selected
+Mode sombre	Dark mode
+Mode clair	Light mode
+Prochain rendez-vous	Next appointment
+Aucun rendez-vous à venir	No upcoming appointment
+Réservez un créneau depuis « Prendre rendez-vous » dans le menu.	Book a slot from "Book an appointment" in the menu.
+Voir le détail	View details
+Demain	Tomorrow
+Aucune demande pour le moment	No requests yet
+Vous pouvez aussi écrire à Maw3idi : s'il ne trouve pas, il transmet au support avec « Parler au support ».	You can also write to Maw3idi: if it can't help, it passes your problem to support with "Talk to support".
+Quel service ?	Which service?
+Quel jour ?	Which day?
+Quelle heure ?	What time?
+Rendez-vous confirmé	Appointment confirmed
+Activer	Turn on
+Désactiver	Turn off
+Activer Touch ID	Turn on Touch ID
+Touch ID	Touch ID
+Se connecter avec Touch ID	Sign in with Touch ID
+Continuer en tant que {0} avec Touch ID	Continue as {0} with Touch ID
+Se connecter avec votre empreinte ?	Sign in with your fingerprint?
+La prochaine fois, posez simplement votre doigt sur Touch ID au lieu de taper votre mot de passe. Votre empreinte reste dans le Mac : RDV USTO ne la voit jamais.	Next time, just place your finger on Touch ID instead of typing your password. Your fingerprint stays in the Mac: RDV USTO never sees it.
+Connectez-vous en posant votre doigt sur Touch ID, sans taper votre mot de passe. Votre empreinte reste dans le Mac : RDV USTO ne la voit jamais. Changer votre mot de passe désactive Touch ID.	Sign in by placing your finger on Touch ID, without typing your password. Your fingerprint stays in the Mac: RDV USTO never sees it. Changing your password turns Touch ID off.
+Posez votre doigt sur Touch ID…	Place your finger on Touch ID…
+Touch ID est activé sur ce Mac.	Touch ID is on for this Mac.
+Touch ID est désactivé sur ce Mac.	Touch ID is off for this Mac.
+Touch ID sur ce Mac ({0})	Touch ID on this Mac ({0})
+Votre mot de passe et la connexion par Touch ID.	Your password and sign-in with Touch ID.
+activer la connexion par Touch ID	turn on sign-in with Touch ID
+vous connecter à RDV USTO	sign you in to RDV USTO
+Connexion réussie avec Touch ID	Signed in with Touch ID
+Touch ID activé sur {0}	Touch ID turned on, on {0}
+Touch ID désactivé sur {0}	Touch ID turned off, on {0}
+Touch ID a été désactivé pour ce compte (mot de passe changé ou réinitialisé). Connectez-vous avec votre mot de passe, puis réactivez-le dans Mon compte › Sécurité.	Touch ID was turned off for this account (password changed or reset). Sign in with your password, then turn it on again in My account › Security.
+Touch ID est bloqué après trop d'essais. Déverrouillez le Mac avec son mot de passe, puis réessayez.	Touch ID is locked after too many tries. Unlock the Mac with its password, then try again.
+Touch ID n'est pas disponible : ajoutez une empreinte dans Réglages Système › Touch ID et mot de passe.	Touch ID is not available: add a fingerprint in System Settings › Touch ID & Password.
+Touch ID n'est plus actif sur ce Mac. Connectez-vous avec votre mot de passe.	Touch ID is no longer active on this Mac. Sign in with your password.
+Touch ID n'a pas pu être utilisé. Connectez-vous avec votre mot de passe.	Touch ID could not be used. Sign in with your password.
+Matin	Morning
+Après-midi	Afternoon
+Choisissez une date	Choose a date
+Les jours marqués d'un point vert ont des places libres.	Days with a green dot have free places.
+{0} horaires libres · rendez-vous de {1} min	{0} free times · {1}-minute appointments
+Votre choix	Your choice
+Service fermé : {0}	Service closed: {0}
+Demande envoyée	Request sent
+Le service doit encore la confirmer : vous serez prévenu dans vos notifications.	The service still has to confirm it: you will be told in your notifications.
+Votre place est réservée. Retrouvez-la dans « Mes rendez-vous ».	Your place is booked. Find it in “My appointments”.
+Un rappel vous sera envoyé la veille du rendez-vous.	A reminder will be sent the day before the appointment.
+Justificatif (PDF)	Receipt (PDF)
+Voir mes rendez-vous	See my appointments
+Une précision utile au service : un numéro de dossier, un document que vous apporterez…	Something useful for the service: a file number, a document you will bring…
+Ex. Mon dossier n° 2024-118 ; j'apporterai l'original du relevé.	E.g. My file no. 2024-118; I will bring the original transcript.
+Convention de stage	Internship agreement
+Sujet de PFE	Final-year project topic
+Encadrement du PFE	Final-year project supervision
+Soutenance	Defence
+Attestation de stage	Internship certificate
+Consultation de copie	Viewing my exam paper
+Réclamation de note	Grade appeal
+Examen de rattrapage	Resit exam
+Absence justifiée	Excused absence
+Calendrier des examens	Exam timetable
+Accès au laboratoire	Lab access
+Réservation d'un poste	Booking a workstation
+Compte informatique	Computer account
+Installation d'un logiciel	Software installation
+Demande d'information	Information request
+Dépôt de document	Handing in a document
+Touchez une étoile pour noter	Tap a star to rate
+Qu'est-ce qui vous a marqué ?	What stood out?
+Ce qui s'est bien passé, ou ce qui pourrait être amélioré…	What went well, or what could be better…
+Merci, {0} !	Thank you, {0}!
+Votre avis a été transmis au service.	Your feedback has been sent to the service.
+Accueil chaleureux	Warm welcome
+Rapide	Quick
+À l'heure	On time
+Bien informé	Well informed
+Problème réglé	Problem solved
+Un peu d'attente	A bit of waiting
+Explications à compléter	Explanations could be clearer
+Accueil correct	Decent welcome
+Attente trop longue	Waited too long
+Retard	Delay
+Mal informé	Poorly informed
+Peu aimable	Not very friendly
+Problème non réglé	Problem not solved
+Recommencer	Start over
+Effacer vos choix et reprendre à la première étape	Clear your choices and go back to the first step
+Le créneau que vous aviez choisi n'est plus libre. Choisissez un autre horaire.	The time slot you had chosen is no longer free. Please choose another time.
+Dans {0} jours	In {0} days
+Il y a {0} jours	{0} days ago
+Hier	Yesterday
+Actions	Actions
+Cette demande attend votre décision.	This request is waiting for your decision.
+Le rendez-vous est confirmé. Vous pouvez le reporter ou le marquer terminé.	The appointment is confirmed. You can reschedule it or mark it as finished.
+Le rendez-vous est en cours.	The appointment is in progress.
+Ce rendez-vous est terminé.	This appointment is finished.
+Ce rendez-vous a été annulé.	This appointment was cancelled.
+L'étudiant ne s'est pas présenté.	The student did not show up.
+Aucune action n'est possible pour ce rendez-vous.	No action is possible for this appointment.
+Affichage	View
+Cartes	Cards
+Calendrier	Calendar
+Agenda	Agenda
+Kanban	Kanban
+Semaine du {0} au {1}	Week of {0} to {1}
+Aucun rendez-vous cette semaine.	No appointments this week.
+Aucun rendez-vous à afficher.	No appointments to show.
++{0} autres	+{0} more
+Annulé / absent	Cancelled / absent
+Aucun	None
+Rendez-vous le {0}	Appointment on {0}
+Choisissez d'abord le service. Ce jour sera retenu s'il a des créneaux libres.	First choose the service. This day will be kept if it has free slots.
+Choisissez maintenant l'horaire qui vous convient.	Now choose the time that suits you.
+Ce service n'a pas de créneau le {0}. Choisissez une autre date.	This service has no slot on {0}. Choose another date.
+Prendre rendez-vous le {0}	Book an appointment on {0}
+Réserver	Book
+Ouvrir un créneau le {0} à {1}	Open a slot on {0} at {1}
+Créneau bloqué	Blocked slot
+Créneau ouvert	Open slot
+{0} place(s)	{0} place(s)
+Ouvrir un créneau	Open a slot
+Ajouter le créneau	Add the slot
+Jusqu'à	Until
+Heure de fin	End time
+Nouveau créneau · {0} à {1}	New slot · {0} at {1}
+Pas assez de place avant le créneau suivant.	Not enough room before the next slot.
+→ {0} rendez-vous de {1} min	→ {0} appointments of {1} min
+Ce moment est déjà passé.	This time has already passed.
+Créneau ouvert le {0}, {1} – {2}. Les étudiants peuvent le réserver.	Slot opened on {0}, {1} – {2}. Students can book it.
+Bonjour	Good morning
+Bonsoir	Good evening
+ · Tableau de bord	 · Dashboard
+En ce moment : 	Right now: 
+Prochain : 	Next: 
+Dans {0} min	In {0} min
+Dans {0} h {1}	In {0} h {1}
+Journée terminée	Day finished
+{0} rendez-vous traités aujourd'hui. Bon travail !	{0} appointments handled today. Well done!
+Aucun rendez-vous aujourd'hui	No appointments today
+Prochain : {0} à {1} · {2}	Next: {0} at {1} · {2}
+Aucun rendez-vous à venir. Ouvrez des créneaux pour que les étudiants puissent réserver.	No upcoming appointments. Open slots so students can book.
+Ouvrir le rendez-vous	Open the appointment
+Tous les rendez-vous	All appointments
+{0} sur {1} rendez-vous traités aujourd'hui	{0} of {1} appointments handled today
+traités	handled
+rendez-vous prévus	appointments planned
+dont {0} à confirmer	{0} to confirm
+rien en attente	nothing waiting
+demandes en attente	requests waiting
+Cette semaine	This week
+aucun créneau ouvert	no open slots
+Présence	Attendance
+sur les 30 derniers jours	over the last 30 days
+Programme du jour	Today's schedule
+{0} rendez-vous · {1}	{0} appointments · {1}
+Tout voir	See all
+Pas de rendez-vous aujourd'hui	No appointments today
+Profitez-en pour préparer les prochains jours.	A good time to prepare the coming days.
+PROCHAINS RENDEZ-VOUS	NEXT APPOINTMENTS
+Présent	Present
+Maintenant	Now
+Tout est à jour	All up to date
+{0} demandes en attente	{0} requests waiting
+Aucune demande en attente	No requests waiting
+Capacité de la semaine	Week capacity
+Créneaux de {0} min	{0}-min slots
+Semaine prochaine	Next week
+Voir le rapport	See the report
+Gérer les services	Manage services
+{0} rendez-vous aujourd'hui	{0} appointments today
+{0} services en ligne sur {1} · {2} comptes étudiants	{0} of {1} services online · {2} student accounts
+Comment prendre un rendez-vous ?	How do I book an appointment?
+Dans « Prendre rendez-vous », choisissez le service, puis une date et un horaire libres, décrivez votre demande et confirmez. Vous recevez une référence (RDV-…) et une notification.	In "Book an appointment", choose the service, then a free date and time, describe your request and confirm. You get a reference (RDV-…) and a notification.
+Comment annuler mon rendez-vous ?	How do I cancel my appointment?
+Ouvrez « Mes rendez-vous », cliquez sur le rendez-vous puis sur « Annuler ce rendez-vous ». Annulez le plus tôt possible : la place est rendue à un autre étudiant.	Open "My appointments", click the appointment, then "Cancel this appointment". Cancel as early as possible: the place goes back to another student.
+Comment changer la date ou l'heure de mon rendez-vous ?	How do I change the date or time of my appointment?
+Annulez le rendez-vous actuel dans « Mes rendez-vous », puis réservez un nouveau créneau. Le service peut aussi reporter votre rendez-vous : vous recevez alors une notification.	Cancel the current appointment in "My appointments", then book a new slot. The service can also reschedule it: you then get a notification.
+Quels documents dois-je apporter ?	Which documents should I bring?
+Votre carte d'étudiant (ou une pièce d'identité) et votre justificatif de rendez-vous, en PDF ou avec son QR code. Les documents propres à votre demande sont indiqués dans « À prévoir ».	Your student card (or an ID) and your appointment receipt, as a PDF or its QR code. Documents specific to your request are listed under "To bring".
+Aucun créneau n'est disponible, que faire ?	No slot is available, what can I do?
+Inscrivez-vous sur la liste d'attente du jour qui vous intéresse : vous serez prévenu dès qu'une place se libère. De nouveaux créneaux sont ouverts régulièrement.	Join the waiting list of the day you want: you will be told as soon as a place frees up. New slots are opened regularly.
+Mon rendez-vous est « En attente », est-ce normal ?	My appointment is "Pending", is that normal?
+Oui. Certains services valident chaque demande. Vous recevez une notification dès que le responsable confirme ou refuse votre rendez-vous.	Yes. Some services approve each request. You get a notification as soon as the manager confirms or declines your appointment.
+Que se passe-t-il si j'arrive en retard ?	What happens if I am late?
+Prévenez le service dès que possible. Au-delà de quelques minutes, votre créneau peut être donné à l'étudiant suivant et il faudra reprendre un rendez-vous.	Let the service know as soon as possible. After a few minutes, your slot may go to the next student and you will need to book again.
+Que se passe-t-il si je ne viens pas ?	What happens if I do not come?
+Le rendez-vous est marqué « Absent ». Pensez à l'annuler si vous ne pouvez pas venir : cela permet à un autre étudiant de prendre la place.	The appointment is marked "Absent". Remember to cancel it if you cannot come: another student can then take the place.
+Combien de rendez-vous puis-je avoir en même temps ?	How many appointments can I have at the same time?
+Cela dépend des règles du service. Si la limite est atteinte, le portail vous le dit au moment de réserver.	It depends on the service's rules. If the limit is reached, the portal tells you when you book.
+Puis-je venir sans rendez-vous ?	Can I come without an appointment?
+Les étudiants avec rendez-vous sont reçus en priorité. Sans rendez-vous, vous serez reçu seulement si le service a du temps libre.	Students with an appointment are seen first. Without one, you will be seen only if the service has free time.
+Comment ajouter mon rendez-vous à mon calendrier ?	How do I add my appointment to my calendar?
+Ouvrez le rendez-vous et cliquez sur « Ajouter à mon calendrier » : le fichier s'ouvre dans Calendrier, Outlook ou Google Agenda.	Open the appointment and click "Add to my calendar": the file opens in Calendar, Outlook or Google Calendar.
+Comment suivre une demande écrite (réclamation, attestation…) ?	How do I follow a written request (complaint, certificate…)?
+Dans « Aide », retrouvez vos demandes avec leur statut (Nouvelle, En cours d'examen, Acceptée, Refusée) et la réponse du service.	In "Help", find your requests with their status (New, Under review, Accepted, Declined) and the service's answer.
+J'ai oublié mon mot de passe, que faire ?	I forgot my password, what can I do?
+Sur l'écran de connexion, cliquez sur « Mot de passe oublié » ou contactez le support, qui peut vous donner un mot de passe temporaire.	On the sign-in screen, click "Forgot password" or contact support, who can give you a temporary password.
+Comment donner mon avis sur un rendez-vous ?	How do I rate an appointment?
+Après un rendez-vous terminé, ouvrez-le dans « Mes rendez-vous » et cliquez sur « Donner mon avis ». Votre note aide le service à s'améliorer.	After a finished appointment, open it in "My appointments" and click "Give my opinion". Your rating helps the service improve.
+Le portail existe-t-il en arabe et en anglais ?	Is the portal available in Arabic and English?
+Oui. Changez la langue depuis l'écran de connexion ou depuis « Mon compte » : tout le portail suit.	Yes. Change the language on the sign-in screen or in "My account": the whole portal follows.
+Questions	Questions
+Publiées	Published
+Brouillons	Drafts
+Ajouter les questions courantes	Add the common questions
+Ajouter les questions courantes ({0})	Add the common questions ({0})
+{0} questions que les étudiants posent à tous les services	{0} questions students ask every service
+Rechercher une question…	Search a question…
+Rechercher une question	Search a question
+dans ce service	in this service
+visibles dans « Aide »	shown in "Help"
+cachées aux étudiants	hidden from students
+{0} sur {1} questions affichées	{0} of {1} questions shown
+Aucune question ne correspond.	No question matches.
+Modifiée le {0}	Edited on {0}
+Gagnez du temps : {0} questions courantes prêtes à l'emploi	Save time: {0} common questions ready to use
+Prise de rendez-vous, annulation, documents à apporter, liste d'attente, retard, mot de passe… Vous pourrez ensuite les modifier ou les cacher.	Booking, cancelling, documents to bring, waiting list, lateness, password… You can then edit or hide them.
+Les ajouter	Add them
+Toutes les questions courantes sont déjà là.	All the common questions are already there.
+{0} questions ajoutées et publiées. Modifiez celles qui ne correspondent pas à votre service.	{0} questions added and published. Edit the ones that do not fit your service.
+L'ajout a échoué.	Adding failed.
+Questions courantes ({0})	Common questions ({0})
+Aucun compte désactivé	No disabled account
+Aucun rendez-vous passé pour le moment.	No past appointment yet.
+Aucun rendez-vous sur les 7 derniers jours	No appointment in the last 7 days
+Aucun service saturé aujourd'hui	No service is full today
+CONTRÔLES	CHECKS
+Chaque service a un responsable	Every service has a manager
+Filtre actif	Active filter
+Heures les plus demandées	Busiest hours
+Jours les plus chargés	Busiest days
+MON DÉPARTEMENT	MY DEPARTMENT
+Nouvelles demandes	New requests
+Portail et base de données opérationnels	Portal and database working
+Rendez-vous non annulés, par heure de début.	Appointments not cancelled, by start time.
+Rendez-vous non annulés, par jour de la semaine.	Appointments not cancelled, by day of the week.
+Rendez-vous non annulés, tous services confondus.	Appointments not cancelled, all services.
+Reçue le {0}	Received on {0}
+Services les plus demandés	Most requested services
+Son message et votre réponse s'affichent ici.	Their message and your reply appear here.
+Tous les rendez-vous du service, par statut.	All the service's appointments, by status.
+Tous les rendez-vous, par statut.	All appointments, by status.
+Tout fonctionne normalement	Everything is working
+aujourd'hui	today
+demandes acceptées	accepted requests
+demandes de rendez-vous	appointment requests
+demandes refusées	declined requests
+demandes écrites à lire	written requests to read
+depuis l'ouverture du portail	since the portal opened
+dont {0} à venir	{0} still to come
+en attente d'une décision	waiting for a decision
+rendez-vous dans le département	appointments in the department
+tout est lu	all read
+{0} compte(s) désactivé(s)	{0} disabled account(s)
+{0} demandes	{0} requests
+{0} du total	{0} of the total
+{0} présents sur {1} rendez-vous passés	{0} attended out of {1} past appointments
+{0} rendez-vous cette semaine	{0} appointments this week
+{0} rendez-vous cette semaine-là	{0} appointments that week
+{0} rendez-vous sur les {1} derniers mois	{0} appointments over the last {1} months
+{0} service(s) fermé(s)	{0} closed service(s)
+{0} service(s) sans responsable	{0} service(s) without a manager
+{0} service(s) à plus de 80 %	{0} service(s) over 80 %
+{0} services · {1} responsables · {2} étudiants	{0} services · {1} managers · {2} students
+{0} sur {1} demandes	{0} of {1} requests
+Écrivez une réponse (facultatif)…	Write a reply (optional)…
+à lire	to read
++ Ajouter un utilisateur	+ Add a user
+Aucun service ne correspond.	No service matches.
+Aucune opération enregistrée.	No operation recorded.
+Aucune opération ne correspond.	No operation matches.
+Chef de département	Head of department
+Fermés	Closed
+Filtres rapides :	Quick filters:
+Gérer le service {0}	Manage the service {0}
+Jour férié	Public holiday
+Ouvert	Open
+Ouverts	Open
+Pas de description.	No description.
+Rechercher un service ou un responsable…	Search a service or a manager…
+Rechercher un service…	Search a service…
+Sans responsable	Without a manager
+Système	System
+dont {0} chefs de département	including {0} heads of department
+et {0} compte(s) support	and {0} support account(s)
+places réservées aujourd'hui	places booked today
+sans accès au portail	without access to the portal
+tous les comptes sont actifs	all accounts are active
+tous ont un responsable	all have a manager
+visibles par les étudiants	visible to students
+{0} fermés	{0} closed
+{0} min par rendez-vous	{0} min per appointment
+{0} services	{0} services
+{0} sur {1} services	{0} of {1} services
+à affecter	to assign
+Échap pour fermer	Esc to close
+Réponse en général dans la journée	Usually answered within the day
+De quoi s'agit-il ?	What is it about?
+Plus vous donnez de détails, plus la réponse est rapide.	The more details you give, the faster the answer.
+Examiner (	Review (
+Étudiant et objet	Student and subject
+Accepter et répondre	Accept and reply
+Accepter ou refuser envoie la réponse à l'étudiant et clôt la demande.	Accepting or refusing sends the answer to the student and closes the request.
+Demande refusée : l'étudiant a reçu votre réponse. Aucune action n'est nécessaire.	Request refused: the student has received your answer. Nothing else to do.
+Demande traitée : l'étudiant a reçu votre réponse. Aucune action n'est nécessaire.	Request handled: the student has received your answer. Nothing else to do.
+En attente de votre réponse	Waiting for your answer
+Insérer : 	Insert: 
+Le service l'a lue	Read by the service
+Pas encore	Not yet
+Reçue	Received
+Reçue le {0} · {1}	Received on {0} · {1}
+Réponse envoyée	Answer sent
+Suivi	Progress
+Votre réponse	Your answer
+Échange	Conversation
+Écrivez votre réponse : l'étudiant la recevra dans ses notifications…	Write your answer: the student will get it in their notifications…
+Votre document est prêt : passez le retirer au guichet avec votre carte d'étudiant.	Your document is ready: collect it at the counter with your student card.
+Nous avons bien reçu votre demande, elle est en cours de traitement.	We have received your request; it is being processed.
+Il manque une pièce à votre dossier : merci de passer au service.	A document is missing from your file: please come to the service.
+En ligne	Online
+Pas encore disponible	Not available yet
+Votre assistant de rendez-vous. Demandez en quelques mots ; avant tout changement, il vous demande de confirmer.	Your appointment assistant. Ask in a few words; before any change, it asks you to confirm.
+Vous écrivez…	You are typing…
+# phone version (web)
+Accueil	Home
+Accès refusé.	Access denied.
+Admins	Admins
+Afficher plus	Show more
+Au moins 8 caractères, dont une lettre et un chiffre.	At least 8 characters, including a letter and a digit.
+Aucun créneau libre pour le moment. Réessayez plus tard.	No free time for now. Try again later.
+Aucun rendez-vous ce jour-là.	No appointment that day.
+Aucun rendez-vous passé.	No past appointment.
+Aucun rendez-vous à venir.	No upcoming appointment.
+Aucun service disponible pour le moment.	No service available for now.
+Aucun service n'est lié à ce compte.	No service is linked to this account.
+Aucun utilisateur trouvé.	No user found.
+Aucune action trouvée.	No action found.
+Auj.	Today
+Besoin de passer à un service ?	Need to visit a service?
+Bonjour {0}	Hello {0}
+Ce changement n'est pas possible pour ce rendez-vous.	This change is not possible for this appointment.
+Ce créneau n'est plus libre. Choisissez-en un autre.	This time is no longer free. Choose another one.
+Cette date est passée.	This date has passed.
+Changer le mot de passe	Change password
+Changer le statut	Change status
+Choisissez d'abord un nouveau mot de passe.	Choose a new password first.
+Compte bloqué après trop de mots de passe erronés, jusqu'à {0}.	Account locked after too many wrong passwords, until {0}.
+Compte bloqué après trop de mots de passe erronés.	Account locked after too many wrong passwords.
+Compte débloqué.	Account unlocked.
+Comptes inactifs	Inactive accounts
+Confirmer le mot de passe	Confirm password
+Connectez-vous avec votre e-mail ou votre matricule.	Sign in with your e-mail or student number.
+Conversation avec Maw3idi jointe	Attached conversation with Maw3idi
+Demande envoyée.	Request sent.
+Demandes en cours	Open requests
+Débloquer	Unlock
+Débloquer ce compte ?	Unlock this account?
+Décrivez le problème : ce que vous avez fait, ce qui s'est passé.	Describe the problem: what you did and what happened.
+Ensuite	Next
+Envoyées	Sent
+Erreur du serveur.	Server error.
+Fait. L'étudiant est prévenu.	Done. The student has been notified.
+Introuvable.	Not found.
+Jour	Day
+Journal	Log
+Le mot de passe doit contenir au moins 8 caractères, dont une lettre et un chiffre.	The password must have at least 8 characters, including a letter and a digit.
+Le mot de passe temporaire se donne depuis l'ordinateur.	A temporary password is given from the computer.
+Le serveur ne répond pas. Vérifiez que l'ordinateur est allumé et sur le même Wi-Fi.	The server is not answering. Check that the computer is on and on the same Wi-Fi.
+Le service a confirmé votre rendez-vous.	The service has confirmed your appointment.
+Le service va le confirmer ; vous recevrez une notification.	The service will confirm it; you will get a notification.
+Les 7 derniers jours	The last 7 days
+Les couleurs et le thème se changent dans l'application de bureau.	Colours and theme are changed in the desktop app.
+Les deux mots de passe ne sont pas identiques.	The two passwords do not match.
+Mes demandes d'aide	My help requests
+Mot de passe actuel incorrect.	Current password is wrong.
+Mot de passe modifié.	Password changed.
+Navigation	Navigation
+Nom ou e-mail	Name or e-mail
+Nom, e-mail ou matricule	Name, e-mail or student number
+Note ajoutée.	Note added.
+Note interne (l'étudiant ne la voit pas)	Internal note (the student does not see it)
+Nouveau	New
+Oui, annuler	Yes, cancel
+Ouvertes	Open
+Par exemple : retrait d'une attestation de scolarité	For example: collecting a certificate of enrolment
+Pas encore de réponse.	No answer yet.
+Plus	More
+Plus aucune action possible pour ce rendez-vous.	No more action is possible for this appointment.
+Plus de créneau libre ce jour-là.	No more free time that day.
+Pour modifier ce compte, utilisez l'application sur l'ordinateur.	To edit this account, use the app on the computer.
+Présence (30 jours)	Attendance (30 days)
+Que voulez-vous faire ?	What would you like to do?
+Questions et documents envoyés aux services	Questions and documents sent to services
+Rechercher	Search
+Rechercher une action ou une personne	Search an action or a person
+Requête invalide.	Invalid request.
+Retour à l'accueil	Back to home
+Réponse du service	Service's answer
+Réponse envoyée. L'étudiant est prévenu.	Answer sent. The student has been notified.
+Services aujourd'hui	Services today
+Statut modifié.	Status changed.
+Suivie par {0}	Handled by {0}
+Tapez au moins 2 lettres pour chercher un étudiant.	Type at least 2 letters to search for a student.
+Temporaire	Temporary
+Texte trop long.	Text too long.
+Un problème avec votre compte ou l'application	A problem with your account or the app
+Une personne de l'équipe vous répond, en général dans la journée.	A person from the team answers you, usually within the day.
+Une question ou un document pour un service	A question or a document for a service
+Votre mot de passe est temporaire. Choisissez-en un nouveau pour continuer.	Your password is temporary. Choose a new one to continue.
+Votre session a expiré. Reconnectez-vous.	Your session has expired. Sign in again.
+Vous n'avez encore envoyé aucune demande.	You have not sent any request yet.
+Vous suivez cette demande.	You are handling this request.
+{0} nouvelle(s) demande(s)	{0} new request(s)
+À confirmer ({0})	To confirm ({0})
+À répondre	To answer
+Écrire à un service	Write to a service
+Écrivez le motif du rendez-vous.	Write the reason for the appointment.
+Écrivez votre réponse…	Write your answer…
+Étape 1 sur 3 · Choisissez un service	Step 1 of 3 · Choose a service
+Étape 2 sur 3 · Choisissez le jour et l'heure	Step 2 of 3 · Choose the day and time
+Étape 3 sur 3 · Le motif du rendez-vous	Step 3 of 3 · The reason for the appointment
+Sur mon téléphone	On my phone
+Utiliser sur mon téléphone	Use on my phone
+Scannez ce code avec l'appareil photo du téléphone, puis connectez-vous avec votre compte habituel.	Scan this code with your phone's camera, then sign in with your usual account.
+Démarrage…	Starting…
+Le téléphone et cet ordinateur doivent être sur le même Wi-Fi.	The phone and this computer must be on the same Wi-Fi.
+Laissez l'application ouverte : la version téléphone s'arrête avec elle.	Keep the app open: the phone version stops with it.
+La connexion n'est pas chiffrée : utilisez-la seulement sur un Wi-Fi de confiance.	The connection is not encrypted: use it only on a trusted Wi-Fi.
+Arrêter	Stop
+La version téléphone n'a pas pu démarrer.	The phone version could not start.
+Aucun réseau Wi-Fi trouvé.	No Wi-Fi network found.
+Cette adresse marche partout, même quand cet ordinateur est éteint.	This address works anywhere, even when this computer is off.
+Pour l'installer : ouvrez-la dans Safari, touchez Partager, puis « Sur l'écran d'accueil ».	To install it: open it in Safari, tap Share, then “Add to Home Screen”.
+Cette adresse ne change pas et marche partout (Wi-Fi ou données mobiles).	This address never changes and works anywhere (Wi-Fi or mobile data).
+Ce Mac doit rester allumé et éveillé : c'est lui le serveur.	This Mac must stay on and awake: it is the server.
+# phone version 2
+Absents (30 j)	Absent (30 days)
+Afficher le mot de passe	Show password
+Masquer le mot de passe	Hide password
+Alertes	Alerts
+Annulés (30 j)	Cancelled (30 days)
+Aucun service ne vous est attribué.	No service is assigned to you.
+Bienvenue	Welcome
+Bonjour {0} ! Je suis Maw3idi. Comment puis-je vous aider ?	Hello {0}! I'm Maw3idi. How can I help you?
+Code QR du reçu	Receipt QR code
+Code du reçu	Receipt code
+Combien de demandes en attente ?	How many requests are waiting?
+Comment annuler un rendez-vous ?	How do I cancel an appointment?
+Comment débloquer un compte ?	How do I unlock an account?
+Général	General
+Les 7 prochains jours	The next 7 days
+Les services se modifient dans l'application de bureau.	Services are edited in the desktop app.
+Maw3idi n'est pas encore disponible : l'administrateur doit choisir l'IA dans l'application de bureau.	Maw3idi is not available yet: the administrator must choose the AI in the desktop app.
+Maw3idi ne peut pas répondre pour le moment.	Maw3idi can't answer right now.
+Maw3idi répond encore…	Maw3idi is still answering…
+Maw3idi écrit…	Maw3idi is typing…
+Montrez ce code à l'accueil du service.	Show this code at the service's front desk.
+Prends-moi un rendez-vous	Book me an appointment
+Prochains rendez-vous	Upcoming appointments
+Quel service est le plus demandé ?	Which service is most in demand?
+Quelles demandes d'aide sont ouvertes ?	Which help requests are open?
+Quels comptes sont bloqués ?	Which accounts are locked?
+Quels rendez-vous aujourd'hui ?	Which appointments today?
+Quels sont mes prochains rendez-vous ?	What are my next appointments?
+Qui a fait quoi, et quand	Who did what, and when
+Rendez-vous à venir et avis	Upcoming appointments and ratings
+Réserver, annuler ou poser une question	Book, cancel or ask a question
+Résume l'activité de la semaine	Summarise this week's activity
+Résume la dernière demande	Summarise the latest request
+Résume ma semaine	Summarise my week
+Terminés (30 j)	Done (30 days)
+Votre assistant	Your assistant
+Vous avez annulé.	You cancelled.
+Vous avez confirmé.	You confirmed.
+{0} min	{0} min
+{0} à venir	{0} upcoming
+À savoir	Good to know
+Écrivez à Maw3idi…	Write to Maw3idi…
+Pas encore d'avis	No ratings yet
+Mes RDV	My appts
+RDV	Appts
+# phone version 3
+Aucun créneau dans les 14 prochains jours.	No slots in the next 14 days.
+Aucun département.	No department.
+Aucune annonce envoyée.	No announcement sent.
+Aucune question pour ce service.	No question for this service.
+Avis des étudiants	Students' ratings
+Bien	Good
+Chiffres par mois et par service	Figures by month and service
+Déçu	Disappointed
+Excellent	Excellent
+Important	Important
+Les 6 derniers mois	The last 6 months
+Les annonces s'envoient depuis l'application de bureau.	Announcements are sent from the desktop app.
+Les créneaux des 14 prochains jours	Slots for the next 14 days
+Les créneaux se modifient dans l'application de bureau.	Slots are edited in the desktop app.
+Lu par {0} / {1}	Read by {0} / {1}
+Maw3idi répond à vos questions	Maw3idi answers your questions
+Merci pour votre avis !	Thank you for your rating!
+Messages envoyés aux étudiants	Messages sent to students
+Motifs les plus fréquents	Most frequent reasons
+Note	Rating
+Par semaine	By week
+Par service	By service
+Présence (8 semaines)	Attendance (8 weeks)
+Présence, avis et motifs	Attendance, ratings and reasons
+Questions fréquentes du service	The service's frequent questions
+Rendez-vous (8 semaines)	Appointments (8 weeks)
+Rendez-vous au total	Appointments in total
+Réservez un rendez-vous en quelques secondes	Book an appointment in seconds
+Sans commentaire	No comment
+Suivez vos demandes en temps réel	Follow your requests in real time
+Touchez une étoile	Tap a star
+Très déçu	Very disappointed
+Un commentaire (facultatif)	A comment (optional)
+{0} / {1} places réservées	{0} / {1} places booked
+{0} sur 5	{0} out of 5
+À venir / en attente	Upcoming / pending
+× {0}	× {0}
+
+# phone version 4
+Activer {0}	Turn on {0}
+Bureau des examens	Exams office
+Ce compte est désactivé.	This account is disabled.
+Ce rendez-vous est annulé.	This appointment is cancelled.
+Ce téléphone ne permet pas Face ID ici.	This phone can't use Face ID here.
+Choisissez le jour et l'heure	Choose the day and time
+Choisissez un service	Choose a service
+Continuer en tant que {0}	Continue as {0}
+Enregistrer ou partager le PDF	Save or share the PDF
+Face ID n'a pas pu être vérifié. Connectez-vous avec le mot de passe.	Face ID couldn't be verified. Sign in with your password.
+Face ID n'est plus actif pour ce compte : connectez-vous avec le mot de passe.	Face ID is no longer on for this account: sign in with your password.
+La prochaine fois, regardez simplement votre téléphone : plus besoin du mot de passe. {0} reste sur ce téléphone ; le serveur ne garde qu'une clé publique.	Next time, just look at your phone: no password needed. {0} stays on this phone; the server only keeps a public key.
+Le délai est dépassé : réessayez.	Time ran out: try again.
+Le justificatif n'a pas pu être créé.	The receipt couldn't be created.
+Le motif du rendez-vous	The reason for the appointment
+Mois précédent	Previous month
+Mois suivant	Next month
+Réessayez dans un instant.	Try again in a moment.
+Se connecter avec {0}	Sign in with {0}
+Se connecter avec {0} ?	Sign in with {0}?
+Se connecter sans mot de passe sur ce téléphone	Sign in without a password on this phone
+Voir le justificatif (PDF)	View the receipt (PDF)
+Voir le rendez-vous	View the appointment
+Votre créneau	Your time slot
+l'empreinte ou le visage	fingerprint or face
+ou avec le mot de passe	or with your password
+{0} créneaux	{0} slots
+{0} est activé.	{0} is on.
+{0} est désactivé.	{0} is off.
+{0} rendez-vous	{0} appointments
+Étape {0} sur 3	Step {0} of 3
+
+# privacy notice of the assistant
+Maw3idi utilise {0}, un service externe : vos messages et les informations utiles à la réponse (nom, rendez-vous) y sont envoyés. N'écrivez pas d'informations sensibles.	Maw3idi uses {0}, an external service: your messages and the information needed to answer (name, appointments) are sent there. Do not write sensitive information.
+Maw3idi fonctionne sur le serveur de l'université : vos messages ne sont envoyés à aucun service externe.	Maw3idi runs on the university's server: your messages are not sent to any external service.
+# phone reminders 2 hours before (Web Push)
+Rappel de rendez-vous	Appointment reminder
+Rappels	Reminders
+Rappel 2 h avant	Reminder 2 hours before
+Une notification sur ce téléphone 2 heures avant chaque rendez-vous	A notification on this phone 2 hours before each appointment
+Ajoutez d'abord RDV USTO à l'écran d'accueil (Partager → Sur l'écran d'accueil), puis ouvrez-le depuis l'icône.	First add RDV USTO to your Home Screen (Share → Add to Home Screen), then open it from the icon.
+Ce navigateur ne permet pas les rappels.	This browser does not support reminders.
+Les notifications sont bloquées pour RDV USTO. Autorisez-les dans les réglages du téléphone.	Notifications are blocked for RDV USTO. Allow them in the phone's settings.
+Rappels désactivés sur ce téléphone.	Reminders turned off on this phone.
+Rappels activés : vous serez prévenu 2 heures avant.	Reminders on: you will be notified 2 hours before.
+Ne manquez plus un rendez-vous	Never miss an appointment
+Recevez une notification sur ce téléphone 2 heures avant chaque rendez-vous.	Get a notification on this phone 2 hours before each appointment.
+Activer les rappels	Turn on reminders

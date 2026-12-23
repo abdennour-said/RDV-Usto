@@ -1,0 +1,4 @@
+# Copy this file to db.properties (in the project folder, or ~/.rdv-usto/db.properties) and fill it in.
+url=jdbc:mysql://localhost:3306/rdv_usto?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Africa/Algiers&characterEncoding=UTF-8
+user=root
+password=your-mysql-password

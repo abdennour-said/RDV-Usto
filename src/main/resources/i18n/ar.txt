@@ -1,0 +1,2385 @@
+# Arabic translations of the interface. One line per text: the French text (as written in the code), a TAB, the translation.
+# \n means a line break. A text missing here stays in French. Generated 2026-11-30; edit freely.
+% de capacité disponible	% من السعة متاحة
+% de capacité réservée.	% من السعة محجوزة.
+%02d %s	%02d %s
+(ancien service :	(المصلحة السابقة:
+(déjà traitée).	(تمت معالجتها مسبقًا).
+(ici :	(هنا:
+(inactif)	(غير نشط)
+(passé, terminé ou déjà annulé).	(منقضٍ أو منتهٍ أو ملغى مسبقًا).
+(statut incompatible).	(حالة غير متوافقة).
++  Nouvelle demande	+  طلب جديد
++ Affecter un responsable	+ تعيين مسؤول
++ Ajouter	+ إضافة
++ Ajouter un créneau	+ إضافة فترة
++ Ajouter une question	+ إضافة سؤال
++ Nouveau service	+ مصلحة جديدة
++ Nouvelle annonce	+ إعلان جديد
+, afficher la réponse	، عرض الإجابة
+, ouvrir	، فتح
+, page actuelle	، الصفحة الحالية
+, réponse affichée	، الإجابة معروضة
+.<br>Cette réponse sera envoyée à chaque étudiant :</html>	.<br>سيتم إرسال هذا الرد إلى كل طالب:</html>
+/ Annonces	/ الإعلانات
+/ Assistant	/ المساعد
+/ Notifications	/ الإشعارات
+8 caractères minimum	8 أحرف على الأقل
+8 caractères minimum, avec au moins une lettre et un chiffre.	8 أحرف على الأقل، مع حرف ورقم واحد على الأقل.
+8 caractères minimum, avec une lettre et un chiffre.	8 أحرف على الأقل، تتضمن حرفًا ورقمًا.
+: forte demande	: طلب مرتفع
+: sans responsable	: بدون مسؤول
+<html>8 caractères minimum, avec au moins<br>une lettre et un chiffre.</html>	<html>8 أحرف على الأقل، تتضمن على الأقل<br>حرفًا واحدًا ورقمًا واحدًا.</html>
+<html><center>Votre demande a bien été envoyée au service.<br>	<html><center>تم إرسال طلبك إلى المصلحة بنجاح.<br>
+<html><center>Votre rendez-vous est confirmé.<br>Retrouvez-le dans « Mes rendez-vous ».</center></html>	<html><center>تم تأكيد موعدك.<br>تجده في «مواعيدي».</center></html>
+<html>Accédez à votre portail de rendez-vous<br>	<html>ادخل إلى بوابة مواعيدك<br>
+<html>Ces informations sont gérées depuis<br>l'écran Utilisateurs.</html>	<html>تُدار هذه المعلومات من<br>شاشة المستخدمين.</html>
+<html>La carte que les étudiants verront à l'étape<br>« Choisir un service ».</html>	<html>البطاقة التي سيراها الطلاب في خطوة<br>«اختيار مصلحة».</html>
+<html>Le changement s'applique tout de suite et sera<br>retrouvé à votre prochaine connexion.</html>	<html>يُطبَّق التغيير فورًا وسيُحفظ<br>لتسجيل دخولك القادم.</html>
+<html>Visible dans la barre du haut et par les services<br>avec qui vous avez rendez-vous.</html>	<html>تظهر في الشريط العلوي وللمصالح<br>التي لديك مواعيد معها.</html>
+<html>Votre nom, votre e-mail et votre service sont gérés<br>	<html>اسمك وبريدك الإلكتروني ومصلحتك تُدار<br>
+<html>Votre nom, votre matricule et vos informations<br>	<html>اسمك ورقم تسجيلك ومعلوماتك<br>
+<html>Votre université,<br>votre espace.</html>	<html>جامعتك،<br>فضاؤك.</html>
+?\nL'annonce ne pourra plus être modifiée, seulement retirée.	؟\nلن يمكن تعديل الإعلان بعد الآن، يمكن سحبه فقط.
+ACCÈS À VOTRE ESPACE	الدخول إلى فضائك
+ACTION	الإجراء
+Absent	غائب
+Absents	الغائبون
+Accepter	قبول
+Accepter (	قبول (
+Acceptée	مقبول
+Acceptées	مقبولة
+Accessibilité	إمكانية الوصول
+Accès sécurisé pour les utilisateurs autorisés	دخول آمن للمستخدمين المرخَّص لهم
+Actif	نشط
+Actifs	النشطون
+Action	الإجراء
+Action annulée.	تم إلغاء الإجراء.
+Activité des rendez-vous	نشاط المواعيد
+Activité hebdomadaire	النشاط الأسبوعي
+Actualisé à	حُدِّث على الساعة
+Actuellement :	حاليًا:
+Administrateur	مدير النظام
+Administrateurs	مدراء النظام
+Administration	الإدارة
+Administration /	الإدارة /
+Administration / Journal d'audit	الإدارة / سجل التدقيق
+Administration / Paramètres	الإدارة / الإعدادات
+Administration / Rapports	الإدارة / التقارير
+Administration / Rendez-vous	الإدارة / المواعيد
+Administration / Responsables	الإدارة / المسؤولون
+Administration / Services	الإدارة / المصالح
+Administration / Services /	الإدارة / المصالح /
+Administration / Utilisateurs	الإدارة / المستخدمون
+Administration / Vue d'ensemble	الإدارة / نظرة عامة
+Administration des services universitaires.	إدارة المصالح الجامعية.
+Adresse e-mail invalide.	عنوان بريد إلكتروني غير صالح.
+Adresse e-mail personnelle invalide.	عنوان البريد الإلكتروني الشخصي غير صالح.
+Adresse e-mail universitaire	البريد الإلكتروني الجامعي
+Adresse e-mail universitaire *	البريد الإلكتروني الجامعي *
+Affectation des responsables	تعيين المسؤولين
+Affecter	تعيين
+Affecter un responsable →	تعيين مسؤول ‹
+Agenda et disponibilités	الجدول والتوفر
+Agrandir	تكبير
+Aide	المساعدة
+Aide et demandes	المساعدة والطلبات
+Aide sociale	المساعدة الاجتماعية
+Ajouter la fermeture	إضافة الإغلاق
+Ajouter le jour férié	إضافة العطلة
+Ajouter les fêtes nationales	إضافة الأعياد الوطنية
+Ajouter un créneau	إضافة فترة
+Ajouter un créneau le	إضافة فترة يوم
+Ajouter un jour férié	إضافة عطلة رسمية
+Ajouter un utilisateur	إضافة مستخدم
+Ajouter une fermeture	إضافة إغلاق
+Ajouter une observation…	أضف ملاحظة…
+Ajoutez une clé {0} dans « Modèle IA ».	أضف مفتاح {0} في «نموذج الذكاء الاصطناعي».
+Ajuster la capacité →	ضبط السعة ‹
+Anniversaire du déclenchement de la Révolution	ذكرى اندلاع الثورة
+Annonce envoyée à	أُرسل الإعلان إلى
+Annonce retirée.	تم سحب الإعلان.
+Annonce une fermeture du guichet jeudi	أعلِن غلق الشباك يوم الخميس
+Annonce ·	إعلان ·
+Annonce · Administration : {0}	إعلان · الإدارة: {0}
+Annonce · {0} : {1}	إعلان · {0}: {1}
+Annonces	الإعلانات
+Annulation par l'étudiant	الإلغاء من طرف الطالب
+Annuler	إلغاء
+Annuler (	إلغاء (
+Annuler ce rendez-vous ?	إلغاء هذا الموعد؟
+Annuler ces	إلغاء هذه
+Annuler le rendez-vous	إلغاء الموعد
+Annulé	ملغى
+Annulés	الملغاة
+Annulés;	الملغاة؛
+Aoû	أوت
+Aperçu :	معاينة:
+Aperçu chez l'étudiant	معاينة لدى الطالب
+Aperçu côté étudiant	معاينة من جهة الطالب
+Apparence	المظهر
+Apparence enregistrée :	تم حفظ المظهر:
+Appliquée, mais pas enregistrée (base de données indisponible).	طُبِّق، لكن لم يُحفظ (قاعدة البيانات غير متاحة).
+Après ce nombre d'erreurs à la suite, le compte est bloqué (0 = jamais).	بعد هذا العدد من الأخطاء المتتالية يُقفل الحساب (0 = أبدًا).
+Maw3idi	موعدي
+Assistant :	المساعد:
+Maw3idi	موعدي
+Maw3idi réfléchit	موعدي يفكّر
+Associations	الجمعيات
+Associations étudiantes	الجمعيات الطلابية
+Astuce : cliquez sur une heure libre pour y créer un créneau.	نصيحة: انقر على ساعة فارغة لإنشاء فترة فيها.
+Attestation de scolarité	شهادة مدرسية
+Attribuez un responsable à chaque service universitaire.	عيِّن مسؤولًا لكل مصلحة جامعية.
+Au (inclus)	إلى (مُدرَج)
+Aucun autre responsable actif : créez d'abord un compte responsable.	لا يوجد مسؤول نشط آخر: أنشئ حساب مسؤول أولًا.
+Aucun autre responsable actif. Créez un compte responsable pour l'affecter.	لا يوجد مسؤول نشط آخر. أنشئ حساب مسؤول لتعيينه.
+Aucun compte pour le moment.	لا توجد حسابات حاليًا.
+Aucun créneau	لا توجد فترات
+Aucun créneau libre ce jour-là. Choisissez une autre date.	لا توجد فترة متاحة في ذلك اليوم. اختر تاريخًا آخر.
+Aucun créneau ouvert	لا توجد فترات مفتوحة
+Aucun créneau ouvert aujourd'hui	لا توجد فترات مفتوحة اليوم
+Aucun créneau ouvert cette semaine	لا توجد فترات مفتوحة هذا الأسبوع
+Aucun horaire libre ce jour-là : choisissez une autre date.	لا يوجد توقيت متاح في ذلك اليوم: اختر تاريخًا آخر.
+Aucun jour férié prévu.	لا توجد عطلة رسمية مُبرمجة.
+Aucun rendez-vous	لا توجد مواعيد
+Aucun rendez-vous cette semaine	لا توجد مواعيد هذا الأسبوع
+Aucun rendez-vous n'a pu être annulé.	لم يتسنَّ إلغاء أي موعد.
+Aucun rendez-vous sur la période	لا توجد مواعيد في هذه الفترة
+Aucun rendez-vous sélectionné	لم يتم تحديد أي موعد
+Aucun rendez-vous à afficher dans cette catégorie. Utilisez « Prendre rendez-vous » dans le menu.	لا توجد مواعيد لعرضها في هذه الفئة. استخدم «حجز موعد» من القائمة.
+Aucun rendez-vous à exporter aujourd'hui.	لا توجد مواعيد للتصدير اليوم.
+Aucun responsable	لا يوجد مسؤول
+Aucun responsable (service inactif).	لا يوجد مسؤول (مصلحة غير نشطة).
+Aucun responsable : les rendez-vous et les demandes de ce service ne sont pas traités.	لا يوجد مسؤول: لا تُعالَج مواعيد وطلبات هذه المصلحة.
+Aucun responsable actif n'est affecté à ce service.	لا يوجد مسؤول نشط معيَّن لهذه المصلحة.
+Aucun responsable affecté	لم يُعيَّن أي مسؤول
+Aucun service n'est associé à ce compte.	لا توجد مصلحة مرتبطة بهذا الحساب.
+Aucun étudiant ne correspond à ce choix pour le moment.	لا يوجد طالب يطابق هذا الاختيار حاليًا.
+Aucun étudiant ne recevrait cette annonce : choisissez d'autres destinataires.	لن يتلقى أي طالب هذا الإعلان: اختر مستلمين آخرين.
+Aucune action possible	لا يوجد إجراء ممكن
+Aucune alerte pour le moment.	لا توجد تنبيهات حاليًا.
+Aucune annonce envoyée pour le moment.	لم يُرسَل أي إعلان بعد.
+Aucune demande pour le moment.	لا توجد طلبات حاليًا.
+Aucune disponibilité n'est ouverte pour ce service pour le moment.	لا يوجد توفر مفتوح لهذه المصلحة حاليًا.
+Aucune fermeture prévue.	لا يوجد إغلاق مُبرمج.
+Aucune notification non lue.	لا توجد إشعارات غير مقروءة.
+Aucune notification pour le moment.	لا توجد إشعارات حاليًا.
+Aucune opération enregistrée pour le moment.	لم تُسجَّل أي عملية بعد.
+Aucune question ne correspond à «	لا يوجد سؤال يطابق «
+Aucune question pour le moment.	لا توجد أسئلة حاليًا.
+Aujourd'hui	اليوم
+Aujourd'hui :	اليوم:
+Auto	تلقائي
+Automatique	تلقائي
+Automatique : choisie d'après le nom	تلقائي: يُختار حسب الاسم
+Autre demande	طلب آخر
+Autre durée :	مدة أخرى:
+Avr	أفريل
+Bibliothèque	المكتبة
+Bienvenue !	مرحبًا!
+Bienvenue,	مرحبًا،
+Bleu	أزرق
+Bloquer ce créneau	حجب هذه الفترة
+Bloquer une plage	حجب فترة زمنية
+Bloqué	محجوب
+Bonjour {0} ! Je suis Maw3idi, l'assistant de RDV USTO. Que puis-je faire pour vous ?	مرحبًا {0}! أنا موعدي، مساعد RDV USTO. كيف يمكنني مساعدتك؟
+Bonjour {0}, votre mot de passe a été réinitialisé par l'administration. Choisissez-en un nouveau que vous seul connaîtrez.	مرحبًا {0}، أعادت الإدارة تعيين كلمة مرورك. اختر كلمة جديدة لا يعرفها أحد غيرك.
+Bonjour,	مرحبًا،
+Bordeaux	عنابي
+Bourse	المنحة
+Brouillon	مسودة
+Brun	بني
+Bâtiment	المبنى
+C'est déjà la date et l'heure actuelles du rendez-vous.	هذا هو بالفعل تاريخ ووقت الموعد الحاليان.
+C'est fait.	تم ذلك.
+C'est votre compte : son rôle et son statut ne peuvent pas être modifiés ici.	هذا حسابك: لا يمكن تعديل دوره وحالته هنا.
+CONTACT ÉTUDIANT	بيانات الطالب
+Calcul des destinataires…	جارٍ حساب المستلمين…
+Capacité (rendez-vous)	السعة (مواعيد)
+Capacité du jour	سعة اليوم
+Capacité du jour et responsables principaux	سعة اليوم والمسؤولون الرئيسيون
+Carrière	المسار المهني
+Ce choix ne concerne que vous : les autres responsables du service gardent leurs propres réglages. Les annonces de l'administration arrivent toujours.	يخصك هذا الاختيار وحدك: يحتفظ مسؤولو المصلحة الآخرون بإعداداتهم. تصل إعلانات الإدارة دائمًا.
+Ce compte Anthropic n'a pas accès au modèle de Maw3idi.	لا يملك حساب Anthropic هذا صلاحية الوصول إلى نموذج موعدي.
+Ce compte n'est plus un responsable actif.	لم يعد هذا الحساب مسؤولًا نشطًا.
+Ce créneau contient	تحتوي هذه الفترة على
+Ce créneau vient d'être réservé par un autre étudiant.	تم حجز هذه الفترة للتو من طرف طالب آخر.
+Ce fichier n'est pas une image lisible (PNG, JPEG, GIF ou BMP).	هذا الملف ليس صورة قابلة للقراءة (PNG أو JPEG أو GIF أو BMP).
+Ce jour est déjà dans la liste.	هذا اليوم موجود في القائمة.
+Ce matricule est déjà enregistré.	رقم التسجيل هذا مسجَّل مسبقًا.
+Ce que l'étudiant doit apporter ou savoir avant de venir.	ما يجب على الطالب إحضاره أو معرفته قبل المجيء.
+Ce rendez-vous ne peut plus être reporté.	لم يعد بالإمكان تأجيل هذا الموعد.
+Ce service confirme les rendez-vous automatiquement : il sera confirmé dès que vous cliquez.	تؤكد هذه المصلحة المواعيد تلقائيًا: سيُؤكَّد موعدك بمجرد النقر.
+Ce service demande de réserver au moins {0} h à l'avance.	تشترط هذه المصلحة الحجز قبل {0} ساعة على الأقل.
+Ce service ouvre les réservations au plus {0} jours à l'avance.	تفتح هذه المصلحة الحجز قبل {0} يومًا على الأكثر.
+Ces informations viennent de votre compte.	هذه المعلومات مأخوذة من حسابك.
+Ces jours-là, tous les services sont fermés et personne ne peut réserver.	في تلك الأيام تُغلق جميع المصالح ولا يمكن لأحد الحجز.
+Ces réponses peuvent vous aider avant d'envoyer :	قد تساعدك هذه الإجابات قبل الإرسال:
+Cet horaire vient d'être pris. Choisissez-en un autre.	تم حجز هذا التوقيت للتو. اختر توقيتًا آخر.
+Cet écran sera construit prochainement.	سيتم إنشاء هذه الشاشة قريبًا.
+Cet écran sera construit à l'étape suivante.	سيتم إنشاء هذه الشاشة في المرحلة القادمة.
+Cette adresse e-mail est déjà utilisée.	عنوان البريد الإلكتروني هذا مستخدم مسبقًا.
+Cette clé ne ressemble pas à une clé Claude (elle commence par « sk-ant- »).	لا يبدو هذا مفتاح Claude (يبدأ بـ «sk-ant-»).
+Cette clé ne semble pas complète. Copiez-la à nouveau.	يبدو أن هذا المفتاح غير كامل. انسخه مرة أخرى.
+Cette demande est déjà traitée.	تمت معالجة هذا الطلب مسبقًا.
+Cette demande est déjà «	هذا الطلب بالفعل «
+Changement de filière	تغيير التخصص
+Changer la photo	تغيير الصورة
+Changez votre mot de passe.	غيِّر كلمة المرور.
+Chargement…	جارٍ التحميل…
+Chiffré · illisible, même pour l'administration	مُشفَّرة · لا يمكن قراءتها حتى من الإدارة
+Choisir un responsable	اختر مسؤولًا
+Choisir un service	اختيار مصلحة
+Choisir une date	اختيار تاريخ
+Choisir une photo de profil	اختيار صورة الملف الشخصي
+Choisir…	اختيار…
+Choisissez d'abord un service pour voir des suggestions.	اختر مصلحة أولًا لرؤية الاقتراحات.
+Choisissez d'abord une date.	اختر تاريخًا أولًا.
+Choisissez la date et indiquez le nom du jour férié.	اختر التاريخ واذكر اسم العطلة.
+Choisissez le responsable à affecter au service « {0} ».	اختر المسؤول المراد تعيينه في مصلحة «{0}».
+Choisissez le service : ses étudiants sont ceux qui y ont eu un rendez-vous ou une demande.	اختر المصلحة: طلابها هم الذين كان لهم موعد أو طلب فيها.
+Choisissez le service dont les étudiants recevront l'annonce.	اختر المصلحة التي سيتلقى طلابها الإعلان.
+Choisissez le service du responsable.	اختر مصلحة المسؤول.
+Choisissez le service à qui écrire.	اختر المصلحة التي تريد مراسلتها.
+Choisissez les deux dates.	اختر التاريخين.
+Choisissez n'importe quel jour, week-end compris. Les étudiants pourront réserver dans cette plage.	اختر أي يوم، بما في ذلك عطلة نهاية الأسبوع. سيتمكن الطلاب من الحجز ضمن هذه الفترة.
+Choisissez un service pour voir le nombre de destinataires.	اختر مصلحة لرؤية عدد المستلمين.
+Choisissez une date dans le calendrier.	اختر تاريخًا من التقويم.
+Choisissez une date et un horaire libres.	اختر تاريخًا وتوقيتًا متاحين.
+Choisissez une date.	اختر تاريخًا.
+Choisissez votre faculté.	اختر كليتك.
+Choisissez votre mot de passe	اختر كلمة مرورك
+Choisissez votre niveau.	اختر مستواك.
+Choisissez votre nouveau mot de passe pour accéder à votre espace.	اختر كلمة مرورك الجديدة للوصول إلى فضائك.
+Choix de master	اختيار الماستر
+Clair	فاتح
+Claude, d'Anthropic (payant)	Claude من Anthropic (مدفوع)
+Cliquez ou appuyez sur Échap pour passer	انقر أو اضغط على Esc للتخطي
+Cliquez pour bloquer, rouvrir ou supprimer ce créneau	انقر لحجب هذه الفترة أو إعادة فتحها أو حذفها
+Clé API	مفتاح API
+Clé API Claude	مفتاح Claude API
+Clé {0}	مفتاح {0}
+Cochez des demandes pour les traiter en une fois.	حدِّد الطلبات لمعالجتها دفعة واحدة.
+Cochez des rendez-vous pour les confirmer ou les annuler en une fois.	حدِّد المواعيد لتأكيدها أو إلغائها دفعة واحدة.
+Cochez un ou plusieurs rendez-vous pour les annuler en une fois.	حدِّد موعدًا أو أكثر لإلغائها دفعة واحدة.
+Collez d'abord la clé.	الصق المفتاح أولًا.
+Collez la clé ici	الصق المفتاح هنا
+Commencez par la question qu'on vous pose le plus souvent.	ابدأ بالسؤال الذي يُطرح عليك أكثر من غيره.
+Comment obtenir une attestation de scolarité ?	كيف أحصل على شهادة مدرسية؟
+Communiquez ce mot de passe temporaire à {0}. Il ne sera plus affiché : à sa prochaine connexion, la personne devra choisir le sien.	أبلِغ {0} بكلمة المرور المؤقتة هذه. لن تُعرض مرة أخرى: عند دخوله القادم، يجب على الشخص اختيار كلمته.
+Complet	ممتلئ
+Compte bloqué après des mots de passe erronés, jusqu'à {0}.	الحساب مقفل بعد كلمات مرور خاطئة، حتى {0}.
+Compte créé	تم إنشاء الحساب
+Compte créé :	تم إنشاء الحساب:
+Compte débloqué :	تم فتح الحساب:
+Compte désactivé :	تم تعطيل الحساب:
+Compte enregistré :	تم حفظ الحساب:
+Compte modifié :	تم تعديل الحساب:
+Compte réactivé :	تمت إعادة تفعيل الحساب:
+Comptes et habilitations	الحسابات والصلاحيات
+Comptes responsables actifs qui n'ont pas encore de service : affectez-les depuis la carte d'un service.	حسابات مسؤولين نشطة ليست لها مصلحة بعد: عيِّنها من بطاقة مصلحة.
+Comptes sans accès au portail	حسابات بدون دخول إلى البوابة
+Confidentialité	الخصوصية
+Confirmation	تأكيد
+Confirmer	تأكيد
+Confirmer (	تأكيد (
+Confirmer automatiquement les nouveaux rendez-vous	تأكيد المواعيد الجديدة تلقائيًا
+Confirmer ce rendez-vous ?	تأكيد هذا الموعد؟
+Confirmer le mot de passe *	تأكيد كلمة المرور *
+Confirmer le nouveau mot de passe	تأكيد كلمة المرور الجديدة
+Confirmer le rendez-vous	تأكيد الموعد
+Confirmer le report	تأكيد التأجيل
+Confirmé	مؤكَّد
+Confirmés	المؤكَّدة
+Confirmés;	المؤكَّدة؛
+Connecter l'assistant	ربط المساعد
+Connectez-vous avec vos identifiants pour continuer.	سجِّل الدخول ببياناتك للمتابعة.
+Connexion à la base de données impossible.	تعذَّر الاتصال بقاعدة البيانات.
+Connexion…	جارٍ تسجيل الدخول…
+Consulter →	عرض ‹
+Consultez et traitez les rendez-vous du service.	اطَّلع على مواعيد المصلحة وعالجها.
+Consultez la demande et prenez une décision.	اطَّلع على الطلب واتخذ قرارًا.
+Consultez les informations et traitez la demande.	اطَّلع على المعلومات وعالج الطلب.
+Consultez vos informations et gérez votre mot de passe.	اطَّلع على معلوماتك وأدِر كلمة مرورك.
+Consultez vos rendez-vous et annulez ceux qui ne sont plus nécessaires.	اطَّلع على مواعيدك وألغِ التي لم تعد ضرورية.
+Contactez l'administration de l'USTO-MB pour réinitialiser votre mot de passe.	اتصل بإدارة جامعة USTO-MB لإعادة تعيين كلمة المرور.
+Continuer	متابعة
+Continuité de service · aujourd'hui	استمرارية الخدمة · اليوم
+Coordonnées	معلومات الاتصال
+Coordonnées modifiables	بيانات الاتصال القابلة للتعديل
+Copier	نسخ
+Copié	تم النسخ
+Couleur	اللون
+Couleur d'accent	لون التمييز
+Création du compte…	جارٍ إنشاء الحساب…
+Création impossible pour le moment. Réessayez.	تعذَّر الإنشاء حاليًا. أعد المحاولة.
+Créer le service	إنشاء المصلحة
+Créer mon compte	إنشاء حسابي
+Créer un compte responsable	إنشاء حساب مسؤول
+Créer un créneau	إنشاء فترة
+Créer un créneau ce jour-là	إنشاء فترة في ذلك اليوم
+Créer un créneau ici	إنشاء فترة هنا
+Créer un service	إنشاء مصلحة
+Créer votre compte	أنشئ حسابك
+Créez une clé gratuite sur <b>{0}</b> (connexion avec un compte, sans carte bancaire), puis collez-la ici. La version gratuite a une limite de messages par minute et par jour.	أنشئ مفتاحًا مجانيًا على <b>{0}</b> (تسجيل الدخول بحساب، دون بطاقة بنكية)، ثم الصقه هنا. للنسخة المجانية حد للرسائل في الدقيقة وفي اليوم.
+Créneau	الفترة
+Créneau ajouté :	تمت إضافة الفترة:
+Créneau bloqué.	تم حجب الفترة.
+Créneau indisponible	الفترة غير متاحة
+Créneau rouvert.	تمت إعادة فتح الفترة.
+Créneau supprimé.	تم حذف الفترة.
+Créneaux cette semaine	فترات هذا الأسبوع
+Créneaux de	فترات
+Date	التاريخ
+Date de réception	تاريخ الاستلام
+Date et heure	التاريخ والوقت
+Date et horaire	التاريخ والتوقيت
+De :	من:
+Demande #DEM-%03d	الطلب #DEM-%03d
+Demande :	الطلب:
+Demande de bourse	طلب منحة
+Demande «	الطلب «
+Demandes des étudiants	طلبات الطلاب
+Demandes étudiants	طلبات الطلاب
+Demandez en quelques mots : il cherche pour vous et vous demande toujours de confirmer avant de modifier quoi que ce soit.	اطلب ببضع كلمات: يبحث عنك ويطلب منك دائمًا التأكيد قبل تغيير أي شيء.
+Demandez en quelques mots ; avant tout changement, il vous demande de confirmer.	اطلب ببضع كلمات؛ قبل أي تغيير يطلب منك التأكيد.
+Dernières opérations	آخر العمليات
+Descendre «	إنزال «
+Description	الوصف
+Description du service	وصف المصلحة
+Destinataires	المستلمون
+Destinataires *	المستلمون *
+Di	أح
+Dim	أحد
+Diplôme	الشهادة
+Disponibilités	التوفر
+Disponible	متاح
+Documents de départ	وثائق المغادرة
+Domaines d'e-mail acceptés	نطاقات البريد الإلكتروني المقبولة
+Donner un nouveau mot de passe temporaire à {0} ?\nSon mot de passe actuel ne fonctionnera plus.	منح {0} كلمة مرور مؤقتة جديدة؟\nلن تعمل كلمة مروره الحالية بعد الآن.
+Dont	منها
+Dossier parent	المجلد الأصلي
+Dossier personnel	المجلد الشخصي
+Droits	الصلاحيات
+Du	من
+Du {0} au {1}	من {0} إلى {1}
+Durée	المدة
+Durée d'un rendez-vous	مدة الموعد
+Durée d'un rendez-vous *	مدة الموعد *
+Durée du blocage	مدة القفل
+Durée en minutes	المدة بالدقائق
+Débloquer le compte	فتح الحساب
+Début	البداية
+Déc	ديسمبر
+Décision	القرار
+Déconnecte après ce nombre de minutes sans activité (0 = jamais). Utile sur les ordinateurs partagés.	يُخرج المستخدم بعد هذا العدد من الدقائق دون نشاط (0 = أبدًا). مفيد في الحواسيب المشتركة.
+Déconnexion automatique	الخروج التلقائي
+Décrivez le service tel que les étudiants le verront, puis créez-le.	صِف المصلحة كما سيراها الطلاب، ثم أنشئها.
+Délai minimum	المهلة الدنيا
+Désactivé	معطَّل
+Désélectionner	إلغاء التحديد
+Détail du rendez-vous	تفاصيل الموعد
+Détails	التفاصيل
+Détails de la demande	تفاصيل الطلب
+Détails de votre demande	تفاصيل طلبك
+Détails du rendez-vous	تفاصيل الموعد
+E-mail	البريد الإلكتروني
+E-mail *	البريد الإلكتروني *
+E-mail ou matricule	البريد الإلكتروني أو رقم التسجيل
+E-mail ou mot de passe incorrect.	البريد الإلكتروني أو كلمة المرور غير صحيحة.
+E-mail personnel	البريد الإلكتروني الشخصي
+E-mail professionnel	البريد الإلكتروني المهني
+E-mail universitaire	البريد الإلكتروني الجامعي
+EEE d	EEE d
+EEEE	EEEE
+EEEE d MMMM	EEEE d MMMM
+EEEE d MMMM yyyy	EEEE d MMMM yyyy
+EEEE dd/MM/yyyy	EEEE dd/MM/yyyy
+Elle est en attente de confirmation par le responsable.</center></html>	وهو في انتظار تأكيد المسؤول.</center></html>
+En attente	قيد الانتظار
+En attente de validation	في انتظار المصادقة
+En attente;	قيد الانتظار؛
+En cours	جارٍ
+En cours d'examen	قيد الدراسة
+En examen	قيد الدراسة
+En service	قيد الاستخدام
+Enregistrement…	جارٍ الحفظ…
+Enregistrer	حفظ
+Enregistrer dans :	الحفظ في:
+Enregistrer et continuer	حفظ ومتابعة
+Enregistrer et utiliser	حفظ واستخدام
+Enregistrer l'affectation	حفظ التعيين
+Enregistrer la clé	حفظ المفتاح
+Enregistrer le créneau	حفظ الفترة
+Enregistrer les instructions	حفظ التعليمات
+Enregistrer les modifications	حفظ التعديلات
+Enregistrer les règles	حفظ القواعد
+Envoie une annonce à tous les étudiants	أرسِل إعلانًا لجميع الطلاب
+Envoyer	إرسال
+Envoyer cette annonce ?	إرسال هذا الإعلان؟
+Envoyer cette demande ?	إرسال هذا الطلب؟
+Envoyer cette réponse ?	إرسال هذا الرد؟
+Envoyer l'annonce	إرسال الإعلان
+Envoyer la demande	إرسال الطلب
+Envoyer «	إرسال «
+Envoyée	مُرسَل
+Envoyée au nom de l'administration.	يُرسَل باسم الإدارة.
+Envoyée au nom de votre service.	يُرسَل باسم مصلحتك.
+Envoyée le	أُرسل في
+Erreur	خطأ
+Espace étudiant	فضاء الطالب
+Espace étudiant /	فضاء الطالب /
+Espace étudiant / Aide	فضاء الطالب / المساعدة
+Espace étudiant / Mes rendez-vous	فضاء الطالب / مواعيدي
+Espace étudiant / Mon compte	فضاء الطالب / حسابي
+Espace étudiant / Prendre rendez-vous	فضاء الطالب / حجز موعد
+Ex. 0550 00 00 00	مثال: 0550 00 00 00
+Ex. 20264518	مثال: 20264518
+Ex. Apportez votre carte d'étudiant et une copie de votre pièce d'identité. Arrivez 5 minutes en avance.	مثال: أحضر بطاقة الطالب ونسخة من بطاقة هويتك. احضر قبل 5 دقائق.
+Ex. Attestation de scolarité	مثال: شهادة مدرسية
+Ex. Aïd el-Fitr	مثال: عيد الفطر
+Ex. Bibliothèque universitaire	مثال: المكتبة الجامعية
+Ex. Comment obtenir une attestation de scolarité ?	مثال: كيف أحصل على شهادة مدرسية؟
+Ex. Congé annuel, formation du personnel	مثال: عطلة سنوية، تكوين الموظفين
+Ex. Fermeture exceptionnelle du guichet jeudi	مثال: غلق استثنائي للشباك يوم الخميس
+Ex. nom@exemple.com	مثال: name@example.com
+Examiner	دراسة
+Expliquez votre situation : le service vous répondra ici.	اشرح وضعك: ستردّ عليك المصلحة هنا.
+Exporter (CSV)	تصدير (CSV)
+Exporter la liste	تصدير القائمة
+Exporter le rapport	تصدير التقرير
+Faculté	الكلية
+Faculté *	الكلية *
+Fermer	إغلاق
+Fermer sans choisir	إغلاق دون اختيار
+Fermeture ajoutée.	تمت إضافة الإغلاق.
+Fermeture ajoutée. Attention : {0} rendez-vous déjà pris pendant cette période.	تمت إضافة الإغلاق. تنبيه: {0} مواعيد محجوزة مسبقًا خلال هذه الفترة.
+Fermeture supprimée.	تم حذف الإغلاق.
+Fermetures	الإغلاقات
+Fermetures à venir	الإغلاقات القادمة
+Fermez temporairement la plateforme pendant une intervention.	أغلق المنصة مؤقتًا أثناء التدخل.
+Fermé	مغلق
+Fermées, le lien « Créer un compte » de l'écran de connexion affiche que les inscriptions sont fermées. Vous pouvez toujours créer des comptes dans Utilisateurs.	عند الإغلاق، يُظهر رابط «إنشاء حساب» في شاشة الدخول أن التسجيلات مغلقة. يمكنك دائمًا إنشاء حسابات في المستخدمين.
+Filtrer	تصفية
+Fin	النهاية
+Finances	المالية
+Français · العربية	Français · English · العربية
+Fév	فيفري
+Fête de l'indépendance	عيد الاستقلال
+Fête du travail	عيد العمال
+Gestion complète	إدارة كاملة
+Gestion des disponibilités	تسيير التوفر
+Gestion des rendez-vous	تسيير المواعيد
+Gestion des services	تسيير المصالح
+Gestion des utilisateurs	تسيير المستخدمين
+Gratuit et puissant. Les messages passent par les serveurs de Google, qui peut les utiliser pour améliorer ses modèles.	مجاني وقوي. تمر الرسائل عبر خوادم Google، التي قد تستخدمها لتحسين نماذجها.
+Gratuit et sans Internet : le modèle tourne sur cet ordinateur avec Ollama. Il est plus lent et fait plus d'erreurs que Claude.	مجاني ودون إنترنت: يعمل النموذج على هذا الحاسوب بواسطة Ollama. وهو أبطأ ويخطئ أكثر من Claude.
+Gratuit, très rapide et puissant. Les messages passent par les serveurs de Groq.	مجاني وسريع جدًا وقوي. تمر الرسائل عبر خوادم Groq.
+Gérer	تسيير
+Gérer les disponibilités	تسيير التوفر
+Gérer les services →	تسيير المصالح ‹
+Gérer →	تسيير ‹
+Gérez les comptes et leurs autorisations.	أدِر الحسابات وصلاحياتها.
+Gérez les informations de votre compte et votre mot de passe.	أدِر معلومات حسابك وكلمة مرورك.
+HEURE	الوقت
+Heure	الوقت
+Heure;Étudiant;Matricule;Motif;Statut;Référence	الوقت;الطالب;رقم التسجيل;السبب;الحالة;المرجع
+Historique des opérations effectuées dans l'espace d'administration.	سجل العمليات المنجزة في فضاء الإدارة.
+Honorés	المحضورة
+Horaire	التوقيت
+Hébergement	الإيواء
+Icône	الأيقونة
+Identifiant ou mot de passe incorrect.	المعرّف أو كلمة المرور غير صحيحة.
+Identifiants de connexion	بيانات تسجيل الدخول
+Identité	الهوية
+Ils la reçoivent tout de suite dans leurs notifications (la cloche en haut de l'écran).	يتلقونه فورًا في إشعاراتهم (الجرس أعلى الشاشة).
+Ils ne seront pas annulés, mais plus aucun étudiant ne pourra réserver ici.\nContinuer ?	لن يتم إلغاؤها، لكن لن يتمكن أي طالب من الحجز هنا بعد الآن.\nمتابعة؟
+Images (JPG, PNG, GIF, BMP)	صور (JPG، PNG، GIF، BMP)
+Importante	مهم
+Importante : mise en évidence en rouge chez les étudiants	مهم: يُبرَز باللون الأحمر لدى الطلاب
+Importante ·	مهم ·
+Impossible de charger la vue d'ensemble.	تعذَّر تحميل النظرة العامة.
+Impossible de charger le journal d'audit.	تعذَّر تحميل سجل التدقيق.
+Impossible de charger le tableau de bord.	تعذَّر تحميل لوحة القيادة.
+Impossible de charger les annonces.	تعذَّر تحميل الإعلانات.
+Impossible de charger les créneaux.	تعذَّر تحميل الفترات.
+Impossible de charger les demandes.	تعذَّر تحميل الطلبات.
+Impossible de charger les disponibilités.	تعذَّر تحميل التوفر.
+Impossible de charger les horaires.	تعذَّر تحميل التوقيتات.
+Impossible de charger les horaires. Vérifiez la connexion à la base de données.	تعذَّر تحميل التوقيتات. تحقَّق من الاتصال بقاعدة البيانات.
+Impossible de charger les notifications.	تعذَّر تحميل الإشعارات.
+Impossible de charger les notifications. Vérifiez la connexion à la base de données.	تعذَّر تحميل الإشعارات. تحقَّق من الاتصال بقاعدة البيانات.
+Impossible de charger les questions.	تعذَّر تحميل الأسئلة.
+Impossible de charger les rendez-vous.	تعذَّر تحميل المواعيد.
+Impossible de charger les responsables.	تعذَّر تحميل المسؤولين.
+Impossible de charger les réglages de la plateforme.	تعذّر تحميل إعدادات المنصة.
+Impossible de charger les réglages du service.	تعذّر تحميل إعدادات المصلحة.
+Impossible de charger les services.	تعذَّر تحميل المصالح.
+Impossible de charger les statistiques.	تعذَّر تحميل الإحصائيات.
+Impossible de charger les utilisateurs.	تعذَّر تحميل المستخدمين.
+Impossible de charger vos demandes.	تعذَّر تحميل طلباتك.
+Impossible de charger vos informations.	تعذَّر تحميل معلوماتك.
+Impossible de charger vos rendez-vous.	تعذَّر تحميل مواعيدك.
+Impossible de lire cette image.	تعذَّرت قراءة هذه الصورة.
+Inactif	غير نشط
+Inactifs	غير النشطين
+Indicateur;Valeur;Part	المؤشر;القيمة;النسبة
+Indicateurs	المؤشرات
+Indiquez au moins un domaine (ex. univ-usto.dz).	اذكر نطاقًا واحدًا على الأقل (مثال: univ-usto.dz).
+Indiquez l'objet de votre rendez-vous.	حدِّد موضوع موعدك.
+Indiquez le motif : les étudiants le verront.	اذكر السبب: سيراه الطلاب.
+Informations de votre compte et sécurité.	معلومات حسابك والأمان.
+Informations du compte	معلومات الحساب
+Informations modifiables	المعلومات القابلة للتعديل
+Informations personnelles	المعلومات الشخصية
+Informez les étudiants : chaque annonce arrive dans leurs notifications.	أعلِم الطلاب: يصل كل إعلان إلى إشعاراتهم.
+Inscription	التسجيل
+Inscriptions	التسجيلات
+Instructions	التعليمات
+Instructions enregistrées.	تم حفظ التعليمات.
+Instructions supprimées.	تم حذف التعليمات.
+International	دولي
+J'ai fait beaucoup d'étapes sans terminer : reformulez votre demande, s'il vous plaît.	قمت بخطوات كثيرة دون إنهاء: أعد صياغة طلبك من فضلك.
+JPG, PNG ou GIF, 10 Mo maximum.	JPG أو PNG أو GIF، بحد أقصى 10 ميغابايت.
+Jan	جانفي
+Je	خم
+Je ne peux pas aider pour cette demande.	لا أستطيع المساعدة في هذا الطلب.
+Je veux un rendez-vous à la Scolarité	أريد موعدًا في مصلحة Scolarité
+Jeu	خميس
+Jour férié ajouté.	تمت إضافة العطلة.
+Jour férié supprimé.	تم حذف العطلة.
+Journal d'audit	سجل التدقيق
+Journal d'audit · tous les services	سجل التدقيق · جميع المصالح
+Jours fériés	العطل الرسمية
+Jours fériés à venir	العطل الرسمية القادمة
+Jours ouverts	أيام العمل
+Jul	جويلية
+Jun	جوان
+L'action n'a pas pu être faite.	تعذَّر تنفيذ الإجراء.
+L'ajout a échoué. Vérifiez la connexion à la base de données.	فشلت الإضافة. تحقَّق من الاتصال بقاعدة البيانات.
+L'annulation a échoué.	فشل الإلغاء.
+Maw3idi n'a pas pu répondre.	تعذَّر على موعدي الرد.
+Maw3idi utilise Claude, d'Anthropic. Il lui faut une clé API : créez-la sur console.anthropic.com (rubrique « API Keys »), puis collez-la ici. Chaque message utilise un peu de crédit sur ce compte.	يستخدم موعدي Claude من Anthropic. يحتاج إلى مفتاح API: أنشئه على console.anthropic.com (قسم «API Keys»)، ثم الصقه هنا. كل رسالة تستهلك قليلًا من رصيد ذلك الحساب.
+L'enregistrement a échoué.	فشل الحفظ.
+L'enregistrement a échoué. Veuillez réessayer.	فشل الحفظ. يرجى إعادة المحاولة.
+L'enregistrement a échoué. Vérifiez la connexion à la base de données.	فشل الحفظ. تحقَّق من الاتصال بقاعدة البيانات.
+L'envoi a échoué. Vérifiez la connexion et réessayez.	فشل الإرسال. تحقَّق من الاتصال وأعد المحاولة.
+L'envoi a échoué. Vérifiez la connexion à la base de données.	فشل الإرسال. تحقَّق من الاتصال بقاعدة البيانات.
+L'export a échoué.	فشل التصدير.
+L'heure de fin doit être après l'heure de début.	يجب أن يكون وقت النهاية بعد وقت البداية.
+L'image dépasse 10 Mo. Choisissez une image plus légère.	تتجاوز الصورة 10 ميغابايت. اختر صورة أخف.
+L'image est recadrée en carré.	تُقصّ الصورة على شكل مربع.
+L'objet est trop long (	الموضوع طويل جدًا (
+L'étudiant voit ce texte avant de confirmer sa réservation, dans la notification de confirmation, et dans les réponses de Maw3idi. Laissez vide pour ne rien afficher.	يرى الطالب هذا النص قبل تأكيد حجزه، وفي إشعار التأكيد، وفي ردود موعدي. اتركه فارغًا لعدم عرض شيء.
+La clé API est refusée. Vérifiez-la dans « Clé API » en haut de Maw3idi.	تم رفض مفتاح API. تحقَّق منه في «مفتاح API» أعلى موعدي.
+La clé reste sur cet ordinateur : elle n'est enregistrée ni dans le code ni dans la base de données.	يبقى المفتاح على هذا الحاسوب: لا يُحفظ في الشيفرة ولا في قاعدة البيانات.
+La clé {0} est refusée. Vérifiez-la dans « Modèle IA ».	تم رفض مفتاح {0}. تحقَّق منه في «نموذج الذكاء الاصطناعي».
+La date de fin doit être après la date de début.	يجب أن يكون تاريخ النهاية بعد تاريخ البداية.
+La date ne peut pas être dans le passé.	لا يمكن أن يكون التاريخ في الماضي.
+La description apparaîtra ici.	سيظهر الوصف هنا.
+La description est trop longue (	الوصف طويل جدًا (
+La fermeture ne peut pas commencer dans le passé.	لا يمكن أن يبدأ الإغلاق في الماضي.
+La file d'aujourd'hui	قائمة اليوم
+La mise à jour a échoué.	فشل التحديث.
+La modification a échoué.	فشل التعديل.
+La plateforme est en maintenance : seuls les administrateurs peuvent se connecter pour le moment.	المنصة قيد الصيانة: لا يمكن تسجيل الدخول حاليًا إلا للمسؤولين.
+La plateforme est en maintenance. Merci de revenir un peu plus tard.	المنصة قيد الصيانة. يرجى العودة لاحقًا.
+La question est trop longue (	السؤال طويل جدًا (
+La réinitialisation a échoué.	فشلت إعادة التعيين.
+La réponse est trop longue (	الإجابة طويلة جدًا (
+La réponse est trop longue (2000 caractères maximum).	الرد طويل جدًا (2000 حرف كحد أقصى).
+La réponse était trop longue et a été coupée.	كان الرد طويلًا جدًا فقُطع.
+La suppression a échoué.	فشل الحذف.
+Langue	اللغة
+Le changement s'applique tout de suite et sera retrouvé à votre prochaine connexion.	يُطبَّق التغيير فورًا ويُحتفَظ به لتسجيل دخولك القادم.
+Le compte Anthropic de cette clé n'a plus de crédit. Ajoutez du crédit sur console.anthropic.com (Plans & Billing), puis réessayez.	لم يعد لحساب Anthropic الخاص بهذا المفتاح رصيد. أضف رصيدًا على console.anthropic.com (Plans & Billing)، ثم أعد المحاولة.
+Le compte de {0} est débloqué.	تم فتح حساب {0}.
+Le compte se débloque tout seul après cette durée.	يُفتح الحساب تلقائيًا بعد هذه المدة.
+Le délai minimum doit être plus court que la période de réservation.	يجب أن تكون المهلة الدنيا أقصر من فترة الحجز.
+Le déplacement a échoué.	فشل النقل.
+Le lieu est trop long (120 caractères maximum).	المكان طويل جدًا (120 حرفًا كحد أقصى).
+Le matricule doit contenir 8 à 12 chiffres.	يجب أن يحتوي رقم التسجيل على 8 إلى 12 رقمًا.
+Le message de	رسالة
+Le message est trop long (	الرسالة طويلة جدًا (
+Le modèle local a renvoyé une erreur.	أعاد النموذج المحلي خطأً.
+Le modèle local met trop de temps à répondre. Réessayez avec une demande plus courte.	يستغرق النموذج المحلي وقتًا طويلًا للرد. أعد المحاولة بطلب أقصر.
+Le modèle local ne répond pas. Ouvrez l'application Ollama, puis réessayez.	النموذج المحلي لا يستجيب. افتح تطبيق Ollama ثم أعد المحاولة.
+Le modèle {0} n'est pas installé. Dans le Terminal, tapez : ollama pull {0}	النموذج {0} غير مثبّت. اكتب في الطرفية: ollama pull {0}
+Le modèle {0} n'existe pas chez {1}. Changez son nom dans « Modèle IA ».	النموذج {0} غير موجود لدى {1}. غيِّر اسمه في «نموذج الذكاء الاصطناعي».
+Le mot de passe actuel est incorrect.	كلمة المرور الحالية غير صحيحة.
+Le mot de passe doit contenir au moins 8 caractères, avec une lettre et un chiffre.	يجب أن تحتوي كلمة المرور على 8 أحرف على الأقل، تتضمن حرفًا ورقمًا.
+Le nom est trop long (80 caractères maximum).	الاسم طويل جدًا (80 حرفًا كحد أقصى).
+Le nouveau mot de passe doit être différent de l'ancien.	يجب أن تختلف كلمة المرور الجديدة عن القديمة.
+Le report a échoué. Vérifiez la connexion à la base de données.	فشل التأجيل. تحقَّق من الاتصال بقاعدة البيانات.
+Le retrait a échoué.	فشل السحب.
+Le service de Maw3idi a renvoyé une erreur. Réessayez plus tard.	أعادت خدمة موعدي خطأً. أعد المحاولة لاحقًا.
+Le service est fermé ce jour-là :	المصلحة مغلقة في ذلك اليوم:
+Le service examine votre demande. Vous recevrez une notification dès sa réponse.	تدرس المصلحة طلبك. ستتلقى إشعارًا فور ردّها.
+Le service n'a pas encore répondu. Vous recevrez une notification dès sa réponse.	لم تردّ المصلحة بعد. ستتلقى إشعارًا فور ردّها.
+Le service {0} a renvoyé une erreur. Réessayez plus tard.	أعادت خدمة {0} خطأً. أعد المحاولة لاحقًا.
+Le service «	المصلحة «
+Le titre est trop long (	العنوان طويل جدًا (
+Le {0}	يوم {0}
+Les changements sont visibles par les étudiants dès l'enregistrement.	تظهر التغييرات للطلاب فور حفظها.
+Les deux mots de passe ne correspondent pas.	كلمتا المرور غير متطابقتين.
+Les deux nouveaux mots de passe ne correspondent pas.	كلمتا المرور الجديدتان غير متطابقتين.
+Les fêtes nationales sont déjà dans la liste.	الأعياد الوطنية موجودة في القائمة.
+Les inscriptions sont fermées pour le moment. Contactez l'administration.	التسجيلات مغلقة حاليًا. اتصل بالإدارة.
+Les jours où le service est exceptionnellement fermé : personne ne peut réserver.	الأيام التي تُغلق فيها المصلحة استثنائيًا: لا يمكن لأحد الحجز.
+Les rendez-vous déjà pris pendant cette période ne sont pas annulés : pensez à les reporter ou à prévenir les étudiants. Les jours fériés fixés par l'administration ferment aussi le service.	لا تُلغى المواعيد المحجوزة مسبقًا خلال هذه الفترة: تذكّر تأجيلها أو إعلام الطلاب. العطل الرسمية التي تحددها الإدارة تُغلق المصلحة أيضًا.
+Les réglages ne sont pas encore chargés.	لم يتم تحميل الإعدادات بعد.
+Les services de l'université	مصالح الجامعة
+Les services n'ont pas encore publié de questions fréquentes.	لم تنشر المصالح أسئلة شائعة بعد.
+Les étudiants la verront dans « Aide », et aussi pendant qu'ils écrivent une demande sur le même sujet.	سيراه الطلاب في «المساعدة»، وأيضًا أثناء كتابة طلب حول الموضوع نفسه.
+Les étudiants peuvent créer leur compte eux-mêmes	يمكن للطلاب إنشاء حساباتهم بأنفسهم
+Les étudiants qui ont eu un rendez-vous ou une demande avec votre service.	الطلاب الذين كان لهم موعد أو طلب مع مصلحتك.
+Les étudiants qui ont eu un rendez-vous ou une demande avec «	الطلاب الذين كان لهم موعد أو طلب مع «
+Les étudiants voient et réservent les créneaux jusqu'à ce nombre de jours.	يرى الطلاب الفترات ويحجزونها حتى هذا العدد من الأيام.
+Les événements qui vous concernent, du plus récent au plus ancien.	الأحداث التي تخصك، من الأحدث إلى الأقدم.
+Les événements qui vous envoient une notification.	الأحداث التي ترسل إليك إشعارًا.
+Lieu	المكان
+Lieu du service	مكان المصلحة
+Limite gratuite de {0} atteinte pour le moment. Attendez une minute, ou choisissez un autre modèle dans « Modèle IA ».	تم بلوغ الحد المجاني لـ {0} حاليًا. انتظر دقيقة، أو اختر نموذجًا آخر في «نموذج الذكاء الاصطناعي».
+Lisez les demandes reçues et donnez-y suite.	اقرأ الطلبات الواردة وتابعها.
+Liste	قائمة
+Liste exportée :	تم تصدير القائمة:
+Logement	السكن
+Lu	إث
+Lue par	قرأه
+Lun	إثنين
+MOTIF	السبب
+Ma	ثل
+Mai	ماي
+Maintenance	الصيانة
+Maintenance activée : seuls les administrateurs peuvent se connecter.	الصيانة مفعّلة: لا يمكن تسجيل الدخول إلا للمسؤولين.
+Maintenance désactivée : tout le monde peut se connecter.	الصيانة معطّلة: يمكن للجميع تسجيل الدخول.
+Mar	مارس
+Marquer absent	تسجيل غياب
+Marquer ce rendez-vous comme terminé ?	تعليم هذا الموعد كمنتهٍ؟
+Marquer cette demande comme traitée (acceptée)	تعليم هذا الطلب كمعالَج (مقبول)
+Marquer comme présent	تسجيل الحضور
+Marquer comme traitée	تعليم كمعالَج
+Marquer l'étudiant absent ?	تسجيل غياب الطالب؟
+Marquer terminé	تعليم كمنتهٍ
+Matricule	رقم التسجيل
+Matricule *	رقم التسجيل *
+Me	أر
+Mer	أربعاء
+Mes demandes	طلباتي
+Mes rendez-vous	مواعيدي
+Mes rendez-vous. Espace pour cocher une ligne, Ctrl+A pour tout cocher.	مواعيدي. مفتاح المسافة لتحديد سطر، Ctrl+A لتحديد الكل.
+Message	الرسالة
+Message *	الرسالة *
+Message affiché sur l'écran de connexion	الرسالة المعروضة في شاشة تسجيل الدخول
+Message de l'annonce	نص الإعلان
+Message pour Maw3idi	رسالة إلى موعدي
+Message pour le service (facultatif)	رسالة إلى المصلحة (اختياري)
+Mettre en examen	وضع قيد الدراسة
+Mettre en examen (	وضع قيد الدراسة (
+Mettre la plateforme en maintenance	وضع المنصة في الصيانة
+Mobilité Erasmus+	تنقّل إيراسموس+
+Mobilité internationale	التنقّل الدولي
+Mode	الوضع
+Modifier	تعديل
+Modifier l'utilisateur	تعديل المستخدم
+Modifier la question	تعديل السؤال
+Modifier le mot de passe	تغيير كلمة المرور
+Modifier le service	تعديل المصلحة
+Modèle IA	نموذج الذكاء الاصطناعي
+Modèle local gratuit (Ollama)	نموذج محلي مجاني (Ollama)
+Mois;Rendez-vous	الشهر;المواعيد
+Mon compte	حسابي
+Mon service	مصلحتي
+Mon service /	مصلحتي /
+Mon service / Demandes étudiants	مصلحتي / طلبات الطلاب
+Mon service / Demandes étudiants / Traitement	مصلحتي / طلبات الطلاب / المعالجة
+Mon service / Disponibilités	مصلحتي / التوفر
+Mon service / Paramètres	مصلحتي / الإعدادات
+Mon service / Questions fréquentes	مصلحتي / الأسئلة الشائعة
+Mon service / Rendez-vous	مصلحتي / المواعيد
+Mon service / Rendez-vous / Détail	مصلحتي / المواعيد / التفاصيل
+Mon service / Statistiques	مصلحتي / الإحصائيات
+Mon service / Tableau de bord	مصلحتي / لوحة القيادة
+Monter «	رفع «
+Montre-moi les nouvelles demandes	أرني الطلبات الجديدة
+Mot de passe	كلمة المرور
+Mot de passe *	كلمة المرور *
+Mot de passe : 8 caractères minimum, avec une lettre et un chiffre.	كلمة المرور: 8 أحرف على الأقل، تتضمن حرفًا ورقمًا.
+Mot de passe actuel	كلمة المرور الحالية
+Mot de passe de l'administrateur modifié :	تم تغيير كلمة مرور المدير:
+Mot de passe de {0} réinitialisé.	تمت إعادة تعيين كلمة مرور {0}.
+Mot de passe oublié ?	نسيت كلمة المرور؟
+Mot de passe réinitialisé :	إعادة تعيين كلمة المرور:
+Mot de passe temporaire	كلمة المرور المؤقتة
+Mot de passe temporaire : la personne devra en choisir un nouveau à sa prochaine connexion.	كلمة مرور مؤقتة: سيتعين على الشخص اختيار كلمة جديدة عند دخوله القادم.
+Motif	السبب
+Motif (visible par les étudiants)	السبب (يراه الطلاب)
+Motif du rendez-vous *	سبب الموعد *
+Motif trop long (120 caractères au maximum).	السبب طويل جدًا (120 حرفًا على الأكثر).
+Mots de passe erronés	كلمات المرور الخاطئة
+Niveau	المستوى
+Niveau *	المستوى *
+Nom	الاسم
+Nom complet	الاسم الكامل
+Nom complet *	الاسم الكامل *
+Nom du fichier :	اسم الملف:
+Nom du modèle	اسم النموذج
+Nom du service	اسم المصلحة
+Nom du service *	اسم المصلحة *
+Nom trop long (80 caractères au maximum).	الاسم طويل جدًا (80 حرفًا على الأكثر).
+Nombre de destinataires indisponible.	عدد المستلمين غير متاح.
+Nombre maximum de rendez-vous à venir qu'un étudiant peut avoir dans votre service (0 = sans limite).	الحد الأقصى للمواعيد القادمة التي يمكن أن تكون لطالب في مصلحتك (0 = دون حد).
+Non	لا
+Non affecté	غير معيَّن
+Non lue :	غير مقروء:
+Non lues	غير المقروءة
+Non lues ·	غير المقروءة ·
+Notifications	الإشعارات
+Notifications,	الإشعارات،
+Notifications, aucune non lue	الإشعارات، لا يوجد غير مقروء
+Nouveau compte étudiant : {0} ({1}).	حساب طالب جديد: {0} ({1}).
+Nouveau dossier	مجلد جديد
+Nouveau mot de passe	كلمة المرور الجديدة
+Nouveau mot de passe (optionnel)	كلمة مرور جديدة (اختياري)
+Nouveau rendez-vous : {0}, le {1} à {2} ({3}).	موعد جديد: {0}، يوم {1} على الساعة {2} ({3}).
+Nouveau responsable	مسؤول جديد
+Nouveau service	مصلحة جديدة
+Nouveau statut	الحالة الجديدة
+Nouvel an	رأس السنة الميلادية
+Nouvel horaire	التوقيت الجديد
+Nouvelle	جديد
+Nouvelle affectation	تعيين جديد
+Nouvelle annonce	إعلان جديد
+Nouvelle conversation	محادثة جديدة
+Nouvelle date	التاريخ الجديد
+Nouvelle demande	طلب جديد
+Nouvelle demande de {0} : « {1} ».	طلب جديد من {0}: «{1}».
+Nouvelle question	سؤال جديد
+Nouvelles	الجديدة
+Nov	نوفمبر
+Numérique	الرقمنة
+Numéro de téléphone invalide (ex. 0550 00 00 00).	رقم هاتف غير صالح (مثال: 0550 00 00 00).
+N°	رقم
+OCCUPATION	الإشغال
+OK	موافق
+Objet	الموضوع
+Objet *	الموضوع *
+Oct	أكتوبر
+Organisez les créneaux et la capacité du service.	نظِّم فترات المصلحة وسعتها.
+Orientation	التوجيه
+Oui	نعم
+Ouvrir	فتح
+Ouvrir Maw3idi	فتح موعدي
+Ouvrir la demande	فتح الطلب
+Ouvrir le fichier choisi	فتح الملف المختار
+PORTAIL DE RENDEZ-VOUS • USTO-MB	بوابة المواعيد • USTO-MB
+Page	صفحة
+Paramètres	الإعدادات
+Pas de connexion Internet : Maw3idi a besoin d'Internet pour répondre.	لا يوجد اتصال بالإنترنت: يحتاج موعدي إلى الإنترنت للرد.
+Pas encore de compte ? Créer un compte	ليس لديك حساب؟ أنشئ حسابًا
+Passés	السابقة
+Pendant la maintenance, seuls les administrateurs peuvent se connecter. Les personnes déjà connectées ne sont pas déconnectées.	أثناء الصيانة لا يمكن تسجيل الدخول إلا للمسؤولين. لا يتم إخراج الأشخاص المتصلين مسبقًا.
+Photo de	صورة
+Photo de profil	صورة الملف الشخصي
+Photo enregistrée.	تم حفظ الصورة.
+Photo supprimée : vos initiales sont affichées.	تم حذف الصورة: تُعرض الأحرف الأولى من اسمك.
+Places encore libres	أماكن لا تزال شاغرة
+Places libres	أماكن شاغرة
+Places offertes	الأماكن المعروضة
+Places réservées	الأماكن المحجوزة
+Plateforme en maintenance	المنصة قيد الصيانة
+Prendre ce rendez-vous ?	حجز هذا الموعد؟
+Prendre rendez-vous	حجز موعد
+Prendre un autre rendez-vous	حجز موعد آخر
+Profil	الملف الشخصي
+Programme Erasmus+	برنامج إيراسموس+
+Projet professionnel	المشروع المهني
+Protégez les comptes laissés ouverts et les mots de passe devinés.	احمِ الحسابات المتروكة مفتوحة وكلمات المرور المُخمَّنة.
+Précédent	السابق
+Préférences enregistrées.	تم حفظ التفضيلات.
+Prénom et nom	الاسم واللقب
+Préparation de la photo…	جارٍ تجهيز الصورة…
+Prévenez les étudiants d'un changement, d'une fermeture ou d'une date limite.	أعلِم الطلاب بتغيير أو غلق أو آخر أجل.
+Publiée	منشور
+Publiée : visible par les étudiants dans « Aide »	منشور: مرئي للطلاب في «المساعدة»
+PÉRIMÈTRE : SERVICE	النطاق: المصلحة
+Périmètre	النطاق
+Quand et comment les étudiants peuvent réserver dans votre service.	متى وكيف يمكن للطلاب الحجز في مصلحتك.
+Quand souhaitez-vous venir ?	متى تودّ الحضور؟
+Quel service souhaitez-vous rencontrer ?	أي مصلحة تودّ مقابلتها؟
+Quels rendez-vous sont en attente ?	ما المواعيد قيد الانتظار؟
+Quels services n'ont pas de responsable ?	ما المصالح التي ليس لها مسؤول؟
+Quels sont mes rendez-vous ?	ما هي مواعيدي؟
+Question	السؤال
+Question *	السؤال *
+Question ajoutée	تمت إضافة السؤال
+Question enregistrée.	تم حفظ السؤال.
+Question supprimée.	تم حذف السؤال.
+Questions fréquentes	الأسئلة الشائعة
+Qui peut créer un compte étudiant.	من يمكنه إنشاء حساب طالب.
+RDV DU JOUR	مواعيد اليوم
+RENDEZ-VOUS SÉLECTIONNÉ	الموعد المحدَّد
+RESPONSABLE	المسؤول
+Rapport exporté :	تم تصدير التقرير:
+Rapports	التقارير
+Recherche de stage	البحث عن تربص
+Recherche des horaires libres…	جارٍ البحث عن التوقيتات المتاحة…
+Recherche par utilisateur ou par action	البحث حسب المستخدم أو الإجراء
+Recherche par étudiant, service ou date	البحث حسب الطالب أو المصلحة أو التاريخ
+Rechercher dans :	البحث في:
+Rechercher dans les questions fréquentes	البحث في الأسئلة الشائعة
+Rechercher un utilisateur…	البحث عن مستخدم…
+Rechercher un étudiant ou un objet…	البحث عن طالب أو موضوع…
+Rechercher un étudiant ou une date…	البحث عن طالب أو تاريخ…
+Rechercher un étudiant, un numéro ou un motif	البحث عن طالب أو رقم أو سبب
+Rechercher une question… (ex. attestation, bourse, stage)	ابحث عن سؤال… (مثال: شهادة، منحة، تربص)
+Refuser	رفض
+Refuser (	رفض (
+Refuser ce rendez-vous ? L'étudiant verra qu'il est annulé.	رفض هذا الموعد؟ سيرى الطالب أنه أُلغي.
+Refuser cette demande	رفض هذا الطلب
+Refusée	مرفوض
+Refusées	المرفوضة
+Relevé de notes	كشف النقاط
+Rendez-vous	المواعيد
+Rendez-vous #	الموعد #
+Rendez-vous annulé.	تم إلغاء الموعد.
+Rendez-vous annulés.	تم إلغاء المواعيد.
+Rendez-vous aujourd'hui	مواعيد اليوم
+Rendez-vous confirmé.	تم تأكيد الموعد.
+Rendez-vous du jour	مواعيد اليوم
+Rendez-vous en attente, confirmés ou en cours.	المواعيد قيد الانتظار أو المؤكَّدة أو الجارية.
+Rendez-vous enregistré	تم تسجيل الموعد
+Rendez-vous marqué comme terminé.	تم تعليم الموعد كمنتهٍ.
+Rendez-vous par étudiant	المواعيد لكل طالب
+Rendez-vous refusé.	تم رفض الموعد.
+Rendez-vous reporté au	تم تأجيل الموعد إلى
+Rendez-vous terminés ou marqués absents.	المواعيد المنتهية أو المسجَّل فيها غياب.
+Rendez-vous traités	المواعيد المعالَجة
+Rendez-vous;	المواعيد؛
+Renseignement	استعلام
+Reporter	تأجيل
+Reporter le rendez-vous	تأجيل الموعد
+Responsable	المسؤول
+Responsable :	المسؤول:
+Responsable actuel	المسؤول الحالي
+Responsable affecté :	تم تعيين المسؤول:
+Responsable de service	مسؤول المصلحة
+Responsable à affecter au service {0}	المسؤول المراد تعيينه في مصلحة {0}
+Responsables	المسؤولون
+Responsables actifs	المسؤولون النشطون
+Responsables de service	مسؤولو المصالح
+Responsables et affectations	المسؤولون والتعيينات
+Responsables sans service	مسؤولون دون مصلحة
+Retapez le mot de passe	أعد كتابة كلمة المرور
+Retirer	سحب
+Retirer l'annonce «	سحب الإعلان «
+Retour	رجوع
+Retour aux demandes	العودة إلى الطلبات
+Retour aux rendez-vous	العودة إلى المواعيد
+Retour à la conversation	العودة إلى المحادثة
+Retrait de diplôme	سحب الشهادة
+Reçue le	استُلم في
+Rien à exporter pour le moment.	لا شيء للتصدير حاليًا.
+Rouvrir ce créneau	إعادة فتح هذه الفترة
+Règles de réservation	قواعد الحجز
+Règles enregistrées. Elles s'appliquent aux prochaines réservations.	تم حفظ القواعد. تُطبَّق على الحجوزات القادمة.
+Réclamation	شكوى
+Réf.	المرجع
+Référence	المرجع
+Référence :	المرجع:
+Réglages des inscriptions enregistrés.	تم حفظ إعدادات التسجيل.
+Réglages des sessions enregistrés. Ils s'appliquent aux prochaines connexions.	تم حفظ إعدادات الجلسات. تُطبَّق على عمليات الدخول القادمة.
+Réinitialiser	إعادة تعيين
+Réinitialiser le mot de passe	إعادة تعيين كلمة المرور
+Réinscription	إعادة التسجيل
+Réorientation	إعادة التوجيه
+Répartition	التوزيع
+Répondez une seule fois aux questions qui reviennent : les étudiants les lisent dans « Aide ».	أجب مرة واحدة عن الأسئلة المتكررة: يقرؤها الطلاب في «المساعدة».
+Réponse	الإجابة
+Réponse *	الإجابة *
+Réponse / observations	الرد / الملاحظات
+Réponse : {0}	الرد: {0}
+Réponse du service :	رد المصلحة:
+Réponse envoyée à l'étudiant	الرد المرسَل إلى الطالب
+Réservation impossible	الحجز غير ممكن
+Réservation à l'avance	الحجز المسبق
+Réservez un rendez-vous avec le service de votre choix en 4 étapes.	احجز موعدًا مع المصلحة التي تختارها في 4 خطوات.
+Réservés	المحجوزة
+Résume l'activité d'aujourd'hui	لخِّص نشاط اليوم
+Rôle	الدور
+Rôle *	الدور *
+SERVICE	المصلحة
+STATUT	الحالة
+Sa	سب
+Saisissez l'objet de votre demande.	أدخل موضوع طلبك.
+Saisissez le nom complet.	أدخل الاسم الكامل.
+Saisissez le nom du service (2 caractères minimum).	أدخل اسم المصلحة (حرفان على الأقل).
+Saisissez vos informations une seule fois : elles seront réutilisées pour tous vos rendez-vous.	أدخل معلوماتك مرة واحدة: ستُستعمل لجميع مواعيدك.
+Saisissez votre mot de passe actuel.	أدخل كلمة مرورك الحالية.
+Saisissez votre prénom et votre nom.	أدخل اسمك ولقبك.
+Sam	سبت
+Sans service	دون مصلحة
+Santé	الصحة
+Se connecte avec son e-mail ou son matricule.	يسجّل الدخول ببريده الإلكتروني أو رقم تسجيله.
+Se connecte avec son e-mail.	يسجّل الدخول ببريده الإلكتروني.
+Se connecter	تسجيل الدخول
+Se déconnecter	تسجيل الخروج
+Se remplit	تمتلئ
+Se remplit (la moitié ou plus)	تمتلئ (النصف أو أكثر)
+Semaine du	أسبوع
+Semaine précédente	الأسبوع السابق
+Semaine suivante	الأسبوع التالي
+Sep	سبتمبر
+Sera envoyée à	سيُرسَل إلى
+Service	المصلحة
+Service (responsables)	المصلحة (المسؤولون)
+Service actif : proposé aux étudiants.	مصلحة نشطة: معروضة على الطلاب.
+Service créé :	تم إنشاء المصلحة:
+Service désactivé :	تم تعطيل المصلحة:
+Service fermé	المصلحة مغلقة
+Service fermé {0} : {1}	المصلحة مغلقة {0}: {1}
+Service inactif : les étudiants ne voient pas cette carte.	مصلحة غير نشطة: لا يرى الطلاب هذه البطاقة.
+Service modifié :	تم تعديل المصلحة:
+Service ouvert	المصلحة مفتوحة
+Service réactivé :	تمت إعادة تفعيل المصلحة:
+Service universitaire	مصلحة جامعية
+Service «	المصلحة «
+Service;Responsable;RDV du jour;Capacité du jour;Occupation;État	المصلحة;المسؤول;مواعيد اليوم;سعة اليوم;الإشغال;الحالة
+Services	المصالح
+Services actifs	المصالح النشطة
+Services couverts	المصالح المُغطّاة
+Session expirée	انتهت الجلسة
+Sessions	الجلسات
+Si tout est correct, cliquez sur « Confirmer le rendez-vous ».	إذا كان كل شيء صحيحًا، انقر على «تأكيد الموعد».
+Sinon, chaque nouveau rendez-vous reste « En attente » jusqu'à ce que vous le confirmiez.	وإلا يبقى كل موعد جديد «قيد الانتظار» حتى تؤكده.
+Sombre	داكن
+Sport	الرياضة
+Statistiques	الإحصائيات
+Statistiques du service	إحصائيات المصلحة
+Statistiques et rapports	الإحصائيات والتقارير
+Statut	الحالة
+Suivant	التالي
+Suivez l'activité et les indicateurs du service.	تابِع نشاط المصلحة ومؤشراتها.
+Suivez la file du jour et préparez chaque rendez-vous.	تابِع قائمة اليوم وحضِّر كل موعد.
+Suivi de dossier	متابعة الملف
+Suivi des demandes de rendez-vous de tous les services.	متابعة طلبات المواعيد لجميع المصالح.
+Super administrateur	المدير العام
+Supervisez les services, les équipes et l'activité du portail.	أشرِف على المصالح والفرق ونشاط البوابة.
+Supprimer	حذف
+Supprimer ce créneau	حذف هذه الفترة
+Supprimer ce créneau ?	حذف هذه الفترة؟
+Supprimer ce jour férié ?	حذف هذه العطلة؟
+Supprimer cette fermeture ?	حذف هذا الإغلاق؟
+Supprimer cette question ?\n«	حذف هذا السؤال؟\n«
+Supprimer la clé	حذف المفتاح
+Supprimer la fermeture	حذف الإغلاق
+Supprimer la photo	حذف الصورة
+Supprimer le jour férié	حذف العطلة
+Sur le campus ·	في الحرم الجامعي ·
+Sur les 7 derniers jours	خلال الأيام السبعة الأخيرة
+Sur une capacité de	من سعة
+Sécurité	الأمان
+Sélectionner un utilisateur	اختر مستخدمًا
+Sélectionnez d'abord un rendez-vous dans la liste.	اختر موعدًا من القائمة أولًا.
+Sélectionnez d'abord une demande dans la liste.	اختر طلبًا من القائمة أولًا.
+Sélectionnez le responsable à affecter.	اختر المسؤول المراد تعيينه.
+Sélectionnez le service puis le responsable à affecter.	اختر المصلحة ثم المسؤول المراد تعيينه.
+Sélectionnez un service pour continuer.	اختر مصلحة للمتابعة.
+Sélectionnez un service.	اختر مصلحة.
+Sélectionnez une demande	اختر طلبًا
+Séparez plusieurs domaines par une virgule. Ex. univ-usto.dz, etu.univ-usto.dz	افصل بين عدة نطاقات بفاصلة. مثال: univ-usto.dz, etu.univ-usto.dz
+Tableau de bord	لوحة القيادة
+Taux de présence	نسبة الحضور
+Terminer le rendez-vous	إنهاء الموعد
+Terminé	منتهٍ
+Terminés	المنتهية
+Titre	العنوان
+Titre *	العنوان *
+Titre de l'annonce	عنوان الإعلان
+Total rendez-vous	مجموع المواعيد
+Tous	الكل
+Tous les comptes étudiants actifs de l'université.	جميع حسابات الطلاب النشطة في الجامعة.
+Tous les comptes étudiants actifs.	جميع حسابات الطلاب النشطة.
+Tous les fichiers	جميع الملفات
+Tous les rendez-vous du service, annulés compris.	جميع مواعيد المصلحة، بما فيها الملغاة.
+Tous les responsables actifs ont un service.	لكل مسؤول نشط مصلحة.
+Tous les rôles	جميع الأدوار
+Tous les services	جميع المصالح
+Tous les services sont ouverts	جميع المصالح مفتوحة
+Tous les services · du	جميع المصالح · من
+Tous les statuts	جميع الحالات
+Tous les utilisateurs →	جميع المستخدمين ‹
+Tous les étudiants	جميع الطلاب
+Tout marquer comme lu	تعليم الكل كمقروء
+Tout voir →	عرض الكل ‹
+Toutes	الكل
+Toutes les notifications sont marquées comme lues.	تم تعليم جميع الإشعارات كمقروءة.
+Traitement d'une demande	معالجة طلب
+Traités	المعالَجة
+Trop de demandes pour le moment. Réessayez dans un instant.	طلبات كثيرة حاليًا. أعد المحاولة بعد قليل.
+Trop de mots de passe erronés : ce compte est bloqué pendant encore {0} min.	كلمات مرور خاطئة كثيرة: هذا الحساب مقفل لمدة {0} دقيقة أخرى.
+Trop de mots de passe erronés : ce compte est bloqué pendant {0} min.	كلمات مرور خاطئة كثيرة: هذا الحساب مقفل لمدة {0} دقيقة.
+Trop tard pour annuler {0} : ce service accepte les annulations jusqu'à {1} h avant.	فات الأوان لإلغاء {0}: تقبل هذه المصلحة الإلغاء حتى {1} ساعة قبل الموعد.
+Trouvez une réponse tout de suite, ou écrivez au service concerné.	اعثر على إجابة فورًا، أو راسِل المصلحة المعنية.
+Type de demande	نوع الطلب
+Type de fichier :	نوع الملف:
+Téléphone	الهاتف
+U	U
+UNIQUEMENT	فقط
+UNIVERSITÉ DES SCIENCES ET DE LA TECHNOLOGIE	جامعة العلوم والتكنولوجيا
+USTO-MB · PILOTAGE UNIVERSITAIRE	USTO-MB · قيادة الجامعة
+USTO-MB · Université des Sciences et de la Technologie d'Oran	USTO-MB · جامعة وهران للعلوم والتكنولوجيا
+USTO-MB —	USTO-MB —
+USTO-MB — Connexion	USTO-MB — تسجيل الدخول
+USTO-MB — Créer un compte	USTO-MB — إنشاء حساب
+Un créneau existe déjà sur cette plage horaire.	توجد فترة مسبقًا في هذا المجال الزمني.
+Un créneau ne peut plus être réservé moins de ce nombre d'heures avant (0 = jusqu'au dernier moment).	لا يمكن حجز موعد قبل أقل من هذا العدد من الساعات (0 = حتى آخر لحظة).
+Un service porte déjà ce nom.	توجد مصلحة بهذا الاسم مسبقًا.
+Un étudiant annule son rendez-vous	طالب يلغي موعده
+Un étudiant envoie une demande	طالب يرسل طلبًا
+Un étudiant peut annuler au plus tard ce nombre d'heures avant son rendez-vous (0 = à tout moment).	يمكن للطالب الإلغاء في موعد أقصاه هذا العدد من الساعات قبل موعده (0 = في أي وقت).
+Un étudiant prend un rendez-vous	طالب يحجز موعدًا
+Une clé est déjà fournie par la variable d'environnement ANTHROPIC_API_KEY.	يوجد مفتاح مسبقًا عبر متغير البيئة ANTHROPIC_API_KEY.
+Une clé est enregistrée	يوجد مفتاح محفوظ
+Une journée bien organisée.	يوم منظَّم جيدًا.
+Une phrase qui dit à l'étudiant quand venir à ce service.	جملة تخبر الطالب متى يأتي إلى هذه المصلحة.
+Une seule fois : installez Ollama (ollama.com), puis dans le Terminal tapez : <b>ollama pull {0}</b>	مرة واحدة فقط: ثبّت Ollama (ollama.com)، ثم اكتب في الطرفية: <b>ollama pull {0}</b>
+Une université, une vue d'ensemble.	جامعة واحدة، نظرة شاملة.
+Utilisateur	المستخدم
+Utilisateurs	المستخدمون
+Utiliser Claude	استخدام Claude
+Utiliser le modèle local	استخدام النموذج المحلي
+Utilisez votre adresse universitaire ({0}).	استخدم عنوانك الجامعي ({0}).
+Utilisez votre adresse universitaire (…@univ-usto.dz).	استخدم عنوانك الجامعي (…@univ-usto.dz).
+Ve	جم
+Ven	جمعة
+Vert	أخضر
+Veuillez choisir un autre horaire.	يرجى اختيار توقيت آخر.
+Veuillez remplir tous les champs.	يرجى ملء جميع الحقول.
+Vie étudiante	الحياة الطلابية
+Visa étudiant	تأشيرة طالب
+Visibilité	الظهور
+Visible dans la barre du haut et par les services avec qui vous avez rendez-vous.	تظهر في الشريط العلوي وللمصالح التي لديك مواعيد معها.
+Voir détails	عرض التفاصيل
+Voir le rapport →	عرض التقرير ‹
+Voir toutes les notifications	عرض جميع الإشعارات
+Vos coordonnées ont été enregistrées.	تم حفظ بيانات الاتصال الخاصة بك.
+Vos informations ont été enregistrées.	تم حفظ معلوماتك.
+Vos informations viennent de votre compte : inutile de les saisir à nouveau.	معلوماتك مأخوذة من حسابك: لا داعي لإدخالها من جديد.
+Votre compte a été créé. Vous pouvez maintenant vous connecter.	تم إنشاء حسابك. يمكنك الآن تسجيل الدخول.
+Votre demande sera envoyée au service. Elle restera « En attente »	سيُرسَل طلبك إلى المصلحة. سيبقى «قيد الانتظار»
+Votre demande « {0} » a été acceptée.	تم قبول طلبك «{0}».
+Votre demande « {0} » a été refusée.	تم رفض طلبك «{0}».
+Votre demande « {0} » est en cours d'examen.	طلبك «{0}» قيد الدراسة.
+Votre message :	رسالتك:
+Votre mot de passe	كلمة مرورك
+Votre mot de passe a été modifié.	تم تغيير كلمة مرورك.
+Votre nom et votre e-mail sont gérés depuis l'écran Utilisateurs.	يُدار اسمك وبريدك الإلكتروني من شاشة المستخدمين.
+Votre nom, votre e-mail et votre service sont gérés par l'administration.	اسمك وبريدك الإلكتروني ومصلحتك تديرها الإدارة.
+Votre nom, votre matricule et vos informations académiques sont gérés par l'administration.	اسمك ورقم تسجيلك ومعلوماتك الأكاديمية تديرها الإدارة.
+Votre photo de profil.	صورة ملفك الشخصي.
+Votre photo et vos coordonnées.	صورتك ومعلومات الاتصال بك.
+Votre profil, l'apparence de l'application et votre mot de passe.	ملفك الشخصي ومظهر التطبيق وكلمة المرور.
+Votre profil, les règles de votre service, l'apparence et votre mot de passe.	ملفك الشخصي وقواعد مصلحتك والمظهر وكلمة المرور.
+Votre profil, les réglages de la plateforme, l'apparence et votre mot de passe.	ملفك الشخصي وإعدادات المنصة والمظهر وكلمة المرور.
+Votre rendez-vous {0} ({1}) est reporté au {2} à {3}.	تم تأجيل موعدك {0} ({1}) إلى {2} على الساعة {3}.
+Votre rendez-vous {0} ({1}, {2} à {3}) : vous avez été noté absent.	موعدك {0} ({1}، {2} على الساعة {3}): سُجِّلت غائبًا.
+Votre rendez-vous {0} ({1}, {2} à {3}) a été annulé par le service.	ألغت المصلحة موعدك {0} ({1}، {2} على الساعة {3}).
+Votre rendez-vous {0} ({1}, {2} à {3}) est confirmé.	تم تأكيد موعدك {0} ({1}، {2} على الساعة {3}).
+Votre rendez-vous {0} ({1}, {2} à {3}) est terminé. Merci de votre visite.	انتهى موعدك {0} ({1}، {2} على الساعة {3}). شكرًا لزيارتك.
+Votre réponse à l'étudiant	ردّك على الطالب
+Vous  ·	أنت  ·
+Vous :	أنت:
+Vous avez déjà un compte ? Se connecter	لديك حساب بالفعل؟ سجِّل الدخول
+Vous avez déjà {0} rendez-vous à venir dans ce service : c'est le maximum autorisé.	لديك بالفعل {0} مواعيد قادمة في هذه المصلحة: وهو الحد الأقصى المسموح به.
+Vous avez été déconnecté après {0} minutes sans activité.	تم إخراجك بعد {0} دقيقة دون نشاط.
+Vous ne trouvez pas votre réponse ?	لم تجد إجابتك؟
+Vue d'ensemble	نظرة عامة
+Vue globale de l'activité universitaire.	نظرة شاملة على النشاط الجامعي.
+Vérifiez votre rendez-vous	تحقَّق من موعدك
+Yennayer (Nouvel an amazigh)	يناير (رأس السنة الأمازيغية)
+absent	غائب
+absents	غائبون
+académiques sont gérés par l'administration.</html>	الأكاديمية تُدار من طرف الإدارة.</html>
+annonce envoyée	إعلان مُرسَل
+annonces envoyées	إعلانات مُرسَلة
+au	إلى
+aucun bloqué	لا شيء مغلق
+aucun créneau	لا توجد فترات
+autre(s)	أخرى
+caractères maximum).	حرفًا كحد أقصى).
+cette demande ?	هذا الطلب؟
+chaque service a un responsable	لكل مصلحة مسؤول
+compte désactivé	حساب معطَّل
+comptes désactivés	حسابات معطَّلة
+comptes qui peuvent gérer un service	حسابات يمكنها تسيير مصلحة
+comptes étudiants	حسابات طلاب
+d MMM	d MMM
+d MMM yyyy	d MMM yyyy
+d MMMM yyyy	d MMMM yyyy
+d MMMM yyyy 'à' HH:mm	d MMMM yyyy 'على الساعة' HH:mm
+dd/MM 'à' HH:mm	dd/MM 'على الساعة' HH:mm
+dd/MM/yyyy 'à' HH:mm	dd/MM/yyyy 'على الساعة' HH:mm
+demande	طلب
+demande sélectionnée	طلب محدَّد
+demandes	طلبات
+demandes sélectionnées	طلبات محدَّدة
+dont {0} bloqué(s)	منها {0} مغلقة
+du {0} au {1}	من {0} إلى {1}
+en attente d'une affectation	في انتظار التعيين
+en brouillon.	كمسودة.
+en cours ·	جارٍ ·
+en toute simplicité.</html>	بكل بساطة.</html>
+entrée	إدخال
+entrées	إدخالات
+est maintenant responsable du service «	هو الآن مسؤول المصلحة «
+et publiée.	ونُشر.
+gratuit	مجاني
+gratuit, recommandé	مجاني، موصى به
+h	سا
+heures	ساعات
+hier à	أمس على الساعة
+hier à {0}	أمس على الساعة {0}
+horaire(s) libre(s) ce jour-là.	توقيت(ات) متاحة في ذلك اليوم.
+hors créneaux bloqués	دون الفترات المغلقة
+ignoré	تم تجاهله
+ignorée	تم تجاهله
+il y a {0} h	منذ {0} سا
+il y a {0} min	منذ {0} د
+jours	أيام
+jusqu'à sa confirmation par le responsable.	إلى أن يؤكده المسؤول.
+l'administration	الإدارة
+la sélection	التحديد
+le {0}	يوم {0}
+les étudiants choisis	الطلاب المختارين
+masqué aux étudiants	مخفي عن الطلاب
+min	د
+min (de 5 à 240)	د (من 5 إلى 240)
+min par rendez-vous ·	د لكل موعد ·
+min). Choisissez un jour et un horaire encore libres.	د). اختر يومًا وتوقيتًا لا يزالان متاحين.
+minutes	دقيقة
+non lue	غير مقروء
+non lues	غير مقروءة
+ou …@	أو …@
+par	بواسطة
+par l'administration.</html>	من طرف الإدارة.</html>
+par rapport à hier	مقارنة بالأمس
+place libre	مكان شاغر
+place restante.	مكان متبقٍّ.
+places	أماكن
+places libres	أماكن شاغرة
+places restantes.	أماكن متبقية.
+places réservées	أماكن محجوزة
+plage ouverte	فترة مفتوحة
+plages ouvertes	فترات مفتوحة
+prenom.nom@univ-usto.dz ou matricule (étudiants)	prenom.nom@univ-usto.dz أو رقم التسجيل (للطلاب)
+publiée	منشور
+publiées	منشورة
+question	سؤال
+questions	أسئلة
+rendez-vous	مواعيد
+rendez-vous (ils ne seront pas annulés).\nSupprimer quand même ce créneau ?	مواعيد (لن يتم إلغاؤها).\nحذف هذه الفترة رغم ذلك؟
+rendez-vous ?	مواعيد؟
+rendez-vous annulé	موعد ملغى
+rendez-vous ne peuvent plus être annulés (passés, terminés ou déjà annulés).	مواعيد لم يعد بالإمكان إلغاؤها (منقضية أو منتهية أو ملغاة مسبقًا).
+rendez-vous sélectionné	موعد محدَّد
+rendez-vous sélectionnés	مواعيد محدَّدة
+rendez-vous.	مواعيد.
+responsable	مسؤول
+responsable par service	مسؤول لكل مصلحة
+responsables	مسؤولين
+responsables par service	مسؤولين لكل مصلحة
+réservé	محجوز
+réservés	محجوزة
+s'affichera ici.	سيظهر هنا.
+service en ligne	مصلحة متاحة
+service(s) désactivé(s)	مصلحة (مصالح) معطَّلة
+services en ligne	مصالح متاحة
+sur	من
+tous sont affectés	الجميع مُعيَّنون
+toute la semaine	طوال الأسبوع
+uniquement	فقط
+universitaires et gérez vos démarches<br>	الجامعية وأدِر إجراءاتك<br>
+utilisateur	مستخدم
+utilisateurs	مستخدمين
+visible par les étudiants	مرئي للطلاب
+votre service	مصلحتك
+{0} % de remplissage	نسبة الامتلاء {0}%
+{0} a annulé son rendez-vous du {1} à {2} ({3}).	ألغى {0} موعده يوم {1} على الساعة {2} ({3}).
+{0} caractères au maximum.	{0} حرفًا على الأكثر.
+{0} est le seul responsable du service « {1} ».\nCe service n'aura plus de responsable. Continuer ?	{0} هو المسؤول الوحيد عن مصلحة «{1}».\nلن يبقى لهذه المصلحة مسؤول. هل تريد المتابعة؟
+{0} fête(s) nationale(s) ajoutée(s).	تمت إضافة {0} عيد/أعياد وطنية.
+{0} jour(s) sans créneau	{0} يوم دون فترات
+{0} met trop de temps à répondre. Réessayez dans un instant.	يستغرق {0} وقتًا طويلًا للرد. أعد المحاولة بعد قليل.
+{0} sans responsable	{0} دون مسؤول
+{0} sur {1} réservés	{0} من {1} محجوزة
+{0} étudiant	{0} طالب
+{0} étudiants	{0} طلاب
+« Ajouter les fêtes nationales » ajoute les fêtes à date fixe des douze prochains mois. Les fêtes religieuses changent chaque année : ajoutez-les une par une.	«إضافة الأعياد الوطنية» يضيف الأعياد ذات التاريخ الثابت للأشهر الاثني عشر القادمة. تتغير الأعياد الدينية كل سنة: أضفها واحدًا تلو الآخر.
+·  envoyée le	·  أُرسل في
+· ESPACE RESPONSABLE	· فضاء المسؤول
+· Heure d'Oran	· توقيت وهران
+· Tableau de bord	· لوحة القيادة
+· créneaux de	· فترات مدتها
+· rendez-vous de	· مواعيد مدتها
+· sans service	· بدون مصلحة
+· statut :	· الحالة:
+» ?\nElle disparaîtra des notifications des étudiants.	»؟\nسيختفي من إشعارات الطلاب.
+» créé. Affectez-lui un responsable et ouvrez des disponibilités.	» أُنشئت. عيِّن لها مسؤولًا وافتح فترات التوفر.
+» enregistré.	» حُفظ.
+» n'a plus de responsable.	» لم يعد لها مسؤول.
+» à	» على الساعة
+À confirmer	للتأكيد
+À prévoir pour ce rendez-vous	ما يجب تحضيره لهذا الموعد
+À quel service écrivez-vous ? *	إلى أي مصلحة تكتب؟ *
+À surveiller	للمتابعة
+À venir	القادمة
+ÉTAT	الحالة
+ÉTUDIANT	الطالب
+Écrire au service	مراسلة المصلحة
+Écrivez au service : il vous répondra dans « Mes demandes ».	راسِل المصلحة: سترد عليك في «طلباتي».
+Écrivez d'abord une réponse pour les étudiants.	اكتب ردًّا للطلاب أولًا.
+Écrivez d'abord une réponse à l'étudiant.	اكتب ردًّا للطالب أولًا.
+Écrivez la question (5 caractères minimum).	اكتب السؤال (5 أحرف على الأقل).
+Écrivez la réponse.	اكتب الإجابة.
+Écrivez le message.	اكتب الرسالة.
+Écrivez le titre (3 caractères minimum).	اكتب العنوان (3 أحرف على الأقل).
+Écrivez votre message.	اكتب رسالتك.
+Écrivez votre message…	اكتب رسالتك…
+Équivalence de diplôme	معادلة الشهادة
+Étudiant	الطالب
+Étudiants	الطلاب
+Étudiants d'un service	طلاب مصلحة
+Étudiants de mon service	طلاب مصلحتي
+Étudiants ·	طلاب ·
+Évolution des rendez-vous	تطور المواعيد
+à	على الساعة
+à confirmer	للتأكيد
+à l'instant	الآن
+étudiant	طالب
+étudiant.	طالب.
+étudiants	طلاب
+étudiants.	طلاب.
+— Choisir un motif —	— اختر سببًا —
+•  Portail et base de données opérationnels	•  البوابة وقاعدة البيانات تعملان
+• … et	• … و
+‹  Retour aux services	›  العودة إلى المصالح
+Cliquez pour trier par date	انقر للترتيب حسب التاريخ
+Du plus ancien au plus récent (cliquez pour inverser)	من الأقدم إلى الأحدث (انقر للعكس)
+Du plus récent au plus ancien (cliquez pour inverser)	من الأحدث إلى الأقدم (انقر للعكس)
+Rendez-vous {0}	الموعد {0}
+Référence {0}	المرجع {0}
+Annuler ce rendez-vous	إلغاء هذا الموعد
+Glissez pour élargir ou réduire le menu (double-clic : replier)	اسحب لتوسيع القائمة أو تضييقها (نقر مزدوج: طيّ)
+Déplier le menu	فتح القائمة
+Replier le menu	طيّ القائمة
+Précisez votre motif *	حدِّد سبب طلبك *
+Précisez votre motif	حدِّد سبب طلبك
+Ex. Correction de mon nom sur l'attestation	مثال: تصحيح اسمي في الشهادة
+Motif :	السبب:
+Choisissez ce qui correspond le mieux à votre demande.	اختر ما يناسب طلبك أكثر.
+— Choisir votre département —	— اختر قسمك —
+Département *	القسم *
+Choisissez votre département.	اختر قسمك.
+Départements	الأقسام
+Département actif	قسم نشط
+Administration / Départements	الإدارة / الأقسام
+Les départements académiques, leurs services et leurs étudiants.	الأقسام الأكاديمية ومصالحها وطلابها.
++ Nouveau département	+ قسم جديد
+Un service sans département est commun à toute l'université : tous les étudiants peuvent l'utiliser. Le département des étudiants et des responsables de département se règle dans « Utilisateurs ».	المصلحة التي ليس لها قسم مشتركة بين كل الجامعة: يمكن لجميع الطلاب استخدامها. يُحدَّد قسم الطلاب ومسؤولي الأقسام في «المستخدمون».
+Aucun département pour le moment. Créez le premier avec « + Nouveau département ».	لا يوجد قسم حاليًا. أنشئ الأول عبر «+ قسم جديد».
+Aucun service : ajoutez-en avec « Modifier ».	لا توجد مصالح: أضفها عبر «تعديل».
+Aucun responsable de département	لا يوجد مسؤول قسم
+Responsable : {0}	المسؤول: {0}
+Modifier le département {0}	تعديل القسم {0}
+Nom *	الاسم *
+Ex. Département d'informatique	مثال: قسم الإعلام الآلي
+Ex. Faculté des mathématiques et de l'informatique	مثال: كلية الرياضيات والإعلام الآلي
+Services du département	مصالح القسم
+Cochez les services qui appartiennent à ce département. Un service déjà dans un autre département y est déplacé.	حدِّد المصالح التابعة لهذا القسم. المصلحة الموجودة في قسم آخر تُنقل إليه.
+Nouveau département	قسم جديد
+Modifier « {0} »	تعديل «{0}»
+Le nom doit contenir entre 3 et 100 caractères.	يجب أن يحتوي الاسم على 3 إلى 100 حرف.
+Description trop longue (255 caractères au maximum).	الوصف طويل جدًا (255 حرفًا على الأكثر).
+Un département porte déjà ce nom.	يوجد قسم بهذا الاسم.
+Département « {0} » créé.	تم إنشاء القسم «{0}».
+Département enregistré.	تم حفظ القسم.
+Impossible de charger les départements.	تعذّر تحميل الأقسام.
+Responsable de département	مسؤول القسم
+Responsables de département	مسؤولو الأقسام
+Département	القسم
+— Aucun —	— لا شيء —
+Choisissez le département du responsable.	اختر قسم المسؤول.
+Mon département / Services	قسمي / المصالح
+Les services de votre département, leurs responsables et leur affectation.	مصالح قسمك ومسؤولوها وتعيينهم.
+Aucun service dans votre département pour le moment : l'administrateur doit y ajouter des services.	لا توجد مصالح في قسمك حاليًا: يجب على المسؤول إضافة مصالح إليه.
+Ouvrir ce service →	فتح هذه المصلحة ←
+Impossible de charger votre département.	تعذّر تحميل قسمك.
+Mon département	قسمي
+Aucun département n'est associé à ce compte. Contactez l'administration.	لا يوجد قسم مرتبط بهذا الحساب. اتصل بالإدارة.
+Service :	المصلحة:
+Service sur lequel vous travaillez	المصلحة التي تعمل عليها
+{0} · {1} service(s)	{0} · {1} مصلحة
+Étudiants des services du département	طلاب مصالح القسم
+Tous les étudiants du département	جميع طلاب القسم
+Les étudiants qui ont eu un rendez-vous ou une demande avec un service du département.	الطلاب الذين كان لهم موعد أو طلب لدى إحدى مصالح القسم.
+Tous les étudiants inscrits dans le département.	جميع الطلاب المسجلين في القسم.
+Ce service est réservé aux étudiants de son département.	هذه المصلحة مخصصة لطلاب قسمها فقط.
+Étudiants du département	طلاب القسم
+Scolarité	الشؤون البيداغوجية
+Orientation & insertion	التوجيه والإدماج المهني
+Relations internationales	العلاقات الدولية
+Stages et PFE – Informatique	التربصات ومشاريع التخرج – الإعلام الآلي
+Laboratoires informatiques	مخابر الإعلام الآلي
+Scolarité – Génie civil	الشؤون البيداغوجية – الهندسة المدنية
+Stages et PFE – Génie civil	التربصات ومشاريع التخرج – الهندسة المدنية
+Bureau des examens – Génie civil	مكتب الامتحانات – الهندسة المدنية
+Scolarité – Électronique	الشؤون البيداغوجية – الإلكترونيك
+Stages et PFE – Électronique	التربصات ومشاريع التخرج – الإلكترونيك
+Bureau des examens – Électronique	مكتب الامتحانات – الإلكترونيك
+Inscriptions, attestations et suivi de votre dossier étudiant.	التسجيلات والشهادات ومتابعة ملفك الطلابي.
+Parcours d'études, réorientation et projet professionnel.	المسار الدراسي وإعادة التوجيه والمشروع المهني.
+Bourses, logement, associations et aides du quotidien.	المنح والإيواء والجمعيات والمساعدات اليومية.
+Mobilité, échanges Erasmus+ et accompagnement au départ.	التنقل وتبادلات إيراسموس+ والمرافقة قبل السفر.
+Conventions de stage, encadrement et soutenances de projets de fin d'études.	اتفاقيات التربص والتأطير ومناقشة مشاريع التخرج.
+Accès aux salles machines, comptes et logiciels des travaux pratiques.	الوصول إلى قاعات الحواسيب والحسابات وبرمجيات الأعمال التطبيقية.
+Inscriptions, attestations et relevés de notes du département.	تسجيلات القسم وشهاداته وكشوف النقاط.
+Stages en entreprise et projets de fin d'études du département.	تربصات القسم في المؤسسات ومشاريع التخرج.
+Calendrier des examens, consultation des copies et recours.	رزنامة الامتحانات والاطلاع على أوراق الإجابة والطعون.
+USTO-MB · Bir El Djir, Oran	جامعة USTO-MB · بئر الجير، وهران
+Faculté des mathématiques et de l'informatique · Bloc A, USTO-MB	كلية الرياضيات والإعلام الآلي · الجناح A، USTO-MB
+Faculté d'architecture et de génie civil · Bloc C, USTO-MB	كلية الهندسة المعمارية والهندسة المدنية · الجناح C، USTO-MB
+Faculté de génie électrique · Bloc E, USTO-MB	كلية الهندسة الكهربائية · الجناح E، USTO-MB
+Département d'informatique	قسم الإعلام الآلي
+Département de génie civil	قسم الهندسة المدنية
+Département d'électronique	قسم الإلكترونيك
+Faculté des mathématiques et de l'informatique	كلية الرياضيات والإعلام الآلي
+Faculté d'architecture et de génie civil	كلية الهندسة المعمارية والهندسة المدنية
+Faculté de génie électrique	كلية الهندسة الكهربائية
+Informatique	الإعلام الآلي
+Mathématiques	الرياضيات
+Physique	الفيزياء
+Chimie	الكيمياء
+Biologie	البيولوجيا
+Génie civil	الهندسة المدنية
+Génie mécanique	الهندسة الميكانيكية
+Électronique	الإلكترونيك
+Électrotechnique	الكهروتقنية
+Architecture	الهندسة المعمارية
+Licence 1	ليسانس 1
+Licence 2	ليسانس 2
+Licence 3	ليسانس 3
+Master 1	ماستر 1
+Master 2	ماستر 2
+Doctorat	دكتوراه
+Traductions (facultatif)	الترجمات (اختياري)
+<html>Ce que voient les étudiants qui utilisent l'application en arabe ou en anglais. Un champ vide : le texte français est affiché.</html>	<html>ما يراه الطلاب الذين يستعملون التطبيق بالعربية أو بالإنجليزية. حقل فارغ: يُعرض النص الفرنسي.</html>
+Nom en arabe	الاسم بالعربية
+Nom en anglais	الاسم بالإنجليزية
+Description en arabe	الوصف بالعربية
+Description en anglais	الوصف بالإنجليزية
+Lieu en arabe	المكان بالعربية
+Lieu en anglais	المكان بالإنجليزية
+Un nom traduit est trop long (100 caractères maximum).	أحد الأسماء المترجمة طويل جدًا (100 حرف كحد أقصى).
+Une description traduite est trop longue (255 caractères maximum).	أحد الأوصاف المترجمة طويل جدًا (255 حرفًا كحد أقصى).
+Un lieu traduit est trop long (150 caractères maximum).	أحد الأماكن المترجمة طويل جدًا (150 حرفًا كحد أقصى).
+Le mode vocal utilise Whisper sur Groq : ajoutez une clé Groq gratuite dans « Assistant › Modèle IA ».	الوضع الصوتي يستعمل Whisper على Groq: أضف مفتاح Groq مجانيًا في «المساعد › نموذج الذكاء الاصطناعي».
+Pas de connexion internet : la reconnaissance vocale n'a pas pu être faite.	لا يوجد اتصال بالإنترنت: تعذّر التعرّف على الصوت.
+La clé Groq est refusée : vérifiez-la dans « Assistant › Modèle IA ».	مفتاح Groq مرفوض: تحقّق منه في «المساعد › نموذج الذكاء الاصطناعي».
+Trop de demandes vocales pour le moment : réessayez dans une minute.	طلبات صوتية كثيرة حاليًا: أعد المحاولة بعد دقيقة.
+La reconnaissance vocale a échoué (code 	فشل التعرّف على الصوت (الرمز 
+et	و
+Arrêter l'écoute	إيقاف الاستماع
+Parler à Maw3idi ({0})	تحدّث إلى موعدي ({0})
+Je vous écoute… parlez, puis faites une pause.	أنا أستمع… تحدّث ثم توقّف قليلًا.
+Transcription…	جارٍ تحويل الكلام إلى نص…
+Le micro n'est pas disponible. Vérifiez qu'il est branché et que l'application a le droit de l'utiliser (Mac : Réglages Système › Confidentialité › Micro).	الميكروفون غير متاح. تأكّد أنه موصول وأن التطبيق مسموح له باستعماله (ماك: إعدادات النظام › الخصوصية › الميكروفون).
+La reconnaissance vocale a échoué.	فشل التعرّف على الصوت.
+Je n'ai rien entendu. Appuyez sur {0} pour parler.	لم أسمع شيئًا. اضغط {0} للتحدّث.
+Dites oui pour confirmer, ou non pour annuler.	قل نعم للتأكيد، أو لا للإلغاء.
+Je n'ai pas compris. Dites oui ou non.	لم أفهم. قل نعم أو لا.
+Utilisez le bouton Confirmer ou Annuler, ou appuyez sur Échap.	استعمل زر التأكيد أو الإلغاء، أو اضغط على زر الخروج.
+Contrôle, Majuscule, V	كونترول، شيفت، V
+Raccourci pour parler à Maw3idi : {0}	اختصار التحدّث إلى موعدي: {0}
+Entrée pour ouvrir la ligne	Enter لفتح السطر
+Espace pour la cocher	المسافة لتحديده
+Liste des rendez-vous	قائمة المواعيد
+Filtrer par service	تصفية حسب المصلحة
+Filtrer par statut	تصفية حسب الحالة
+Liste des utilisateurs	قائمة المستخدمين
+Filtrer par rôle	تصفية حسب الدور
+Statut du compte	حالة الحساب
+Liste des demandes	قائمة الطلبات
+La file d'aujourd'hui. Les flèches choisissent un rendez-vous, affiché à côté	قائمة اليوم. الأسهم تختار موعدًا يظهر بجانبها
+Journal d'audit : date, utilisateur et action	سجل التدقيق: التاريخ والمستخدم والعملية
+choisi	مختار
+disponible	متاح
+pas de créneau	لا توجد مواعيد
+Calendrier des jours disponibles	رزنامة الأيام المتاحة
+Flèches pour changer de jour, Page précédente et Page suivante pour changer de mois, Entrée pour choisir.	الأسهم لتغيير اليوم، و Page Up و Page Down لتغيير الشهر، و Enter للاختيار.
+Flèches pour changer la date, Espace pour ouvrir le calendrier.	الأسهم لتغيير التاريخ، والمسافة لفتح الرزنامة.
+lien	رابط
+Précisions pour le service (facultatif)	تفاصيل للمصلحة (اختياري)
+Bienvenue dans RDV USTO	مرحبًا بك في RDV USTO
+Ce guide vous montre chaque partie de l'application, ce que font ses boutons et leurs règles. Utilisez <b>→</b> et <b>←</b> ou les boutons ; <b>Échap</b> pour quitter.	يعرّفك هذا الدليل بكل قسم من التطبيق، وبما تفعله أزراره وقواعدها. استعمل <b>←</b> و<b>→</b> أو الأزرار، و<b>Esc</b> للخروج.
+C'est parti !	لننطلق!
+Maw3idi	موعدي
+Posez vos questions ou demandez-lui d'agir pour vous (réserver, annuler, répondre…) : il demande toujours votre confirmation avant de changer quoi que ce soit. Le micro, ou <b>Ctrl+Maj+V</b>, permet de lui parler ; il répond à voix haute.	اطرح أسئلتك أو اطلب منه أن يتصرّف عنك (حجز، إلغاء، ردّ…): يطلب دائمًا تأكيدك قبل أي تغيير. الميكروفون أو <b>Ctrl+Shift+V</b> يتيح لك التحدّث إليه، ويجيبك بصوت مسموع.
+Votre profil et vos notifications	ملفك الشخصي وإشعاراتك
+Votre nom et votre photo, en bas du menu : un clic ouvre votre compte. La cloche, en haut de la page, affiche le nombre de notifications non lues.	اسمك وصورتك أسفل القائمة: نقرة تفتح حسابك. الجرس أعلى الصفحة يعرض عدد الإشعارات غير المقروءة.
+La langue	اللغة
+Français, English ou العربية : l'application change de langue tout de suite (l'arabe s'affiche de droite à gauche). Votre choix est retenu pour vos prochaines connexions.	Français أو English أو العربية: تتغيّر لغة التطبيق فورًا (العربية من اليمين إلى اليسار). ويُحفظ اختيارك لجلساتك القادمة.
+Réservez en 4 étapes : le service, la date et l'heure, le motif, puis la confirmation. Vous voyez les services de votre département et ceux de toute l'université.	احجز في 4 خطوات: المصلحة، ثم التاريخ والوقت، ثم السبب، ثم التأكيد. تظهر لك مصالح قسمك ومصالح الجامعة كلها.
+Cliquez sur une carte (ou <b>Tab</b> puis <b>Espace</b>), puis sur <b>Suivant</b>. La durée d'un rendez-vous est écrite sur la carte.	انقر على بطاقة (أو <b>Tab</b> ثم <b>المسافة</b>)، ثم على <b>التالي</b>. مدة الموعد مكتوبة على البطاقة.
+Les règles de réservation	قواعد الحجز
+Chaque service fixe ses règles : jusqu'à combien de jours à l'avance on réserve, le délai minimum avant le rendez-vous et le nombre de rendez-vous à venir permis. Seuls les jours en couleur ont des places ; jours fériés et fermetures sont exclus.	لكل مصلحة قواعدها: كم يومًا مسبقًا يمكن الحجز، والمهلة الدنيا قبل الموعد، وعدد المواعيد القادمة المسموح بها. الأيام الملوّنة وحدها فيها أماكن؛ العطل والإغلاقات مستثناة.
+Tous vos rendez-vous et leur statut : <b>En attente</b> (le service doit confirmer), <b>Confirmé</b>, <b>Terminé</b>, <b>Absent</b> ou <b>Annulé</b>. Les filtres trient la liste ; un clic sur <b>Date</b> change l'ordre.	كل مواعيدك وحالتها: <b>قيد الانتظار</b> (على المصلحة التأكيد)، <b>مؤكد</b>، <b>منتهٍ</b>، <b>غائب</b> أو <b>ملغى</b>. المرشّحات ترتّب القائمة، والنقر على <b>التاريخ</b> يغيّر الترتيب.
+Détails et annulation	التفاصيل والإلغاء
+Cliquez sur une ligne pour voir les détails. Cochez des lignes pour les annuler. Règle : seul un rendez-vous à venir s'annule, et avant le délai fixé par le service (par exemple 24 h avant).	انقر على سطر لرؤية التفاصيل. حدّد أسطرًا لإلغائها. القاعدة: لا يُلغى إلا موعد قادم، وقبل المهلة التي تحدّدها المصلحة (مثلًا 24 ساعة قبله).
+Confirmations, reports, annulations et annonces des services arrivent ici. <b>Tout marquer comme lu</b> les vide d'un coup.	تصل هنا التأكيدات والتأجيلات والإلغاءات وإعلانات المصالح. <b>تعليم الكل كمقروء</b> يفرغها دفعة واحدة.
+Votre photo et vos informations, l'<b>apparence</b> (clair ou sombre, couleur) et la <b>sécurité</b> pour changer votre mot de passe. Vous pouvez vous connecter avec votre e-mail ou votre matricule.	صورتك ومعلوماتك، و<b>المظهر</b> (فاتح أو داكن، اللون)، و<b>الأمان</b> لتغيير كلمة المرور. يمكنك الدخول ببريدك الإلكتروني أو برقم تسجيلك.
+Les questions fréquentes de chaque service. Si la réponse n'y est pas, <b>Écrire au service</b> envoie une demande ; la réponse arrive dans <b>Mes demandes</b> et dans vos notifications.	الأسئلة الشائعة لكل مصلحة. إن لم تجد الجواب، <b>راسل المصلحة</b> يرسل طلبًا، ويصلك الرد في <b>طلباتي</b> وفي إشعاراتك.
+La file du jour du service : chaque rendez-vous avec son heure et son statut. Choisissez une ligne : l'étudiant et son motif s'affichent à côté.	قائمة اليوم للمصلحة: كل موعد بوقته وحالته. اختر سطرًا فتظهر بيانات الطالب وسببه بجانبه.
+Raccourcis	اختصارات
+<b>Exporter la liste</b> enregistre la file du jour dans un fichier ; <b>Gérer les disponibilités</b> ouvre votre planning.	<b>تصدير القائمة</b> يحفظ قائمة اليوم في ملف، و<b>تسيير التوفر</b> يفتح جدولك.
+Tous les rendez-vous du service. Ouvrez une ligne pour agir : <b>Confirmer</b> une demande en attente, <b>Refuser</b> ou <b>Annuler</b>, <b>Reporter</b> à une heure libre, <b>Marquer terminé</b> après la visite. L'étudiant est prévenu à chaque changement.	كل مواعيد المصلحة. افتح سطرًا للتصرّف: <b>تأكيد</b> طلب منتظر، <b>رفض</b> أو <b>إلغاء</b>، <b>تأجيل</b> إلى وقت شاغر، <b>تعليم كمنتهٍ</b> بعد الزيارة. يُبلَّغ الطالب بكل تغيير.
+Votre semaine en un coup d'œil : chaque bloc est un créneau avec ses places réservées. Les flèches changent de semaine.	أسبوعك بنظرة واحدة: كل كتلة فترة زمنية مع الأماكن المحجوزة فيها. الأسهم تغيّر الأسبوع.
+Choisissez le jour, l'heure de début et de fin et la capacité. Règle : un créneau dure au moins un rendez-vous ; un créneau <b>bloqué</b> n'est plus proposé aux étudiants.	اختر اليوم وساعة البداية والنهاية والسعة. القاعدة: تدوم الفترة موعدًا واحدًا على الأقل، والفترة <b>المحجوبة</b> لا تُعرض على الطلاب.
+Les messages écrits depuis « Aide ». <b>Ouvrir la demande</b> pour la lire et répondre ; <b>Mettre en examen</b> montre que vous la traitez ; <b>Accepter</b> ou <b>Refuser</b> la clôt. L'étudiant voit votre réponse.	الرسائل المكتوبة من «المساعدة». <b>افتح الطلب</b> لقراءته والرد عليه، و<b>قيد الدراسة</b> يبيّن أنك تعالجه، و<b>قبول</b> أو <b>رفض</b> يغلقه. يرى الطالب ردّك.
+<b>+ Ajouter une question</b> : écrivez une fois la réponse aux questions qui reviennent ; les étudiants la lisent dans « Aide » avant d'écrire.	<b>+ إضافة سؤال</b>: اكتب مرة واحدة جواب الأسئلة المتكرّرة، فيقرأه الطلاب في «المساعدة» قبل أن يكتبوا.
+<b>+ Nouvelle annonce</b> prévient les étudiants concernés dans leurs notifications : fermeture, changement d'horaire, date limite.	<b>+ إعلان جديد</b> يُعلم الطلاب المعنيين في إشعاراتهم: إغلاق، تغيير مواقيت، آخر أجل.
+L'activité du service semaine par semaine : rendez-vous traités, en attente et annulés.	نشاط المصلحة أسبوعًا بأسبوع: المواعيد المعالجة والمنتظرة والملغاة.
+Votre profil et les <b>règles de réservation</b> : jours à l'avance, délai minimum, rendez-vous maximum par étudiant, délai d'annulation, confirmation automatique. Aussi les <b>fermetures</b> exceptionnelles et les <b>instructions</b> « À prévoir » montrées aux étudiants.	ملفك و<b>قواعد الحجز</b>: الأيام المسبقة، المهلة الدنيا، أقصى عدد مواعيد للطالب، مهلة الإلغاء، التأكيد التلقائي. وأيضًا <b>الإغلاقات</b> الاستثنائية و<b>التعليمات</b> «ما يجب إحضاره» التي تُعرض على الطلاب.
+Tous les services de votre département et leur responsable. <b>Ouvrir ce service</b> affiche son tableau de bord ; <b>+ Affecter un responsable</b> choisit qui le gère.	كل مصالح قسمك ومسؤوليها. <b>افتح هذه المصلحة</b> يعرض لوحة قيادتها، و<b>+ تعيين مسؤول</b> يختار من يسيّرها.
+Choisir le service	اختيار المصلحة
+Vous gérez tous les services du département : choisissez ici celui que vous voulez voir. Les pages Rendez-vous, Disponibilités, Demandes, Paramètres… suivent ce choix.	أنت تسيّر كل مصالح القسم: اختر هنا المصلحة التي تريد رؤيتها. صفحات المواعيد والتوفر والطلبات والإعدادات… تتبع هذا الاختيار.
+L'activité de toute l'université : rendez-vous du jour, services ouverts, responsables, taux de présence et points à surveiller.	نشاط الجامعة كلها: مواعيد اليوم، المصالح المفتوحة، المسؤولون، نسبة الحضور والنقاط التي تستدعي المتابعة.
+<b>+ Nouveau département</b> en crée un ; <b>Modifier</b> change son nom, ses traductions et ses services. Les étudiants choisissent leur département à l'inscription.	<b>+ قسم جديد</b> ينشئ قسمًا، و<b>تعديل</b> يغيّر اسمه وترجماته ومصالحه. يختار الطلاب قسمهم عند التسجيل.
+<b>+ Nouveau service</b> crée un service (nom, icône, durée, lieu, description, traductions) ; <b>Gérer</b> le modifie. Un service <b>inactif</b> n'est plus proposé aux étudiants.	<b>+ مصلحة جديدة</b> تنشئ مصلحة (الاسم، الأيقونة، المدة، المكان، الوصف، الترجمات)، و<b>تسيير</b> يعدّلها. المصلحة <b>غير النشطة</b> لا تُعرض على الطلاب.
+Chaque service doit avoir un responsable. <b>+ Affecter un responsable</b> choisit qui le gère ; <b>Créer un compte responsable</b> en ajoute un.	يجب أن يكون لكل مصلحة مسؤول. <b>+ تعيين مسؤول</b> يختار من يسيّرها، و<b>إنشاء حساب مسؤول</b> يضيف واحدًا.
+Tous les comptes. <b>+ Ajouter</b> en crée un ; <b>Modifier</b> change le rôle, le service ou le département, désactive le compte ou <b>réinitialise le mot de passe</b> (un mot de passe temporaire, à changer à la connexion). Un compte bloqué après trop d'erreurs se <b>débloque</b> ici.	كل الحسابات. <b>+ إضافة</b> ينشئ حسابًا، و<b>تعديل</b> يغيّر الدور أو المصلحة أو القسم، أو يعطّل الحساب، أو <b>يعيد تعيين كلمة المرور</b> (كلمة مؤقتة تُغيَّر عند الدخول). الحساب المحجوب بعد أخطاء كثيرة <b>يُفتح</b> هنا.
+Tous les rendez-vous de tous les services, avec des filtres par service et par statut. <b>Détails</b> ouvre un rendez-vous.	كل مواعيد كل المصالح، مع مرشّحات حسب المصلحة والحالة. <b>التفاصيل</b> يفتح موعدًا.
+Les chiffres mois par mois et leur répartition. <b>Exporter (CSV)</b> les enregistre pour Excel.	الأرقام شهرًا بشهر وتوزيعها. <b>تصدير (CSV)</b> يحفظها لبرنامج Excel.
+Une annonce à toute l'université, à un département ou à un service ; elle arrive dans les notifications des personnes concernées.	إعلان للجامعة كلها أو لقسم أو لمصلحة، يصل إلى إشعارات المعنيين.
+Paramètres de la plateforme	إعدادات المنصة
+<b>Maintenance</b> ferme l'application aux étudiants pendant une intervention ; <b>Jours fériés</b> bloque ces jours partout ; <b>Inscriptions</b> ouvre ou ferme la création de comptes ; <b>Sessions</b> règle la déconnexion automatique et le blocage après des erreurs de mot de passe.	<b>الصيانة</b> تغلق التطبيق أمام الطلاب أثناء الأشغال، و<b>العطل الرسمية</b> تحجب تلك الأيام في كل مكان، و<b>التسجيلات</b> تفتح إنشاء الحسابات أو تغلقه، و<b>الجلسات</b> تضبط الخروج التلقائي والحجب بعد أخطاء كلمة المرور.
+Chaque opération de l'administration est enregistrée ici : qui, quand et quoi. Il ne peut pas être modifié.	تُسجَّل هنا كل عملية إدارية: من، ومتى، وماذا. ولا يمكن تعديله.
+Passer le guide	تخطّي الدليل
+Terminer	إنهاء
+ÉTAPE {0} SUR {1}	الخطوة {0} من {1}
+Guide de l'application	دليل التطبيق
+Guide	الدليل
+Revoir le guide de l'application (F1)	إعادة دليل التطبيق (F1)
+Vous pouvez revoir ce guide à tout moment avec le bouton <b>?</b> en haut, à côté de la cloche, ou la touche <b>F1</b>.	يمكنك إعادة هذا الدليل في أي وقت بالزر <b>?</b> في الأعلى بجانب الجرس، أو بالمفتاح <b>F1</b>.
+Maw3idi n'est pas encore disponible	موعدي غير متاح بعد
+Le modèle d'intelligence artificielle n'a pas encore été choisi. Seul l'administrateur peut le faire : contactez l'administration, puis réessayez.	لم يتم اختيار نموذج الذكاء الاصطناعي بعد. وحده المدير يمكنه ذلك: اتصل بالإدارة ثم أعد المحاولة.
+Réessayer	إعادة المحاولة
+Le mode vocal a besoin d'une clé Groq gratuite : l'administrateur l'ajoute dans « Assistant › Modèle IA ».	الوضع الصوتي يحتاج إلى مفتاح Groq مجاني: يضيفه المدير في «المساعد › نموذج الذكاء الاصطناعي».
+La clé Groq est refusée : l'administrateur doit la vérifier dans « Maw3idi › Modèle IA ».	مفتاح Groq مرفوض: على المدير التحقق منه في «موعدي › نموذج الذكاء الاصطناعي».
+Ce créneau est trop court : un rendez-vous de ce service dure {0} min.	هذه الفترة قصيرة جدًا: موعد هذه المصلحة يدوم {0} د.
+Capacité impossible : ce créneau peut recevoir au plus {0} rendez-vous de {1} min.	سعة غير ممكنة: هذه الفترة تتسع لـ {0} مواعيد على الأكثر مدة كل منها {1} د.
+Cet horaire n'est pas ouvert à la réservation. Choisissez une heure proposée.	هذا الوقت غير مفتوح للحجز. اختر وقتًا من الأوقات المقترحة.
+Cet horaire vient d'être réservé par quelqu'un d'autre. Choisissez une autre heure.	حجز شخص آخر هذا الوقت للتو. اختر وقتًا آخر.
+Ce créneau est complet. Choisissez une autre heure ou un autre jour.	هذه الفترة ممتلئة. اختر وقتًا آخر أو يومًا آخر.
+Le nom et le logo de l'université, sur tous les écrans.	اسم الجامعة وشعارها في كل الشاشات.
+Retirer le fond automatiquement (conseillé)	إزالة الخلفية تلقائيًا (مستحسن)
+Choisir un logo…	اختيار شعار…
+Logo d'origine	الشعار الأصلي
+Enregistrer l'identité	حفظ الهوية
+Le logo d'origine sera rétabli à l'enregistrement.	سيُستعاد الشعار الأصلي عند الحفظ.
+Logo	الشعار
+Thème clair	المظهر الفاتح
+Thème sombre	المظهر الداكن
+PNG, JPG ou GIF, 4 Mo maximum. Un logo sur fond blanc (ou d'une seule couleur) perd ce fond : il ne fait plus de carré blanc en thème sombre. Un PNG déjà transparent est gardé tel quel.	PNG أو JPG أو GIF، بحد أقصى 4 ميغابايت. الشعار ذو الخلفية البيضاء (أو بلون واحد) تُزال خلفيته، فلا يظهر مربع أبيض في المظهر الداكن. يبقى ملف PNG الشفاف كما هو.
+Sigle *	الاسم المختصر *
+Nom complet (français) *	الاسم الكامل (بالفرنسية) *
+Ex. Université des Sciences et de la Technologie d'Oran	مثال: Université des Sciences et de la Technologie d'Oran
+Le sigle s'affiche dans la barre du haut et le titre des fenêtres ; le nom complet sous le sigle, en bas de l'écran et sur l'écran de connexion. Sans traduction, le nom français est affiché.	يظهر الاسم المختصر في الشريط العلوي وعناوين النوافذ، والاسم الكامل تحته وأسفل الشاشة وفي شاشة الدخول. دون ترجمة يُعرض الاسم الفرنسي.
+Choisir le logo de l'université	اختيار شعار الجامعة
+Images (PNG, JPG, GIF)	صور (PNG، JPG، GIF)
+Ce fichier dépasse 4 Mo : choisissez une image plus légère.	يتجاوز هذا الملف 4 ميغابايت: اختر صورة أخف.
+Ce fichier n'est pas une image lisible.	هذا الملف ليس صورة قابلة للقراءة.
+Aperçu prêt : cliquez sur « Enregistrer l'identité » pour l'appliquer.	المعاينة جاهزة: انقر «حفظ الهوية» لتطبيقها.
+Le sigle doit contenir entre 2 et 40 caractères.	يجب أن يتكون الاسم المختصر من 2 إلى 40 حرفًا.
+Le nom complet doit contenir entre 3 et 150 caractères.	يجب أن يتكون الاسم الكامل من 3 إلى 150 حرفًا.
+Identité enregistrée : elle s'affiche sur tous les écrans.	حُفظت الهوية: تظهر في كل الشاشات.
+L'enregistrement a échoué. Vérifiez que database/branding.sql a été exécuté.	فشل الحفظ. تحقق من تنفيذ database/branding.sql.
+Aperçu du logo en thème sombre	معاينة الشعار في المظهر الداكن
+Aperçu du logo en thème clair	معاينة الشعار في المظهر الفاتح
+Connexion	تسجيل الدخول
+Créer un compte	إنشاء حساب
+PORTAIL DE RENDEZ-VOUS	بوابة المواعيد
+PILOTAGE UNIVERSITAIRE	تسيير الجامعة
+Contactez l'administration de l'université pour réinitialiser votre mot de passe.	اتصل بإدارة الجامعة لإعادة تعيين كلمة المرور.
+Rappel : votre rendez-vous {0} ({1}) est demain, le {2} à {3}.	تذكير: موعدك {0} ({1}) غدًا، يوم {2} على الساعة {3}.
+Rappel : votre rendez-vous {0} ({1}) est aujourd'hui à {2}.	تذكير: موعدك {0} ({1}) اليوم على الساعة {2}.
+Lieu : {0}	المكان: {0}
+Réglages de la base introuvables : copiez db.properties dans le dossier .rdv-usto de votre dossier personnel.	إعدادات قاعدة البيانات غير موجودة: انسخ db.properties إلى المجلد .rdv-usto في مجلدك الشخصي.
+Réduire les animations	تقليل الحركة
+Les éléments ne glissent plus et ne rebondissent plus : ils apparaissent simplement. Par défaut, suit le réglage « Réduire les animations » de l'ordinateur.	لا تنزلق العناصر ولا ترتد بعد الآن: تظهر ببساطة. افتراضيًا، يتبع إعداد «تقليل الحركة» في الحاسوب.
+JUSTIFICATIF DE RENDEZ-VOUS	إثبات الموعد
+Présentez ce justificatif, imprimé ou sur votre téléphone, au guichet du service, cinq minutes avant l'heure. Pour annuler, utilisez « Mes rendez-vous » dans l'application.	قدّم هذا الإثبات، مطبوعًا أو على هاتفك، في شباك المصلحة قبل الموعد بخمس دقائق. للإلغاء، استعمل «مواعيدي» في التطبيق.
+Émis le {0} à {1}	صدر يوم {0} على الساعة {1}
+Portail de rendez-vous	بوابة المواعيد
+Justificatif {0}	إثبات {0}
+Justificatif enregistré : {0}	حُفظ الإثبات: {0}
+Ce rendez-vous n'existe plus.	هذا الموعد لم يعد موجودًا.
+Le justificatif n'a pas pu être créé. Vérifiez la connexion à la base de données.	تعذّر إنشاء الإثبات. تحقّق من الاتصال بقاعدة البيانات.
+Justificatif	الإثبات
+Votre rendez-vous {0} ({1}, {2} à {3}) est enregistré : votre justificatif PDF est prêt.	تم تسجيل موعدك {0} ({1}، {2} على الساعة {3}): إثبات PDF جاهز.
+Cliquez ici pour ouvrir le justificatif (PDF).	انقر هنا لفتح الإثبات (PDF).
+Justificatif PDF	إثبات PDF
+Télécharger le justificatif (PDF)	تنزيل الإثبات (PDF)
+Signature électronique	التوقيع الإلكتروني
+Ce justificatif est produit et scellé par le portail de rendez-vous. Le service et l'administration peuvent le vérifier avec ce code :	هذا الإثبات صادر ومختوم من بوابة المواعيد. يمكن للمصلحة والإدارة التحقق منه بهذا الرمز:
+Vérifier un justificatif	التحقق من إثبات
+Saisissez le code imprimé sous la signature électronique du justificatif présenté par l'étudiant.	أدخل الرمز المطبوع تحت التوقيع الإلكتروني للإثبات الذي يقدّمه الطالب.
+Code de vérification	رمز التحقق
+Vérifier	تحقّق
+La vérification a échoué. Vérifiez la connexion à la base de données.	فشل التحقق. تحقّق من الاتصال بقاعدة البيانات.
+Justificatif authentique	إثبات أصلي
+Statut actuel	الحالة الحالية
+Un code a 12 caractères (ex. K7QF-9MZD-2XAB).	يتكون الرمز من 12 حرفًا (مثال: K7QF-9MZD-2XAB).
+Aucun rendez-vous ne correspond à ce code	لا يوجد موعد يطابق هذا الرمز
+Vérifiez la saisie. Sinon, le justificatif est faux, a été modifié, ou concerne un autre service.	تحقّق من الإدخال. وإلا فالإثبات مزوّر أو معدَّل أو يخص مصلحة أخرى.
+
+# Support (help desk) and help requests
+(Voir la conversation avec Maw3idi.)	(انظر المحادثة مع موعدي.)
++ Nouvelle demande	+ طلب جديد
+Actions rapides	إجراءات سريعة
+Actualiser	تحديث
+Ajoutez un détail si vous voulez (facultatif)…	أضف تفصيلاً إن أردت (اختياري)…
+Aucun rendez-vous.	لا توجد مواعيد.
+Aucun étudiant trouvé.	لم يتم العثور على أي طالب.
+Aucune demande d'aide.	لا توجد طلبات مساعدة.
+Aucune demande ici.	لا توجد طلبات هنا.
+Aucune demande pour le moment. Vous pouvez aussi écrire à l'assistant : s'il ne trouve pas, il transmet au support avec « Parler au support ».	لا توجد طلبات حالياً. يمكنك أيضاً الكتابة إلى المساعد: إن لم يجد الحل، يحيل مشكلتك إلى الدعم عبر « التحدث إلى الدعم ».
+Aucune notification.	لا توجد إشعارات.
+Autre	أخرى
+Catégorie	الفئة
+Ce que l'étudiant a vu dans l'application.	ما رآه الطالب في التطبيق.
+Cet étudiant n'existe plus.	هذا الطالب لم يعد موجوداً.
+Cette demande vient de Maw3idi : l'étudiant n'a pas à tout réexpliquer.	هذا الطلب محال من موعدي: لا يحتاج الطالب إلى إعادة شرح كل شيء.
+Chaque action est inscrite au journal d'audit.	يُسجَّل كل إجراء في سجل التدقيق.
+Chaque nouvelle demande et chaque réponse d'un étudiant arrive ici ; un clic ouvre les demandes d'aide.	يصل هنا كل طلب جديد وكل رد من طالب؛ النقر يفتح طلبات المساعدة.
+Cherchez un étudiant par nom, e-mail, matricule ou référence de rendez-vous. Son dossier montre son compte, ses rendez-vous et ses dernières notifications, en <b>lecture seule</b>.	ابحث عن طالب بالاسم أو البريد الإلكتروني أو رقم التسجيل أو مرجع الموعد. يعرض ملفه حسابه ومواعيده وآخر إشعاراته، <b>للقراءة فقط</b>.
+Choisissez d'abord un rendez-vous.	اختر موعداً أولاً.
+Comment un étudiant change-t-il son mot de passe ?	كيف يغيّر الطالب كلمة المرور؟
+Compte et connexion	الحساب وتسجيل الدخول
+Contacter le support	الاتصال بالدعم
+Conversation {0}	المحادثة {0}
+Créée le	أُنشئ في
+Dans un dossier : <b>Donner un mot de passe temporaire</b>, <b>Débloquer le compte</b>, <b>Vérifier un justificatif</b>, et <b>Renvoyer le justificatif</b> d'un rendez-vous. Règle : ces actions ne concernent que les comptes étudiants et sont inscrites au journal d'audit.	في الملف: <b>منح كلمة مرور مؤقتة</b>، <b>إلغاء قفل الحساب</b>، <b>التحقق من إثبات</b>، و<b>إعادة إرسال الإثبات</b> لموعد. القاعدة: هذه الإجراءات تخص حسابات الطلبة فقط وتُسجَّل في سجل التدقيق.
+Demande rouverte.	أُعيد فتح الطلب.
+Demande résolue : l'étudiant est prévenu.	تم حل الطلب: أُبلغ الطالب.
+Demande {0} envoyée au support. La réponse arrivera dans « Support » et dans vos notifications.	أُرسل الطلب {0} إلى الدعم. سيصل الرد في « الدعم » وفي إشعاراتك.
+Demandes d'aide	طلبات المساعدة
+Dernière activité	آخر نشاط
+Dernières notifications reçues	آخر الإشعارات المستلمة
+Donner un mot de passe temporaire	منح كلمة مرور مؤقتة
+Donner un mot de passe temporaire à {0} ? Son mot de passe actuel ne marchera plus.	منح {0} كلمة مرور مؤقتة؟ لن تعمل كلمة المرور الحالية بعد ذلك.
+Dossier de l'étudiant	ملف الطالب
+Dossiers étudiants	ملفات الطلبة
+En attente de l'étudiant	بانتظار الطالب
+Envoi…	جارٍ الإرسال…
+Envoyer au support	إرسال إلى الدعم
+Espace étudiant / Support	فضاء الطالب / الدعم
+Ex. Je n'arrive pas à me connecter	مثال: لا أستطيع تسجيل الدخول
+Expliquez votre problème en quelques mots.	اشرح مشكلتك في بضع كلمات.
+Expliquez votre problème…	اشرح مشكلتك…
+Impossible de charger le dossier. Vérifiez la connexion à la base de données.	تعذّر تحميل الملف. تحقق من الاتصال بقاعدة البيانات.
+Impossible de charger les demandes. Vérifiez la connexion à la base de données.	تعذّر تحميل الطلبات. تحقق من الاتصال بقاعدة البيانات.
+Impossible de charger les messages.	تعذّر تحميل الرسائل.
+Impossible de charger vos demandes. Vérifiez la connexion à la base de données.	تعذّر تحميل طلباتك. تحقق من الاتصال بقاعدة البيانات.
+Justificatif {0} renvoyé : l'étudiant le retrouve dans ses notifications.	أُعيد إرسال الإثبات {0}: سيجده الطالب في إشعاراته.
+L'action n'a pas pu être enregistrée.	تعذّر حفظ الإجراء.
+La demande n'a pas pu être envoyée. Vérifiez la connexion à la base de données.	تعذّر إرسال الطلب. تحقق من الاتصال بقاعدة البيانات.
+La recherche a échoué. Vérifiez la connexion à la base de données.	فشل البحث. تحقق من الاتصال بقاعدة البيانات.
+Le compte n'est pas bloqué.	الحساب غير مقفل.
+Le message n'a pas pu être envoyé.	تعذّر إرسال الرسالة.
+Le support a répondu à votre demande d'aide {0} « {1} ».	ردّ الدعم على طلب المساعدة {0} « {1} ».
+Lecture seule : un rendez-vous se modifie dans le service concerné.	للقراءة فقط: يُعدَّل الموعد من طرف المصلحة المعنية.
+Les demandes des étudiants arrivent ici, y compris celles que Maw3idi vous transmet avec toute la conversation. Le chiffre sur le menu compte celles qui attendent le support.	تصل هنا طلبات الطلبة، بما فيها التي يحيلها موعدي مع المحادثة كاملة. الرقم في القائمة يعدّ الطلبات التي تنتظر الدعم.
+Les demandes des étudiants, y compris celles transmises par Maw3idi.	طلبات الطلبة، بما فيها المحالة من موعدي.
+Liste des demandes d'aide	قائمة طلبات المساعدة
+Marquer comme résolue	وضع علامة « تم الحل »
+Masquer la conversation avec Maw3idi	إخفاء المحادثة مع موعدي
+Message envoyé au support.	أُرسلت الرسالة إلى الدعم.
+Messages	الرسائل
+Nom, e-mail, matricule ou référence (RDV-0013)…	الاسم أو البريد أو رقم التسجيل أو المرجع (RDV-0013)…
+Nouvelle demande d'aide {0} de {1} : « {2} ».	طلب مساعدة جديد {0} من {1}: « {2} ».
+Ouvrez une ligne : <b>Prendre en charge</b>, répondez, puis <b>Marquer comme résolue</b>. Après votre réponse, la demande passe <b>En attente de l'étudiant</b> ; s'il répond, elle revient vers vous. ⚠ signale une demande sans réponse depuis 24 h.	افتح سطراً: <b>تولّي الطلب</b>، ثم الرد، ثم <b>وضع علامة « تم الحل »</b>. بعد ردك يصبح الطلب <b>بانتظار الطالب</b>؛ وإذا ردّ يعود إليك. ⚠ تشير إلى طلب دون رد منذ 24 ساعة.
+Ouvrir le justificatif (PDF)	فتح الإثبات (PDF)
+Parler au support	التحدث إلى الدعم
+Personne pour l'instant	لا أحد حالياً
+Pièce jointe	مرفق
+Prendre en charge	تولّي الطلب
+Pris en charge par	يتولاه
+Que signifie un rendez-vous « En attente » ?	ماذا يعني موعد « قيد الانتظار »؟
+Quels services existent ?	ما هي المصالح الموجودة؟
+Rechercher un étudiant	البحث عن طالب
+Rechercher un étudiant, un sujet ou #0012…	ابحث عن طالب أو موضوع أو ‎#0012…
+Rechercher une demande	البحث عن طلب
+Recherche…	جارٍ البحث…
+Rendez-vous de l'étudiant	مواعيد الطالب
+Renvoyer le justificatif à l'étudiant	إعادة إرسال الإثبات إلى الطالب
+Reprendre la demande	تولّي الطلب بدلاً منه
+Retrouvez un étudiant pour comprendre son problème : compte, rendez-vous, notifications.	ابحث عن طالب لفهم مشكلته: الحساب، المواعيد، الإشعارات.
+Rouvrir	إعادة الفتح
+Répondre	الرد
+Réponse envoyée : l'étudiant est prévenu.	أُرسل الرد: أُبلغ الطالب.
+Réservation	الحجز
+Résolue	تم الحل
+Résolues	المحلولة
+Sujet	الموضوع
+Support	الدعم
+Support / Demandes d'aide	الدعم / طلبات المساعدة
+Support / Dossiers étudiants	الدعم / ملفات الطلبة
+Support / Paramètres	الدعم / الإعدادات
+Tapez au moins 2 caractères.	اكتب حرفين على الأقل.
+Traiter une demande	معالجة طلب
+Transmettre au support ?	إحالة إلى الدعم؟
+Transmise par Maw3idi	محال من موعدي
+Un problème de compte, de réservation ou de justificatif ? <b>+ Nouvelle demande</b> écrit à l'équipe support ; sa réponse arrive ici et dans vos notifications. Depuis Maw3idi, <b>Parler au support</b> transmet aussi votre conversation.	مشكلة في الحساب أو الحجز أو الإثبات؟ <b>+ طلب جديد</b> يراسل فريق الدعم؛ يصل الرد هنا وفي إشعاراتك. ومن موعدي، <b>التحدث إلى الدعم</b> يحيل محادثتك أيضاً.
+Un problème de compte, de réservation ou de justificatif ? L'équipe support vous répond ici.	مشكلة في الحساب أو الحجز أو الإثبات؟ يرد عليك فريق الدعم هنا.
+Une personne de l'équipe support reprend votre demande, avec cette conversation.	يتولى شخص من فريق الدعم طلبك، مع هذه المحادثة.
+Une personne de l'équipe support vous répond ici et dans vos notifications, en général dans la journée.	يرد عليك شخص من فريق الدعم هنا وفي إشعاراتك، عادة خلال اليوم.
+Voir la conversation avec Maw3idi	عرض المحادثة مع موعدي
+Votre conversation avec Maw3idi	محادثتك مع موعدي
+Votre conversation avec Maw3idi sera jointe : vous n'avez pas à tout réexpliquer.	ستُرفق محادثتك مع موعدي: لا حاجة لإعادة شرح كل شيء.
+Votre demande d'aide {0} « {1} » est résolue.	تم حل طلب المساعدة {0} « {1} ».
+Votre message	رسالتك
+Votre message au support…	رسالتك إلى الدعم…
+Votre nom et votre e-mail sont gérés par l'administration.	اسمك وبريدك الإلكتروني تديرهما الإدارة.
+Votre profil, l'apparence et votre mot de passe.	ملفك الشخصي والمظهر وكلمة المرور.
+Votre réponse à l'étudiant…	ردك على الطالب…
+Vous	أنت
+Vous traitez cette demande.	أنت تتولى هذا الطلب.
+jusqu'à {0}	حتى {0}
+via Maw3idi	عبر موعدي
+{0} a répondu à la demande d'aide {1}.	ردّ {0} على طلب المساعدة {1}.
+{0} · Support	{0} · الدعم
+{0} étudiant(s) trouvé(s). Cliquez pour ouvrir le dossier.	تم العثور على {0} طالب. انقر لفتح الملف.
+À traiter	للمعالجة
+Écrivez un sujet.	اكتب موضوعاً.
+État du compte	حالة الحساب
+Étudiants trouvés	الطلبة الذين تم العثور عليهم
+# support, part 2: consent and read-only view, activity, internal notes, transfer
+L'étudiant n'a pas autorisé la consultation de son compte. Demandez-lui de cocher « J'autorise le support à consulter mon compte » sur sa demande d'aide.	لم يسمح الطالب بالاطلاع على حسابه. اطلب منه تحديد « أسمح للدعم بالاطلاع على حسابي » في طلب المساعدة.
+Voir comme l'étudiant	العرض كما يراه الطالب
+Compte de {0} (lecture seule)	حساب {0} (قراءة فقط)
+Mode consultation : lecture seule — compte de {0}	وضع الاطلاع: قراءة فقط — حساب {0}
+Autorisé par l'étudiant sur la demande {0}. Rien ne peut être modifié ; l'étudiant est prévenu de cette consultation.	بإذن من الطالب في الطلب {0}. لا يمكن تعديل أي شيء، ويُبلَّغ الطالب بهذا الاطلاع.
+Pages de l'étudiant	صفحات الطالب
+Activité du compte	نشاط الحساب
+Connexions, mots de passe erronés, rendez-vous, notifications reçues et demandes : la cause d'un problème se voit souvent ici.	تسجيلات الدخول، كلمات المرور الخاطئة، المواعيد، الإشعارات والطلبات: غالبًا ما يظهر سبب المشكلة هنا.
+Autorisé par l'étudiant sur la demande {0}.	بإذن من الطالب في الطلب {0}.
+L'étudiant ne l'a pas autorisé sur une demande ouverte.	لم يسمح الطالب بذلك في طلب مفتوح.
+Consultation du compte autorisée par l'étudiant (demande {0}) : lecture seule, l'étudiant est prévenu.	الاطلاع على الحساب مسموح من الطالب (الطلب {0}): قراءة فقط، ويُبلَّغ الطالب.
+Consultation du compte : l'étudiant doit d'abord l'autoriser sur une demande d'aide ouverte.	الاطلاع على الحساب: يجب أن يسمح به الطالب أولًا في طلب مساعدة مفتوح.
+7 derniers jours : {0} mot(s) de passe erroné(s), {1} blocage(s) du compte.	آخر 7 أيام: {0} كلمة مرور خاطئة، {1} حظر للحساب.
+{0} rendez-vous annulé(s) ou manqué(s).	{0} موعد ملغى أو فائت.
+Tout	الكل
+Compte	الحساب
+Demandes	الطلبات
+Rien pour le moment.	لا شيء حاليًا.
+Notification	إشعار
+Demande	طلب
+par {0}	بواسطة {0}
+Transférée au service {0}	محوَّل إلى مصلحة {0}
+Accès au compte	الوصول إلى الحساب
+Autorisé par l'étudiant	مسموح من الطالب
+Non autorisé	غير مسموح
+Transférée à	محوَّل إلى
+Aucun service	لا توجد مصلحة
+Transférer au service	تحويل إلى مصلحة
+Le problème relève d'un service (document, note, décision) : la demande lui est envoyée au nom de l'étudiant.	المشكلة من اختصاص مصلحة (وثيقة، نقطة، قرار): يُرسل الطلب إليها باسم الطالب.
+Ouvre le compte de l'étudiant en lecture seule ; l'étudiant est prévenu.	يفتح حساب الطالب للقراءة فقط، ويُبلَّغ الطالب.
+L'étudiant ne l'a pas autorisé sur cette demande.	لم يسمح الطالب بذلك في هذا الطلب.
+Une demande au nom de {0} est envoyée au service choisi. Ses responsables la traitent dans « Demandes », l'étudiant suit la réponse dans Aide › Mes demandes, et cette demande d'aide est close.	يُرسَل طلب باسم {0} إلى المصلحة المختارة. يعالجه مسؤولوها في « الطلبات »، ويتابع الطالب الرد في المساعدة › طلباتي، ويُغلق طلب المساعدة هذا.
+Message pour le service	رسالة إلى المصلحة
+Demande transmise au service {0} : l'étudiant est prévenu.	تم تحويل الطلب إلى مصلحة {0}: تم إبلاغ الطالب.
+Réponse à l'étudiant	رد على الطالب
+Note interne	ملاحظة داخلية
+Une note pour l'équipe support : l'étudiant ne la verra pas…	ملاحظة لفريق الدعم: لن يراها الطالب…
+Invisible pour l'étudiant.	غير مرئية للطالب.
+L'étudiant est prévenu.	يُبلَّغ الطالب.
+Ajouter la note	إضافة الملاحظة
+invisible pour l'étudiant	غير مرئية للطالب
+Note interne ajoutée (l'étudiant ne la voit pas).	أُضيفت ملاحظة داخلية (لا يراها الطالب).
+J'autorise le support à consulter mon compte (lecture seule) pour cette demande	أسمح للدعم بالاطلاع على حسابي (قراءة فقط) لهذا الطلب
+Le support voit alors vos rendez-vous et notifications sans rien pouvoir modifier. Chaque consultation vous est signalée.	يرى الدعم حينها مواعيدك وإشعاراتك دون إمكانية تعديل أي شيء. ويتم إبلاغك بكل اطلاع.
+Connexion réussie	تسجيل دخول ناجح
+Mot de passe erroné	كلمة مرور خاطئة
+Compte bloqué après trop de mots de passe erronés	حُظر الحساب بعد عدة كلمات مرور خاطئة
+Tentative de connexion pendant le blocage	محاولة دخول أثناء الحظر
+Mot de passe changé par l'étudiant	غيّر الطالب كلمة المرور
+Mot de passe temporaire donné	مُنحت كلمة مرور مؤقتة
+Compte débloqué	رُفع الحظر عن الحساب
+Compte consulté par le support (demande {0})	اطّلع الدعم على الحساب (الطلب {0})
+Rendez-vous {0} pris : {1}, le {2} à {3} ({4})	حُجز الموعد {0}: {1}، يوم {2} على {3} ({4})
+Demande d'aide {0} envoyée : « {1} »	أُرسل طلب المساعدة {0}: « {1} »
+Demande écrite au service {0} : « {1} »	طلب مكتوب إلى مصلحة {0}: « {1} »
+Votre demande d'aide {0} a été transmise au service {1}.	تم تحويل طلب المساعدة {0} إلى مصلحة {1}.
+{0} (support) a consulté votre compte pour votre demande d'aide {1}.	اطّلع {0} (الدعم) على حسابك بخصوص طلب المساعدة {1}.
+# support AI reply draft, QR code on the receipt
+Ajoutez une clé Claude dans « Modèle IA ».	أضف مفتاح Claude في « نموذج الذكاء الاصطناعي ».
+Proposer une réponse (IA)	اقتراح رد (ذكاء اصطناعي)
+L'IA lit la demande, la conversation et l'activité du compte, puis écrit un brouillon. Rien n'est envoyé sans vous.	يقرأ الذكاء الاصطناعي الطلب والمحادثة ونشاط الحساب، ثم يكتب مسودة. لا يُرسل شيء بدونك.
+Remplacer le texte déjà écrit par le brouillon de l'IA ?	استبدال النص المكتوب بمسودة الذكاء الاصطناعي؟
+L'IA rédige un brouillon…	الذكاء الاصطناعي يكتب مسودة…
+Brouillon proposé par l'IA : relisez-le et corrigez-le avant d'envoyer.	مسودة مقترحة من الذكاء الاصطناعي: راجعها وصحّحها قبل الإرسال.
+Scannez le QR code du justificatif présenté par l'étudiant, ou saisissez le code imprimé sous la signature électronique.	امسح رمز QR للإثبات الذي يقدمه الطالب، أو اكتب الرمز المطبوع تحت التوقيع الإلكتروني.
+Marquer l'arrivée (En cours)	تسجيل الحضور (جارٍ)
+L'arrivée de l'étudiant est déjà enregistrée.	حضور الطالب مسجّل مسبقًا.
+Ce rendez-vous n'attend plus l'étudiant.	هذا الموعد لم يعد في انتظار الطالب.
+Ce rendez-vous n'est pas aujourd'hui : l'arrivée ne peut pas être enregistrée.	هذا الموعد ليس اليوم: لا يمكن تسجيل الحضور.
+À scanner au guichet	للمسح عند الشباك
+
+# --- Calendar file, rating, waiting list, support booking (December 2026) ---
+Ajouter à mon calendrier	إضافة إلى تقويمي
+Annuler le rendez-vous {0} ({1}, {2} à {3}) à la demande de l'étudiant ?\nL'étudiant et le service sont prévenus.	إلغاء الموعد {0} ({1}، {2} على الساعة {3}) بطلب من الطالب؟\nسيتم إعلام الطالب والمصلحة.
+Aucun avis.	لا توجد آراء.
+Aucune note pour le moment.	لا توجد تقييمات حتى الآن.
+Ce jour est complet.	هذا اليوم ممتلئ.
+Ce jour est déjà passé.	هذا اليوم قد مضى.
+Ce rendez-vous est terminé : donnez votre avis en un clic.	انتهى هذا الموعد: أعطِ رأيك بنقرة واحدة.
+Ce rendez-vous ne peut plus être annulé.	لم يعد بالإمكان إلغاء هذا الموعد.
+Ce rendez-vous ne peut plus être déplacé.	لم يعد بالإمكان تغيير موعد هذا الحجز.
+Choisissez de 1 à 5 étoiles.	اختر من 1 إلى 5 نجوم.
+Cliquez ici pour réserver.	انقر هنا للحجز.
+Comment s'est passé votre rendez-vous ?	كيف كان موعدك؟
+Correct	مقبول
+Dans une heure : rendez-vous {0}	بعد ساعة: موعد {0}
+Demain : rendez-vous {0}	غدًا: موعد {0}
+Derniers avis	آخر الآراء
+Donner mon avis	إبداء رأيي
+Donnez votre avis : cliquez ici pour noter ce rendez-vous (1 à 5 étoiles).	أبدِ رأيك: انقر هنا لتقييم هذا الموعد (من 1 إلى 5 نجوم).
+Déplacer	تغيير الموعد
+Déplacer le rendez-vous {0}	تغيير الموعد {0}
+Envoyer mon avis	إرسال رأيي
+Fichier enregistré : {0}	تم حفظ الملف: {0}
+Il reste des places ce jour-là : réservez directement.	لا تزال هناك أماكن في ذلك اليوم: احجز مباشرة.
+Insatisfait	غير راضٍ
+Inscrivez-vous sur la liste d'attente : si une place se libère ce jour-là, vous êtes prévenu dans vos notifications.	سجّل في قائمة الانتظار: إذا شغر مكان في ذلك اليوم، ستصلك إشعار بذلك.
+L'avis n'a pas pu être enregistré. Réessayez.	تعذّر حفظ رأيك. أعد المحاولة.
+L'étudiant est prévenu du nouvel horaire. L'ancien horaire est libéré.	يُعلَم الطالب بالموعد الجديد، ويُحرَّر الموعد القديم.
+La liste d'attente n'a pas pu être mise à jour.	تعذّر تحديث قائمة الانتظار.
+Le compte est désactivé.	الحساب معطّل.
+Le fichier du calendrier n'a pas pu être créé.	تعذّر إنشاء ملف التقويم.
+Liste d'attente : une place s'est libérée le {0} ({1}). Réservez-la vite.	قائمة الانتظار: شغر مكان يوم {0} ({1}). احجزه بسرعة.
+Liste d'attente : {0}, {1}. Vous êtes en position {2}.	قائمة الانتظار: {0}، {1}. ترتيبك {2}.
+M'inscrire sur la liste d'attente	التسجيل في قائمة الانتظار
+Merci ! Votre avis a été transmis au service.	شكرًا! تم إرسال رأيك إلى المصلحة.
+Note de 1 à 5 étoiles	تقييم من 1 إلى 5 نجوم
+Notes données par les étudiants après un rendez-vous terminé.	تقييمات الطلبة بعد انتهاء الموعد.
+Personne en liste d'attente.	لا أحد في قائمة الانتظار.
+Plus tard	لاحقًا
+Position {0}. Vous serez prévenu si une place se libère ce jour-là.	ترتيبك {0}. ستُعلَم إذا شغر مكان في ذلك اليوم.
+Pour un étudiant qui appelle ou vient au guichet : prendre, déplacer ou annuler un rendez-vous à sa demande. L'étudiant est prévenu.	لطالب يتصل أو يحضر إلى الشبّاك: حجز موعد أو تغييره أو إلغاؤه بطلب منه. يتم إعلام الطالب.
+Pour un étudiant qui appelle ou vient au guichet. Les règles du service s'appliquent ; l'étudiant reçoit son justificatif.	لطالب يتصل أو يحضر إلى الشبّاك. تُطبَّق قواعد المصلحة، ويستلم الطالب وصله.
+Prendre le rendez-vous	حجز الموعد
+Prendre un rendez-vous pour l'étudiant	حجز موعد للطالب
+Prendre un rendez-vous pour {0}	حجز موعد لـ {0}
+Présentez votre justificatif au guichet, cinq minutes avant l'heure.	قدّم وصلك عند الشبّاك قبل الموعد بخمس دقائق.
+Quitter la liste	مغادرة القائمة
+Rendez-vous {0} annulé : l'étudiant et le service sont prévenus.	تم إلغاء الموعد {0}: تم إعلام الطالب والمصلحة.
+Rendez-vous {0} déplacé ({1}) : l'étudiant est prévenu.	تم تغيير الموعد {0} ({1}): تم إعلام الطالب.
+Rendez-vous {0} pris pour l'étudiant ({1}) : il reçoit son justificatif.	تم حجز الموعد {0} للطالب ({1}): سيستلم وصله.
+Rendez-vous {0} – {1}	موعد {0} – {1}
+Satisfaction des étudiants	رضا الطلبة
+Satisfait	راضٍ
+Seul un rendez-vous terminé peut être noté.	لا يمكن تقييم إلا موعد منتهٍ.
+Seul un rendez-vous à venir (en attente ou confirmé) peut être modifié.	لا يمكن تعديل إلا موعد قادم (قيد الانتظار أو مؤكد).
+Très insatisfait	غير راضٍ تمامًا
+Très satisfait	راضٍ جدًا
+Un commentaire ? (facultatif)	تعليق؟ (اختياري)
+Un fichier .ics pour le calendrier de votre ordinateur ou de votre téléphone, avec un rappel la veille et une heure avant.	ملف ‎.ics لتقويم حاسوبك أو هاتفك، مع تذكير قبل يوم وقبل ساعة.
+Un rendez-vous terminé attend votre avis.	موعد منتهٍ ينتظر رأيك.
+Une place s'est libérée : choisissez une autre date puis revenez sur ce jour pour voir l'horaire libre.	شغر مكان: اختر تاريخًا آخر ثم عد إلى هذا اليوم لرؤية الوقت المتاح.
+Une place s'est libérée le {0} au service {1}. Réservez-la vite dans « Prendre rendez-vous » : elle n'est pas gardée.	شغر مكان يوم {0} في مصلحة {1}. احجزه بسرعة من «حجز موعد»: المكان غير محجوز لك.
+Votre avis	رأيك
+Votre avis est transmis au service avec votre nom. Il aide à améliorer l'accueil.	يُرسَل رأيك إلى المصلحة مع اسمك، وهو يساعد على تحسين الاستقبال.
+Vous avez déjà donné votre avis sur ce rendez-vous : {0}/5.	لقد قيّمت هذا الموعد مسبقًا: {0}/5.
+Vous avez déjà donné votre avis sur ce rendez-vous.	لقد قيّمت هذا الموعد مسبقًا.
+Vous avez déjà un rendez-vous dans ce service ce jour-là.	لديك موعد مسبق في هذه المصلحة في ذلك اليوم.
+Vous avez quitté la liste d'attente.	لقد غادرت قائمة الانتظار.
+Vous êtes sur la liste d'attente.	أنت في قائمة الانتظار.
+{0} (support) a annulé votre rendez-vous {1} ({2}, {3} à {4}) à votre demande.	قام {0} (الدعم) بإلغاء موعدك {1} ({2}، {3} على الساعة {4}) بطلب منك.
+{0} (support) a pris pour vous le rendez-vous {1} ({2}, {3} à {4}).	حجز {0} (الدعم) لك الموعد {1} ({2}، {3} على الساعة {4}).
+{0} avis	{0} رأي
+{0} rendez-vous terminés attendent votre avis.	{0} مواعيد منتهية تنتظر رأيك.
+{0} étudiant(s) en liste d'attente sur les jours à venir.	{0} طالب(ة) في قائمة الانتظار للأيام القادمة.
+{0} étoile(s)	{0} نجمة
+Portail de rendez-vous	بوابة المواعيد
+sélectionné	محدَّد
+Mode sombre	الوضع الداكن
+Mode clair	الوضع الفاتح
+Prochain rendez-vous	الموعد القادم
+Aucun rendez-vous à venir	لا يوجد موعد قادم
+Réservez un créneau depuis « Prendre rendez-vous » dans le menu.	احجز موعدًا من «حجز موعد» في القائمة.
+Voir le détail	عرض التفاصيل
+Demain	غدًا
+Aucune demande pour le moment	لا توجد طلبات حالياً
+Vous pouvez aussi écrire à Maw3idi : s'il ne trouve pas, il transmet au support avec « Parler au support ».	يمكنك أيضاً الكتابة إلى موعدي: إن لم يجد الحل، يحيل مشكلتك إلى الدعم عبر « التحدث إلى الدعم ».
+Quel service ?	أي مصلحة؟
+Quel jour ?	أي يوم؟
+Quelle heure ?	أي ساعة؟
+Rendez-vous confirmé	تم تأكيد الموعد
+Activer	تفعيل
+Désactiver	إيقاف
+Activer Touch ID	تفعيل Touch ID
+Touch ID	Touch ID
+Se connecter avec Touch ID	تسجيل الدخول باستخدام Touch ID
+Continuer en tant que {0} avec Touch ID	المتابعة باسم {0} باستخدام Touch ID
+Se connecter avec votre empreinte ?	تسجيل الدخول ببصمتك؟
+La prochaine fois, posez simplement votre doigt sur Touch ID au lieu de taper votre mot de passe. Votre empreinte reste dans le Mac : RDV USTO ne la voit jamais.	في المرة القادمة، ضع إصبعك على Touch ID بدل كتابة كلمة المرور. تبقى بصمتك داخل الـMac: لا يراها RDV USTO أبدًا.
+Connectez-vous en posant votre doigt sur Touch ID, sans taper votre mot de passe. Votre empreinte reste dans le Mac : RDV USTO ne la voit jamais. Changer votre mot de passe désactive Touch ID.	سجّل الدخول بوضع إصبعك على Touch ID دون كتابة كلمة المرور. تبقى بصمتك داخل الـMac: لا يراها RDV USTO أبدًا. تغيير كلمة المرور يوقف Touch ID.
+Posez votre doigt sur Touch ID…	ضع إصبعك على Touch ID…
+Touch ID est activé sur ce Mac.	Touch ID مفعَّل على هذا الـMac.
+Touch ID est désactivé sur ce Mac.	Touch ID متوقف على هذا الـMac.
+Touch ID sur ce Mac ({0})	Touch ID على هذا الـMac ({0})
+Votre mot de passe et la connexion par Touch ID.	كلمة المرور وتسجيل الدخول باستخدام Touch ID.
+activer la connexion par Touch ID	تفعيل تسجيل الدخول باستخدام Touch ID
+vous connecter à RDV USTO	تسجيل دخولك إلى RDV USTO
+Connexion réussie avec Touch ID	تسجيل دخول ناجح باستخدام Touch ID
+Touch ID activé sur {0}	تفعيل Touch ID على {0}
+Touch ID désactivé sur {0}	إيقاف Touch ID على {0}
+Touch ID a été désactivé pour ce compte (mot de passe changé ou réinitialisé). Connectez-vous avec votre mot de passe, puis réactivez-le dans Mon compte › Sécurité.	تم إيقاف Touch ID لهذا الحساب (تغيير كلمة المرور أو إعادة تعيينها). سجّل الدخول بكلمة المرور، ثم أعد تفعيله في حسابي › الأمان.
+Touch ID est bloqué après trop d'essais. Déverrouillez le Mac avec son mot de passe, puis réessayez.	Touch ID مقفل بعد محاولات كثيرة. افتح قفل الـMac بكلمة مروره، ثم أعد المحاولة.
+Touch ID n'est pas disponible : ajoutez une empreinte dans Réglages Système › Touch ID et mot de passe.	Touch ID غير متاح: أضف بصمة في إعدادات النظام › Touch ID وكلمة السر.
+Touch ID n'est plus actif sur ce Mac. Connectez-vous avec votre mot de passe.	لم يعد Touch ID مفعَّلًا على هذا الـMac. سجّل الدخول بكلمة المرور.
+Touch ID n'a pas pu être utilisé. Connectez-vous avec votre mot de passe.	تعذّر استخدام Touch ID. سجّل الدخول بكلمة المرور.
+Matin	الصباح
+Après-midi	بعد الظهر
+Choisissez une date	اختر تاريخًا
+Les jours marqués d'un point vert ont des places libres.	الأيام التي عليها نقطة خضراء فيها أماكن شاغرة.
+{0} horaires libres · rendez-vous de {1} min	{0} مواعيد شاغرة · موعد مدته {1} دقيقة
+Votre choix	اختيارك
+Service fermé : {0}	المصلحة مغلقة: {0}
+Demande envoyée	تم إرسال الطلب
+Le service doit encore la confirmer : vous serez prévenu dans vos notifications.	ما زال على المصلحة تأكيده: ستصلك رسالة في إشعاراتك.
+Votre place est réservée. Retrouvez-la dans « Mes rendez-vous ».	تم حجز مكانك. تجده في «مواعيدي».
+Un rappel vous sera envoyé la veille du rendez-vous.	سيصلك تذكير قبل الموعد بيوم.
+Justificatif (PDF)	الإثبات (PDF)
+Voir mes rendez-vous	عرض مواعيدي
+Une précision utile au service : un numéro de dossier, un document que vous apporterez…	معلومة مفيدة للمصلحة: رقم ملف، وثيقة ستحضرها…
+Ex. Mon dossier n° 2024-118 ; j'apporterai l'original du relevé.	مثال: ملفي رقم 2024-118، سأحضر أصل كشف النقاط.
+Convention de stage	اتفاقية التربص
+Sujet de PFE	موضوع مشروع التخرج
+Encadrement du PFE	تأطير مشروع التخرج
+Soutenance	المناقشة
+Attestation de stage	شهادة التربص
+Consultation de copie	الاطلاع على ورقة الامتحان
+Réclamation de note	طعن في العلامة
+Examen de rattrapage	الامتحان الاستدراكي
+Absence justifiée	غياب مبرر
+Calendrier des examens	رزنامة الامتحانات
+Accès au laboratoire	الدخول إلى المخبر
+Réservation d'un poste	حجز جهاز
+Compte informatique	الحساب المعلوماتي
+Installation d'un logiciel	تثبيت برنامج
+Demande d'information	طلب معلومات
+Dépôt de document	إيداع وثيقة
+Touchez une étoile pour noter	اضغط على نجمة للتقييم
+Qu'est-ce qui vous a marqué ?	ما الذي لفت انتباهك؟
+Ce qui s'est bien passé, ou ce qui pourrait être amélioré…	ما الذي سار بشكل جيد، أو ما يمكن تحسينه…
+Merci, {0} !	شكرًا، {0}!
+Votre avis a été transmis au service.	تم إرسال رأيك إلى المصلحة.
+Accueil chaleureux	استقبال حار
+Rapide	سريع
+À l'heure	في الوقت
+Bien informé	معلومات واضحة
+Problème réglé	تم حل المشكلة
+Un peu d'attente	بعض الانتظار
+Explications à compléter	الشرح يحتاج إلى توضيح
+Accueil correct	استقبال مقبول
+Attente trop longue	انتظار طويل جدًا
+Retard	تأخير
+Mal informé	معلومات ناقصة
+Peu aimable	غير ودود
+Problème non réglé	لم تُحل المشكلة
+Recommencer	البدء من جديد
+Effacer vos choix et reprendre à la première étape	مسح اختياراتك والعودة إلى الخطوة الأولى
+Le créneau que vous aviez choisi n'est plus libre. Choisissez un autre horaire.	الموعد الذي اخترته لم يعد متاحًا. يرجى اختيار وقت آخر.
+Dans {0} jours	بعد {0} أيام
+Il y a {0} jours	منذ {0} أيام
+Hier	أمس
+Actions	الإجراءات
+Cette demande attend votre décision.	هذا الطلب ينتظر قرارك.
+Le rendez-vous est confirmé. Vous pouvez le reporter ou le marquer terminé.	تم تأكيد الموعد. يمكنك تأجيله أو تعليمه كمنتهٍ.
+Le rendez-vous est en cours.	الموعد جارٍ.
+Ce rendez-vous est terminé.	انتهى هذا الموعد.
+Ce rendez-vous a été annulé.	تم إلغاء هذا الموعد.
+L'étudiant ne s'est pas présenté.	لم يحضر الطالب.
+Aucune action n'est possible pour ce rendez-vous.	لا يوجد أي إجراء ممكن لهذا الموعد.
+Affichage	العرض
+Cartes	بطاقات
+Calendrier	التقويم
+Agenda	الأجندة
+Kanban	كانبان
+Semaine du {0} au {1}	أسبوع {0} إلى {1}
+Aucun rendez-vous cette semaine.	لا توجد مواعيد هذا الأسبوع.
+Aucun rendez-vous à afficher.	لا توجد مواعيد لعرضها.
++{0} autres	+{0} أخرى
+Annulé / absent	ملغى / غائب
+Aucun	لا شيء
+Rendez-vous le {0}	موعد يوم {0}
+Choisissez d'abord le service. Ce jour sera retenu s'il a des créneaux libres.	اختر الخدمة أولاً. سيُحتفظ بهذا اليوم إذا كانت فيه مواعيد متاحة.
+Choisissez maintenant l'horaire qui vous convient.	اختر الآن التوقيت الذي يناسبك.
+Ce service n'a pas de créneau le {0}. Choisissez une autre date.	لا توجد مواعيد لهذه الخدمة يوم {0}. اختر تاريخاً آخر.
+Prendre rendez-vous le {0}	احجز موعداً يوم {0}
+Réserver	احجز
+Ouvrir un créneau le {0} à {1}	فتح موعد متاح يوم {0} على الساعة {1}
+Créneau bloqué	موعد محظور
+Créneau ouvert	موعد متاح
+{0} place(s)	{0} مكان
+Ouvrir un créneau	فتح موعد متاح
+Ajouter le créneau	إضافة الموعد
+Jusqu'à	حتى
+Heure de fin	ساعة النهاية
+Nouveau créneau · {0} à {1}	موعد جديد · {0} على الساعة {1}
+Pas assez de place avant le créneau suivant.	لا يوجد وقت كافٍ قبل الموعد التالي.
+→ {0} rendez-vous de {1} min	← {0} موعد لمدة {1} د
+Ce moment est déjà passé.	هذا الوقت قد مضى.
+Créneau ouvert le {0}, {1} – {2}. Les étudiants peuvent le réserver.	تم فتح موعد يوم {0}، {1} – {2}. يمكن للطلاب حجزه.
+Bonjour	صباح الخير
+Bonsoir	مساء الخير
+ · Tableau de bord	 · لوحة القيادة
+En ce moment : 	الآن: 
+Prochain : 	التالي: 
+Dans {0} min	بعد {0} د
+Dans {0} h {1}	بعد {0} س {1}
+Journée terminée	انتهى اليوم
+{0} rendez-vous traités aujourd'hui. Bon travail !	تمت معالجة {0} موعد اليوم. عمل رائع!
+Aucun rendez-vous aujourd'hui	لا توجد مواعيد اليوم
+Prochain : {0} à {1} · {2}	التالي: {0} على الساعة {1} · {2}
+Aucun rendez-vous à venir. Ouvrez des créneaux pour que les étudiants puissent réserver.	لا توجد مواعيد قادمة. افتح مواعيد متاحة ليتمكن الطلاب من الحجز.
+Ouvrir le rendez-vous	فتح الموعد
+Tous les rendez-vous	كل المواعيد
+{0} sur {1} rendez-vous traités aujourd'hui	{0} من {1} موعد تمت معالجتها اليوم
+traités	معالَجة
+rendez-vous prévus	مواعيد مبرمجة
+dont {0} à confirmer	منها {0} للتأكيد
+rien en attente	لا شيء في الانتظار
+demandes en attente	طلبات في الانتظار
+Cette semaine	هذا الأسبوع
+aucun créneau ouvert	لا توجد مواعيد متاحة
+Présence	الحضور
+sur les 30 derniers jours	خلال آخر 30 يوماً
+Programme du jour	برنامج اليوم
+{0} rendez-vous · {1}	{0} موعد · {1}
+Tout voir	عرض الكل
+Pas de rendez-vous aujourd'hui	لا توجد مواعيد اليوم
+Profitez-en pour préparer les prochains jours.	فرصة لتحضير الأيام القادمة.
+PROCHAINS RENDEZ-VOUS	المواعيد القادمة
+Présent	حاضر
+Maintenant	الآن
+Tout est à jour	كل شيء محدَّث
+{0} demandes en attente	{0} طلبات في الانتظار
+Aucune demande en attente	لا توجد طلبات في الانتظار
+Capacité de la semaine	سعة الأسبوع
+Créneaux de {0} min	مواعيد مدتها {0} د
+Semaine prochaine	الأسبوع القادم
+Voir le rapport	عرض التقرير
+Gérer les services	إدارة المصالح
+{0} rendez-vous aujourd'hui	{0} موعد اليوم
+{0} services en ligne sur {1} · {2} comptes étudiants	{0} مصلحة متاحة من أصل {1} · {2} حساب طالب
+Comment prendre un rendez-vous ?	كيف أحجز موعداً؟
+Dans « Prendre rendez-vous », choisissez le service, puis une date et un horaire libres, décrivez votre demande et confirmez. Vous recevez une référence (RDV-…) et une notification.	في «حجز موعد»، اختر المصلحة ثم تاريخاً ووقتاً متاحين، صِف طلبك ثم أكّد. ستتلقى مرجعاً (RDV-…) وإشعاراً.
+Comment annuler mon rendez-vous ?	كيف ألغي موعدي؟
+Ouvrez « Mes rendez-vous », cliquez sur le rendez-vous puis sur « Annuler ce rendez-vous ». Annulez le plus tôt possible : la place est rendue à un autre étudiant.	افتح «مواعيدي»، اضغط على الموعد ثم «إلغاء هذا الموعد». ألغِ في أقرب وقت ممكن: يُمنح المكان لطالب آخر.
+Comment changer la date ou l'heure de mon rendez-vous ?	كيف أغيّر تاريخ أو وقت موعدي؟
+Annulez le rendez-vous actuel dans « Mes rendez-vous », puis réservez un nouveau créneau. Le service peut aussi reporter votre rendez-vous : vous recevez alors une notification.	ألغِ الموعد الحالي في «مواعيدي» ثم احجز موعداً جديداً. يمكن للمصلحة أيضاً تأجيل موعدك: ستتلقى حينها إشعاراً.
+Quels documents dois-je apporter ?	ما الوثائق التي يجب أن أحضرها؟
+Votre carte d'étudiant (ou une pièce d'identité) et votre justificatif de rendez-vous, en PDF ou avec son QR code. Les documents propres à votre demande sont indiqués dans « À prévoir ».	بطاقة الطالب (أو بطاقة هوية) وإثبات الموعد بصيغة PDF أو برمز QR. الوثائق الخاصة بطلبك مذكورة في «ما يجب تحضيره».
+Aucun créneau n'est disponible, que faire ?	لا يوجد موعد متاح، ماذا أفعل؟
+Inscrivez-vous sur la liste d'attente du jour qui vous intéresse : vous serez prévenu dès qu'une place se libère. De nouveaux créneaux sont ouverts régulièrement.	سجّل في قائمة الانتظار لليوم الذي يهمك: سيتم إعلامك فور تحرر مكان. تُفتح مواعيد جديدة بانتظام.
+Mon rendez-vous est « En attente », est-ce normal ?	موعدي «قيد الانتظار»، هل هذا طبيعي؟
+Oui. Certains services valident chaque demande. Vous recevez une notification dès que le responsable confirme ou refuse votre rendez-vous.	نعم. بعض المصالح تصادق على كل طلب. ستتلقى إشعاراً فور تأكيد المسؤول لموعدك أو رفضه.
+Que se passe-t-il si j'arrive en retard ?	ماذا يحدث إذا تأخرت؟
+Prévenez le service dès que possible. Au-delà de quelques minutes, votre créneau peut être donné à l'étudiant suivant et il faudra reprendre un rendez-vous.	أبلغ المصلحة في أقرب وقت. بعد بضع دقائق قد يُمنح موعدك للطالب التالي وعليك حجز موعد جديد.
+Que se passe-t-il si je ne viens pas ?	ماذا يحدث إذا لم أحضر؟
+Le rendez-vous est marqué « Absent ». Pensez à l'annuler si vous ne pouvez pas venir : cela permet à un autre étudiant de prendre la place.	يُسجَّل الموعد «غائب». تذكّر إلغاءه إذا لم تستطع الحضور: هكذا يمكن لطالب آخر أخذ المكان.
+Combien de rendez-vous puis-je avoir en même temps ?	كم موعداً يمكنني أن أملك في نفس الوقت؟
+Cela dépend des règles du service. Si la limite est atteinte, le portail vous le dit au moment de réserver.	يعتمد ذلك على قواعد المصلحة. إذا بلغت الحد، يخبرك البوابة عند الحجز.
+Puis-je venir sans rendez-vous ?	هل يمكنني الحضور دون موعد؟
+Les étudiants avec rendez-vous sont reçus en priorité. Sans rendez-vous, vous serez reçu seulement si le service a du temps libre.	يُستقبل الطلاب الذين لديهم موعد أولاً. دون موعد، ستُستقبل فقط إذا كان لدى المصلحة وقت فارغ.
+Comment ajouter mon rendez-vous à mon calendrier ?	كيف أضيف موعدي إلى تقويمي؟
+Ouvrez le rendez-vous et cliquez sur « Ajouter à mon calendrier » : le fichier s'ouvre dans Calendrier, Outlook ou Google Agenda.	افتح الموعد واضغط «إضافة إلى تقويمي»: يُفتح الملف في التقويم أو Outlook أو Google Agenda.
+Comment suivre une demande écrite (réclamation, attestation…) ?	كيف أتابع طلباً كتابياً (شكوى، شهادة…)؟
+Dans « Aide », retrouvez vos demandes avec leur statut (Nouvelle, En cours d'examen, Acceptée, Refusée) et la réponse du service.	في «المساعدة»، تجد طلباتك مع حالتها (جديد، قيد الدراسة، مقبول، مرفوض) ورد المصلحة.
+J'ai oublié mon mot de passe, que faire ?	نسيت كلمة المرور، ماذا أفعل؟
+Sur l'écran de connexion, cliquez sur « Mot de passe oublié » ou contactez le support, qui peut vous donner un mot de passe temporaire.	في شاشة تسجيل الدخول، اضغط «نسيت كلمة المرور» أو تواصل مع الدعم الذي يمكنه منحك كلمة مرور مؤقتة.
+Comment donner mon avis sur un rendez-vous ?	كيف أقيّم موعداً؟
+Après un rendez-vous terminé, ouvrez-le dans « Mes rendez-vous » et cliquez sur « Donner mon avis ». Votre note aide le service à s'améliorer.	بعد انتهاء الموعد، افتحه في «مواعيدي» واضغط «إبداء رأيي». تقييمك يساعد المصلحة على التحسن.
+Le portail existe-t-il en arabe et en anglais ?	هل البوابة متوفرة بالعربية والإنجليزية؟
+Oui. Changez la langue depuis l'écran de connexion ou depuis « Mon compte » : tout le portail suit.	نعم. غيّر اللغة من شاشة تسجيل الدخول أو من «حسابي»: تتبعها البوابة بأكملها.
+Questions	الأسئلة
+Publiées	المنشورة
+Brouillons	المسودات
+Ajouter les questions courantes	إضافة الأسئلة الشائعة
+Ajouter les questions courantes ({0})	إضافة الأسئلة الشائعة ({0})
+{0} questions que les étudiants posent à tous les services	{0} سؤالاً يطرحه الطلاب على كل المصالح
+Rechercher une question…	ابحث عن سؤال…
+Rechercher une question	ابحث عن سؤال
+dans ce service	في هذه المصلحة
+visibles dans « Aide »	ظاهرة في «المساعدة»
+cachées aux étudiants	مخفية عن الطلاب
+{0} sur {1} questions affichées	{0} من {1} سؤالاً معروضة
+Aucune question ne correspond.	لا يوجد سؤال مطابق.
+Modifiée le {0}	عُدّل في {0}
+Gagnez du temps : {0} questions courantes prêtes à l'emploi	وفّر وقتك: {0} سؤالاً شائعاً جاهزاً للاستعمال
+Prise de rendez-vous, annulation, documents à apporter, liste d'attente, retard, mot de passe… Vous pourrez ensuite les modifier ou les cacher.	الحجز، الإلغاء، الوثائق المطلوبة، قائمة الانتظار، التأخر، كلمة المرور… يمكنك بعدها تعديلها أو إخفاؤها.
+Les ajouter	إضافتها
+Toutes les questions courantes sont déjà là.	كل الأسئلة الشائعة موجودة بالفعل.
+{0} questions ajoutées et publiées. Modifiez celles qui ne correspondent pas à votre service.	تمت إضافة {0} سؤالاً ونشرها. عدّل ما لا يناسب مصلحتك.
+L'ajout a échoué.	فشلت الإضافة.
+Questions courantes ({0})	الأسئلة الشائعة ({0})
+Aucun compte désactivé	لا يوجد حساب معطّل
+Aucun rendez-vous passé pour le moment.	لا توجد مواعيد سابقة حتى الآن.
+Aucun rendez-vous sur les 7 derniers jours	لا توجد مواعيد خلال الأيام السبعة الأخيرة
+Aucun service saturé aujourd'hui	لا توجد مصلحة ممتلئة اليوم
+CONTRÔLES	عمليات التحقق
+Chaque service a un responsable	لكل مصلحة مسؤول
+Filtre actif	تصفية مفعّلة
+Heures les plus demandées	الساعات الأكثر طلباً
+Jours les plus chargés	الأيام الأكثر ازدحاماً
+MON DÉPARTEMENT	قسمي
+Nouvelles demandes	طلبات جديدة
+Portail et base de données opérationnels	البوابة وقاعدة البيانات تعملان
+Rendez-vous non annulés, par heure de début.	المواعيد غير الملغاة، حسب ساعة البداية.
+Rendez-vous non annulés, par jour de la semaine.	المواعيد غير الملغاة، حسب يوم الأسبوع.
+Rendez-vous non annulés, tous services confondus.	المواعيد غير الملغاة، كل المصالح.
+Reçue le {0}	استُلم في {0}
+Services les plus demandés	المصالح الأكثر طلباً
+Son message et votre réponse s'affichent ici.	تظهر رسالته وردّك هنا.
+Tous les rendez-vous du service, par statut.	كل مواعيد المصلحة، حسب الحالة.
+Tous les rendez-vous, par statut.	كل المواعيد، حسب الحالة.
+Tout fonctionne normalement	كل شيء يعمل بشكل طبيعي
+aujourd'hui	اليوم
+demandes acceptées	طلبات مقبولة
+demandes de rendez-vous	طلبات مواعيد
+demandes refusées	طلبات مرفوضة
+demandes écrites à lire	طلبات كتابية للقراءة
+depuis l'ouverture du portail	منذ افتتاح البوابة
+dont {0} à venir	منها {0} قادمة
+en attente d'une décision	في انتظار قرار
+rendez-vous dans le département	موعداً في القسم
+tout est lu	تمت قراءة الكل
+{0} compte(s) désactivé(s)	{0} حساب(ات) معطّلة
+{0} demandes	{0} طلبات
+{0} du total	{0} من المجموع
+{0} présents sur {1} rendez-vous passés	{0} حاضرون من أصل {1} موعداً سابقاً
+{0} rendez-vous cette semaine	{0} مواعيد هذا الأسبوع
+{0} rendez-vous cette semaine-là	{0} مواعيد في ذلك الأسبوع
+{0} rendez-vous sur les {1} derniers mois	{0} موعداً خلال آخر {1} أشهر
+{0} service(s) fermé(s)	{0} مصلحة(مصالح) مغلقة
+{0} service(s) sans responsable	{0} مصلحة(مصالح) بلا مسؤول
+{0} service(s) à plus de 80 %	{0} مصلحة(مصالح) فوق 80 %
+{0} services · {1} responsables · {2} étudiants	{0} مصالح · {1} مسؤولين · {2} طلاب
+{0} sur {1} demandes	{0} من {1} طلبات
+Écrivez une réponse (facultatif)…	اكتب رداً (اختياري)…
+à lire	للقراءة
++ Ajouter un utilisateur	+ إضافة مستخدم
+Aucun service ne correspond.	لا توجد مصلحة مطابقة.
+Aucune opération enregistrée.	لا توجد عمليات مسجلة.
+Aucune opération ne correspond.	لا توجد عملية مطابقة.
+Chef de département	رئيس القسم
+Fermés	المغلقة
+Filtres rapides :	تصفية سريعة:
+Gérer le service {0}	تسيير المصلحة {0}
+Jour férié	عطلة رسمية
+Ouvert	مفتوحة
+Ouverts	المفتوحة
+Pas de description.	لا يوجد وصف.
+Rechercher un service ou un responsable…	ابحث عن مصلحة أو مسؤول…
+Rechercher un service…	ابحث عن مصلحة…
+Sans responsable	بلا مسؤول
+Système	النظام
+dont {0} chefs de département	منهم {0} رؤساء أقسام
+et {0} compte(s) support	و{0} حساب(ات) دعم
+places réservées aujourd'hui	أماكن محجوزة اليوم
+sans accès au portail	دون وصول إلى البوابة
+tous les comptes sont actifs	كل الحسابات نشطة
+tous ont un responsable	لكلها مسؤول
+visibles par les étudiants	ظاهرة للطلاب
+{0} fermés	{0} مغلقة
+{0} min par rendez-vous	{0} دقيقة لكل موعد
+{0} services	{0} مصالح
+{0} sur {1} services	{0} من {1} مصالح
+à affecter	للتعيين
+Échap pour fermer	Esc للإغلاق
+Réponse en général dans la journée	الرد عادة خلال اليوم
+De quoi s'agit-il ?	ما موضوع طلبك؟
+Plus vous donnez de détails, plus la réponse est rapide.	كلما قدّمت تفاصيل أكثر، كان الرد أسرع.
+Examiner (	دراسة (
+Étudiant et objet	الطالب والموضوع
+Accepter et répondre	قبول والرد
+Accepter ou refuser envoie la réponse à l'étudiant et clôt la demande.	القبول أو الرفض يرسل الرد إلى الطالب ويغلق الطلب.
+Demande refusée : l'étudiant a reçu votre réponse. Aucune action n'est nécessaire.	تم رفض الطلب: استلم الطالب ردك. لا حاجة لأي إجراء.
+Demande traitée : l'étudiant a reçu votre réponse. Aucune action n'est nécessaire.	تمت معالجة الطلب: استلم الطالب ردك. لا حاجة لأي إجراء.
+En attente de votre réponse	في انتظار ردك
+Insérer : 	إدراج: 
+Le service l'a lue	اطلعت عليه المصلحة
+Pas encore	ليس بعد
+Reçue	مستلم
+Reçue le {0} · {1}	استُلم في {0} · {1}
+Réponse envoyée	تم إرسال الرد
+Suivi	المتابعة
+Votre réponse	ردك
+Échange	المحادثة
+Écrivez votre réponse : l'étudiant la recevra dans ses notifications…	اكتب ردك: سيصل إلى الطالب في إشعاراته…
+Votre document est prêt : passez le retirer au guichet avec votre carte d'étudiant.	وثيقتك جاهزة: يمكنك استلامها من الشباك ببطاقة الطالب.
+Nous avons bien reçu votre demande, elle est en cours de traitement.	استلمنا طلبك، وهو قيد المعالجة.
+Il manque une pièce à votre dossier : merci de passer au service.	ينقص ملفك وثيقة: يرجى الحضور إلى المصلحة.
+En ligne	متصل
+Pas encore disponible	غير متاح بعد
+Votre assistant de rendez-vous. Demandez en quelques mots ; avant tout changement, il vous demande de confirmer.	مساعدك للمواعيد. اطلب بكلمات قليلة؛ وقبل أي تغيير يطلب منك التأكيد.
+Vous écrivez…	أنت تكتب…
+# phone version (web)
+Accueil	الرئيسية
+Accès refusé.	تم رفض الوصول.
+Admins	المشرفون
+Afficher plus	عرض المزيد
+Au moins 8 caractères, dont une lettre et un chiffre.	8 أحرف على الأقل، منها حرف ورقم.
+Aucun créneau libre pour le moment. Réessayez plus tard.	لا يوجد وقت متاح حاليًا. حاول لاحقًا.
+Aucun rendez-vous ce jour-là.	لا توجد مواعيد في هذا اليوم.
+Aucun rendez-vous passé.	لا توجد مواعيد سابقة.
+Aucun rendez-vous à venir.	لا توجد مواعيد قادمة.
+Aucun service disponible pour le moment.	لا توجد مصلحة متاحة حاليًا.
+Aucun service n'est lié à ce compte.	لا توجد مصلحة مرتبطة بهذا الحساب.
+Aucun utilisateur trouvé.	لم يتم العثور على أي مستخدم.
+Aucune action trouvée.	لم يتم العثور على أي إجراء.
+Auj.	اليوم
+Besoin de passer à un service ?	هل تحتاج إلى زيارة مصلحة؟
+Bonjour {0}	مرحبًا {0}
+Ce changement n'est pas possible pour ce rendez-vous.	هذا التغيير غير ممكن لهذا الموعد.
+Ce créneau n'est plus libre. Choisissez-en un autre.	هذا الوقت لم يعد متاحًا. اختر وقتًا آخر.
+Cette date est passée.	هذا التاريخ قد مضى.
+Changer le mot de passe	تغيير كلمة المرور
+Changer le statut	تغيير الحالة
+Choisissez d'abord un nouveau mot de passe.	اختر كلمة مرور جديدة أولًا.
+Compte bloqué après trop de mots de passe erronés, jusqu'à {0}.	الحساب مقفل بعد محاولات خاطئة كثيرة لكلمة المرور، حتى {0}.
+Compte bloqué après trop de mots de passe erronés.	الحساب مقفل بعد محاولات خاطئة كثيرة لكلمة المرور.
+Compte débloqué.	تم فتح الحساب.
+Comptes inactifs	حسابات غير نشطة
+Confirmer le mot de passe	تأكيد كلمة المرور
+Connectez-vous avec votre e-mail ou votre matricule.	سجّل الدخول ببريدك الإلكتروني أو رقم التسجيل.
+Conversation avec Maw3idi jointe	المحادثة مع موعدي مرفقة
+Demande envoyée.	تم إرسال الطلب.
+Demandes en cours	طلبات جارية
+Débloquer	فتح
+Débloquer ce compte ?	فتح هذا الحساب؟
+Décrivez le problème : ce que vous avez fait, ce qui s'est passé.	صف المشكلة: ما الذي فعلته وما الذي حدث.
+Ensuite	بعد ذلك
+Envoyées	المرسلة
+Erreur du serveur.	خطأ في الخادم.
+Fait. L'étudiant est prévenu.	تم. تم إعلام الطالب.
+Introuvable.	غير موجود.
+Jour	اليوم
+Journal	السجل
+Le mot de passe doit contenir au moins 8 caractères, dont une lettre et un chiffre.	يجب أن تحتوي كلمة المرور على 8 أحرف على الأقل، منها حرف ورقم.
+Le mot de passe temporaire se donne depuis l'ordinateur.	تُعطى كلمة المرور المؤقتة من الحاسوب.
+Le serveur ne répond pas. Vérifiez que l'ordinateur est allumé et sur le même Wi-Fi.	الخادم لا يستجيب. تأكد أن الحاسوب يعمل ومتصل بنفس شبكة Wi-Fi.
+Le service a confirmé votre rendez-vous.	أكّدت المصلحة موعدك.
+Le service va le confirmer ; vous recevrez une notification.	ستؤكده المصلحة؛ ستصلك إشعار.
+Les 7 derniers jours	آخر 7 أيام
+Les couleurs et le thème se changent dans l'application de bureau.	تُغيَّر الألوان والمظهر من تطبيق الحاسوب.
+Les deux mots de passe ne sont pas identiques.	كلمتا المرور غير متطابقتين.
+Mes demandes d'aide	طلبات المساعدة الخاصة بي
+Mot de passe actuel incorrect.	كلمة المرور الحالية غير صحيحة.
+Mot de passe modifié.	تم تغيير كلمة المرور.
+Navigation	التنقل
+Nom ou e-mail	الاسم أو البريد الإلكتروني
+Nom, e-mail ou matricule	الاسم أو البريد الإلكتروني أو رقم التسجيل
+Note ajoutée.	تمت إضافة الملاحظة.
+Note interne (l'étudiant ne la voit pas)	ملاحظة داخلية (لا يراها الطالب)
+Nouveau	جديد
+Oui, annuler	نعم، إلغاء
+Ouvertes	المفتوحة
+Par exemple : retrait d'une attestation de scolarité	مثلًا: سحب شهادة مدرسية
+Pas encore de réponse.	لا يوجد رد بعد.
+Plus	المزيد
+Plus aucune action possible pour ce rendez-vous.	لا يوجد إجراء ممكن لهذا الموعد.
+Plus de créneau libre ce jour-là.	لا يوجد وقت متاح في هذا اليوم.
+Pour modifier ce compte, utilisez l'application sur l'ordinateur.	لتعديل هذا الحساب، استخدم التطبيق على الحاسوب.
+Présence (30 jours)	الحضور (30 يومًا)
+Que voulez-vous faire ?	ماذا تريد أن تفعل؟
+Questions et documents envoyés aux services	الأسئلة والوثائق المرسلة إلى المصالح
+Rechercher	بحث
+Rechercher une action ou une personne	ابحث عن إجراء أو شخص
+Requête invalide.	طلب غير صالح.
+Retour à l'accueil	العودة إلى الرئيسية
+Réponse du service	رد المصلحة
+Réponse envoyée. L'étudiant est prévenu.	تم إرسال الرد. تم إعلام الطالب.
+Services aujourd'hui	المصالح اليوم
+Statut modifié.	تم تغيير الحالة.
+Suivie par {0}	يتابعها {0}
+Tapez au moins 2 lettres pour chercher un étudiant.	اكتب حرفين على الأقل للبحث عن طالب.
+Temporaire	مؤقتة
+Texte trop long.	النص طويل جدًا.
+Un problème avec votre compte ou l'application	مشكلة في حسابك أو في التطبيق
+Une personne de l'équipe vous répond, en général dans la journée.	يرد عليك أحد أعضاء الفريق، عادةً خلال اليوم.
+Une question ou un document pour un service	سؤال أو وثيقة لمصلحة
+Votre mot de passe est temporaire. Choisissez-en un nouveau pour continuer.	كلمة مرورك مؤقتة. اختر كلمة جديدة للمتابعة.
+Votre session a expiré. Reconnectez-vous.	انتهت جلستك. سجّل الدخول مجددًا.
+Vous n'avez encore envoyé aucune demande.	لم ترسل أي طلب بعد.
+Vous suivez cette demande.	أنت تتابع هذا الطلب.
+{0} nouvelle(s) demande(s)	{0} طلب(ات) جديدة
+À confirmer ({0})	بانتظار التأكيد ({0})
+À répondre	بحاجة إلى رد
+Écrire à un service	مراسلة مصلحة
+Écrivez le motif du rendez-vous.	اكتب سبب الموعد.
+Écrivez votre réponse…	اكتب ردك…
+Étape 1 sur 3 · Choisissez un service	الخطوة 1 من 3 · اختر مصلحة
+Étape 2 sur 3 · Choisissez le jour et l'heure	الخطوة 2 من 3 · اختر اليوم والساعة
+Étape 3 sur 3 · Le motif du rendez-vous	الخطوة 3 من 3 · سبب الموعد
+Sur mon téléphone	على هاتفي
+Utiliser sur mon téléphone	الاستخدام على هاتفي
+Scannez ce code avec l'appareil photo du téléphone, puis connectez-vous avec votre compte habituel.	امسح هذا الرمز بكاميرا الهاتف، ثم سجّل الدخول بحسابك المعتاد.
+Démarrage…	جارٍ التشغيل…
+Le téléphone et cet ordinateur doivent être sur le même Wi-Fi.	يجب أن يكون الهاتف وهذا الحاسوب على نفس شبكة Wi-Fi.
+Laissez l'application ouverte : la version téléphone s'arrête avec elle.	اترك التطبيق مفتوحًا: نسخة الهاتف تتوقف معه.
+La connexion n'est pas chiffrée : utilisez-la seulement sur un Wi-Fi de confiance.	الاتصال غير مشفّر: استخدمه فقط على شبكة Wi-Fi موثوقة.
+Arrêter	إيقاف
+La version téléphone n'a pas pu démarrer.	تعذّر تشغيل نسخة الهاتف.
+Aucun réseau Wi-Fi trouvé.	لم يتم العثور على شبكة Wi-Fi.
+Cette adresse marche partout, même quand cet ordinateur est éteint.	هذا العنوان يعمل في أي مكان، حتى عندما يكون هذا الحاسوب مطفأً.
+Pour l'installer : ouvrez-la dans Safari, touchez Partager, puis « Sur l'écran d'accueil ».	لتثبيته: افتحه في Safari، اضغط على مشاركة، ثم «إضافة إلى الشاشة الرئيسية».
+Cette adresse ne change pas et marche partout (Wi-Fi ou données mobiles).	هذا العنوان لا يتغيّر ويعمل في أي مكان (Wi-Fi أو بيانات الجوال).
+Ce Mac doit rester allumé et éveillé : c'est lui le serveur.	يجب أن يبقى هذا الـ Mac مشغّلًا ومستيقظًا: فهو الخادم.
+# phone version 2
+Absents (30 j)	الغائبون (30 يومًا)
+Afficher le mot de passe	إظهار كلمة المرور
+Masquer le mot de passe	إخفاء كلمة المرور
+Alertes	التنبيهات
+Annulés (30 j)	الملغاة (30 يومًا)
+Aucun service ne vous est attribué.	لم تُسند إليك أي مصلحة.
+Bienvenue	مرحبًا بك
+Bonjour {0} ! Je suis Maw3idi. Comment puis-je vous aider ?	مرحبًا {0}! أنا موعدي. كيف يمكنني مساعدتك؟
+Code QR du reçu	رمز QR للإيصال
+Code du reçu	رمز الإيصال
+Combien de demandes en attente ?	كم عدد الطلبات المنتظرة؟
+Comment annuler un rendez-vous ?	كيف أُلغي موعدًا؟
+Comment débloquer un compte ?	كيف أفتح حسابًا مقفلًا؟
+Général	عام
+Les 7 prochains jours	الأيام السبعة القادمة
+Les services se modifient dans l'application de bureau.	تُعدَّل المصالح من تطبيق الحاسوب.
+Maw3idi n'est pas encore disponible : l'administrateur doit choisir l'IA dans l'application de bureau.	موعدي غير متاح بعد: على المسؤول اختيار الذكاء الاصطناعي من تطبيق الحاسوب.
+Maw3idi ne peut pas répondre pour le moment.	لا يستطيع موعدي الرد حاليًا.
+Maw3idi répond encore…	موعدي ما زال يرد…
+Maw3idi écrit…	موعدي يكتب…
+Montrez ce code à l'accueil du service.	أظهر هذا الرمز في استقبال المصلحة.
+Prends-moi un rendez-vous	احجز لي موعدًا
+Prochains rendez-vous	المواعيد القادمة
+Quel service est le plus demandé ?	ما المصلحة الأكثر طلبًا؟
+Quelles demandes d'aide sont ouvertes ?	ما طلبات المساعدة المفتوحة؟
+Quels comptes sont bloqués ?	ما الحسابات المقفلة؟
+Quels rendez-vous aujourd'hui ?	ما مواعيد اليوم؟
+Quels sont mes prochains rendez-vous ?	ما مواعيدي القادمة؟
+Qui a fait quoi, et quand	من فعل ماذا، ومتى
+Rendez-vous à venir et avis	المواعيد القادمة والتقييمات
+Réserver, annuler ou poser une question	احجز أو ألغِ أو اطرح سؤالًا
+Résume l'activité de la semaine	لخّص نشاط هذا الأسبوع
+Résume la dernière demande	لخّص آخر طلب
+Résume ma semaine	لخّص أسبوعي
+Terminés (30 j)	المنجزة (30 يومًا)
+Votre assistant	مساعدك
+Vous avez annulé.	لقد ألغيت.
+Vous avez confirmé.	لقد أكّدت.
+{0} min	{0} د
+{0} à venir	{0} قادمة
+À savoir	معلومات مفيدة
+Écrivez à Maw3idi…	اكتب إلى موعدي…
+Pas encore d'avis	لا توجد تقييمات بعد
+Mes RDV	مواعيدي
+RDV	المواعيد
+# phone version 3
+Aucun créneau dans les 14 prochains jours.	لا توجد مواعيد متاحة في الأيام الـ14 القادمة.
+Aucun département.	لا يوجد قسم.
+Aucune annonce envoyée.	لم يُرسَل أي إعلان.
+Aucune question pour ce service.	لا توجد أسئلة لهذه المصلحة.
+Avis des étudiants	تقييمات الطلبة
+Bien	جيد
+Chiffres par mois et par service	الأرقام حسب الشهر والمصلحة
+Déçu	غير راضٍ
+Excellent	ممتاز
+Important	مهم
+Les 6 derniers mois	الأشهر الستة الأخيرة
+Les annonces s'envoient depuis l'application de bureau.	تُرسَل الإعلانات من تطبيق الحاسوب.
+Les créneaux des 14 prochains jours	المواعيد المتاحة للأيام الـ14 القادمة
+Les créneaux se modifient dans l'application de bureau.	تُعدَّل المواعيد المتاحة من تطبيق الحاسوب.
+Lu par {0} / {1}	قرأه {0} / {1}
+Maw3idi répond à vos questions	موعدي يجيب عن أسئلتك
+Merci pour votre avis !	شكرًا على تقييمك!
+Messages envoyés aux étudiants	رسائل مُرسَلة إلى الطلبة
+Motifs les plus fréquents	الأسباب الأكثر تكرارًا
+Note	التقييم
+Par semaine	حسب الأسبوع
+Par service	حسب المصلحة
+Présence (8 semaines)	الحضور (8 أسابيع)
+Présence, avis et motifs	الحضور والتقييمات والأسباب
+Questions fréquentes du service	الأسئلة الشائعة للمصلحة
+Rendez-vous (8 semaines)	المواعيد (8 أسابيع)
+Rendez-vous au total	مجموع المواعيد
+Réservez un rendez-vous en quelques secondes	احجز موعدًا في ثوانٍ
+Sans commentaire	بدون تعليق
+Suivez vos demandes en temps réel	تابع طلباتك مباشرة
+Touchez une étoile	المس نجمة
+Très déçu	غير راضٍ تمامًا
+Un commentaire (facultatif)	تعليق (اختياري)
+{0} / {1} places réservées	{0} / {1} أماكن محجوزة
+{0} sur 5	{0} من 5
+À venir / en attente	قادمة / قيد الانتظار
+× {0}	× {0}
+
+# phone version 4
+Activer {0}	تفعيل {0}
+Bureau des examens	مكتب الامتحانات
+Ce compte est désactivé.	هذا الحساب معطّل.
+Ce rendez-vous est annulé.	هذا الموعد ملغى.
+Ce téléphone ne permet pas Face ID ici.	لا يمكن استعمال Face ID على هذا الهاتف هنا.
+Choisissez le jour et l'heure	اختر اليوم والساعة
+Choisissez un service	اختر مصلحة
+Continuer en tant que {0}	المتابعة باسم {0}
+Enregistrer ou partager le PDF	حفظ أو مشاركة ملف PDF
+Face ID n'a pas pu être vérifié. Connectez-vous avec le mot de passe.	تعذّر التحقق من Face ID. سجّل الدخول بكلمة المرور.
+Face ID n'est plus actif pour ce compte : connectez-vous avec le mot de passe.	لم يعد Face ID مفعّلاً لهذا الحساب: سجّل الدخول بكلمة المرور.
+La prochaine fois, regardez simplement votre téléphone : plus besoin du mot de passe. {0} reste sur ce téléphone ; le serveur ne garde qu'une clé publique.	في المرة القادمة، انظر إلى هاتفك فقط: لا حاجة لكلمة المرور. يبقى {0} على هذا الهاتف؛ والخادم لا يحفظ إلا مفتاحًا عامًا.
+Le délai est dépassé : réessayez.	انتهت المهلة: أعد المحاولة.
+Le justificatif n'a pas pu être créé.	تعذّر إنشاء الوصل.
+Le motif du rendez-vous	سبب الموعد
+Mois précédent	الشهر السابق
+Mois suivant	الشهر التالي
+Réessayez dans un instant.	أعد المحاولة بعد لحظة.
+Se connecter avec {0}	تسجيل الدخول بـ {0}
+Se connecter avec {0} ?	تسجيل الدخول بـ {0}؟
+Se connecter sans mot de passe sur ce téléphone	تسجيل الدخول دون كلمة مرور على هذا الهاتف
+Voir le justificatif (PDF)	عرض الوصل (PDF)
+Voir le rendez-vous	عرض الموعد
+Votre créneau	موعدك المختار
+l'empreinte ou le visage	البصمة أو الوجه
+ou avec le mot de passe	أو بكلمة المرور
+{0} créneaux	{0} مواعيد
+{0} est activé.	تم تفعيل {0}.
+{0} est désactivé.	تم إيقاف {0}.
+{0} rendez-vous	{0} مواعيد
+Étape {0} sur 3	الخطوة {0} من 3
+
+# privacy notice of the assistant
+Maw3idi utilise {0}, un service externe : vos messages et les informations utiles à la réponse (nom, rendez-vous) y sont envoyés. N'écrivez pas d'informations sensibles.	يستخدم موعدي {0}، وهي خدمة خارجية: تُرسَل إليها رسائلك والمعلومات اللازمة للإجابة (الاسم، المواعيد). لا تكتب معلومات حساسة.
+Maw3idi fonctionne sur le serveur de l'université : vos messages ne sont envoyés à aucun service externe.	يعمل موعدي على خادم الجامعة: لا تُرسَل رسائلك إلى أي خدمة خارجية.
+# phone reminders 2 hours before (Web Push)
+Rappel de rendez-vous	تذكير بموعد
+Rappels	التذكيرات
+Rappel 2 h avant	تذكير قبل ساعتين
+Une notification sur ce téléphone 2 heures avant chaque rendez-vous	إشعار على هذا الهاتف قبل ساعتين من كل موعد
+Ajoutez d'abord RDV USTO à l'écran d'accueil (Partager → Sur l'écran d'accueil), puis ouvrez-le depuis l'icône.	أضف أولًا RDV USTO إلى الشاشة الرئيسية (مشاركة ← إضافة إلى الشاشة الرئيسية)، ثم افتحه من الأيقونة.
+Ce navigateur ne permet pas les rappels.	هذا المتصفح لا يدعم التذكيرات.
+Les notifications sont bloquées pour RDV USTO. Autorisez-les dans les réglages du téléphone.	الإشعارات محظورة لـ RDV USTO. اسمح بها من إعدادات الهاتف.
+Rappels désactivés sur ce téléphone.	تم إيقاف التذكيرات على هذا الهاتف.
+Rappels activés : vous serez prévenu 2 heures avant.	تم تفعيل التذكيرات: سيتم تنبيهك قبل ساعتين.
+Ne manquez plus un rendez-vous	لا تفوّت أي موعد بعد الآن
+Recevez une notification sur ce téléphone 2 heures avant chaque rendez-vous.	تلقَّ إشعارًا على هذا الهاتف قبل ساعتين من كل موعد.
+Activer les rappels	تفعيل التذكيرات

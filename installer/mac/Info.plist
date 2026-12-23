@@ -1,0 +1,39 @@
+<?xml version="1.0" ?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- RDV USTO on macOS: what the system knows about the app (name, icon, version, why it asks for the microphone). -->
+<plist version="1.0">
+ <dict>
+  <key>LSMinimumSystemVersion</key>
+  <string>11.0</string>
+  <key>CFBundleDevelopmentRegion</key>
+  <string>fr</string>
+  <key>CFBundleAllowMixedLocalizations</key>
+  <true/>
+  <key>CFBundleExecutable</key>
+  <string>RDV USTO</string>
+  <key>CFBundleIconFile</key>
+  <string>RDV USTO.icns</string>
+  <key>CFBundleIdentifier</key>
+  <string>dz.usto.rdv</string>
+  <key>CFBundleInfoDictionaryVersion</key>
+  <string>6.0</string>
+  <key>CFBundleName</key>
+  <string>RDV USTO</string>
+  <key>CFBundleDisplayName</key>
+  <string>RDV USTO</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>CFBundleShortVersionString</key>
+  <string>1.0</string>
+  <key>CFBundleVersion</key>
+  <string>1.0</string>
+  <key>LSApplicationCategoryType</key>
+  <string>public.app-category.education</string>
+  <key>NSHumanReadableCopyright</key>
+  <string>USTO-MB · Portail de rendez-vous</string>
+  <key>NSHighResolutionCapable</key>
+  <string>true</string>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Le micro sert au mode vocal de l'assistant : vous lui parlez, il vous répond à voix haute.</string>
+ </dict>
+</plist>
